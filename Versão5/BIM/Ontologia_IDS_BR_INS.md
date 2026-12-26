@@ -2,13 +2,13 @@
 type: IDS_BR_INS
 título: Arquivo de consulta do tema IDS_BR_INS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 25/12/2026 11:41:52
+data: 26/12/2026 10:08:21
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "25/12/2026 11:40:20"
+          DataHora: "26/12/2026 10:07:19"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3572,8 +3572,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Terminais"
           ids.nome: "Requisitos de Terminais de AVAC"
           req.instrução: "Conteiner de especificação de Terminais de Avac do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Terminais de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Terminais de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_001
@@ -3596,8 +3596,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_002
@@ -3620,8 +3620,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_003
@@ -3644,8 +3644,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_004
@@ -3668,8 +3668,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_005
@@ -3692,8 +3692,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_006
@@ -3716,8 +3716,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_007
@@ -3740,8 +3740,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_008
@@ -3764,8 +3764,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_009
@@ -3786,8 +3786,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_009"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_010
@@ -3808,8 +3808,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_010"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_011
@@ -3830,8 +3830,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_011"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_012
@@ -3852,8 +3852,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_012"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_013
@@ -3874,8 +3874,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_013"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_014
@@ -3896,8 +3896,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_014"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_015
@@ -3918,8 +3918,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_015"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_016
@@ -3940,8 +3940,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_016"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_017
@@ -3962,8 +3962,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_017"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_018
@@ -3984,8 +3984,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_018"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_019
@@ -4006,8 +4006,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_019"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_020
@@ -4028,8 +4028,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_020"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_021
@@ -4050,8 +4050,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_021"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_022
@@ -4072,8 +4072,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_022"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_023
@@ -4094,8 +4094,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_023"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_024
@@ -4116,8 +4116,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_024"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_025
@@ -4138,8 +4138,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_025"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_026
@@ -4160,8 +4160,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_026"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_027
@@ -4182,8 +4182,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_027"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_028
@@ -4204,8 +4204,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_028"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_029
@@ -4225,8 +4225,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_029"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_030
@@ -4246,8 +4246,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_030"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_031
@@ -4267,8 +4267,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_031"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_032
@@ -4288,8 +4288,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_032"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_033
@@ -4309,8 +4309,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_033"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_034
@@ -4330,8 +4330,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_034"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_035
@@ -4352,8 +4352,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_035"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_036
@@ -4374,8 +4374,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_036"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_037
@@ -4396,8 +4396,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_037"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_038
@@ -4418,8 +4418,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_038"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_039
@@ -4440,8 +4440,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_039"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_040
@@ -4462,8 +4462,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_040"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_041
@@ -4484,8 +4484,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_041"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_042
@@ -4506,8 +4506,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_042"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_043
@@ -4528,8 +4528,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_043"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_044
@@ -4550,8 +4550,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_044"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_045
@@ -4572,8 +4572,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_045"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_046
@@ -4594,8 +4594,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_046"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_047
@@ -4616,8 +4616,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_047"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_048
@@ -4638,8 +4638,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_048"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_049
@@ -4660,8 +4660,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_049"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_050
@@ -4682,8 +4682,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_050"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_051
@@ -4704,8 +4704,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_051"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_052
@@ -4726,8 +4726,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVT_052"
           ids.nome: "Requisito de Terminal de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-16 - Objeto: Difusor ou grelha - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Terminal de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Terminal de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_AVA_Dutos
@@ -4741,8 +4741,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Dutos"
           ids.nome: "Requisitos de Dutos de AVAC"
           req.instrução: "Conteiner de especificações de Dutos de Avac do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Dutos de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Dutos de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_001
@@ -4765,8 +4765,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_002
@@ -4789,8 +4789,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_003
@@ -4813,8 +4813,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_004
@@ -4837,8 +4837,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_005
@@ -4861,8 +4861,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_006
@@ -4885,8 +4885,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_007
@@ -4909,8 +4909,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_008
@@ -4933,8 +4933,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_009
@@ -4955,8 +4955,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_009"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_010
@@ -4977,8 +4977,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_010"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_011
@@ -4999,8 +4999,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_011"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_012
@@ -5021,8 +5021,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_012"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_013
@@ -5043,8 +5043,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_013"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_014
@@ -5065,8 +5065,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_014"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_015
@@ -5087,8 +5087,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_015"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_016
@@ -5109,8 +5109,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_016"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_017
@@ -5131,8 +5131,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_017"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_018
@@ -5153,8 +5153,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_018"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_019
@@ -5175,8 +5175,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_019"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_020
@@ -5197,8 +5197,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_020"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_021
@@ -5219,8 +5219,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_021"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_022
@@ -5241,8 +5241,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_022"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_023
@@ -5263,8 +5263,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_023"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_024
@@ -5285,8 +5285,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_024"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_025
@@ -5307,8 +5307,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_025"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_026
@@ -5329,8 +5329,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_026"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_027
@@ -5351,8 +5351,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_027"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_028
@@ -5373,8 +5373,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_028"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_029
@@ -5394,8 +5394,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_029"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_030
@@ -5415,8 +5415,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_030"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_031
@@ -5436,8 +5436,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_031"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_032
@@ -5457,8 +5457,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_032"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_033
@@ -5478,8 +5478,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_033"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_034
@@ -5499,8 +5499,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_034"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_035
@@ -5521,8 +5521,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_035"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_036
@@ -5543,8 +5543,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_036"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_037
@@ -5565,8 +5565,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_037"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_038
@@ -5587,8 +5587,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_038"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_039
@@ -5609,8 +5609,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_039"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_040
@@ -5631,8 +5631,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_040"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_041
@@ -5653,8 +5653,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_041"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_042
@@ -5675,8 +5675,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_042"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_043
@@ -5697,8 +5697,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_043"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_044
@@ -5719,8 +5719,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_044"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_045
@@ -5741,8 +5741,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_045"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_046
@@ -5763,8 +5763,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_046"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_047
@@ -5785,8 +5785,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVD_047"
           ids.nome: "Requisito de Duto de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-15 - Objeto: Duto de ar - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_048
@@ -5809,8 +5809,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameterOrWidth"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_049
@@ -5833,8 +5833,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameterOrWidth"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_050
@@ -5857,8 +5857,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameterOrWidth"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_051
@@ -5881,8 +5881,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_052
@@ -5905,8 +5905,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_053
@@ -5929,8 +5929,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Duto de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Duto de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_AVA_Equipamentos
@@ -5944,8 +5944,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Equipamentos"
           ids.nome: "Requisitos de Equipamentos de AVAC"
           req.instrução: "Conteiner de especificações de Equipamentos de Avac do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Equipamentos de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Equipamentos de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_001
@@ -5968,8 +5968,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_002
@@ -5992,8 +5992,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_003
@@ -6016,8 +6016,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_004
@@ -6040,8 +6040,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_005
@@ -6064,8 +6064,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_006
@@ -6088,8 +6088,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_007
@@ -6112,8 +6112,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_008
@@ -6136,8 +6136,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_009
@@ -6158,8 +6158,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_009"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_010
@@ -6180,8 +6180,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_010"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_011
@@ -6202,8 +6202,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_011"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_012
@@ -6224,8 +6224,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_012"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_013
@@ -6246,8 +6246,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_013"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_014
@@ -6268,8 +6268,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_014"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_015
@@ -6290,8 +6290,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_015"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_016
@@ -6312,8 +6312,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_016"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_017
@@ -6334,8 +6334,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_017"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_018
@@ -6356,8 +6356,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_018"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_019
@@ -6378,8 +6378,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_019"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_020
@@ -6400,8 +6400,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_020"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_021
@@ -6422,8 +6422,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_021"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_022
@@ -6444,8 +6444,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_022"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_023
@@ -6466,8 +6466,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_023"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_024
@@ -6488,8 +6488,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_024"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_025
@@ -6510,8 +6510,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_025"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_026
@@ -6532,8 +6532,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_026"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_027
@@ -6554,8 +6554,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_027"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_028
@@ -6576,8 +6576,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_028"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_029
@@ -6597,8 +6597,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_029"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_030
@@ -6618,8 +6618,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_030"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_031
@@ -6639,8 +6639,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_031"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_032
@@ -6660,8 +6660,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_032"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_033
@@ -6681,8 +6681,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_033"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_034
@@ -6702,8 +6702,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_034"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_035
@@ -6724,8 +6724,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_035"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_036
@@ -6746,8 +6746,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_036"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_037
@@ -6768,8 +6768,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_037"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_038
@@ -6790,8 +6790,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_038"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_039
@@ -6812,8 +6812,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_039"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_040
@@ -6834,8 +6834,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_040"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_041
@@ -6856,8 +6856,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_041"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_042
@@ -6878,8 +6878,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_042"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F0 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_043
@@ -6899,8 +6899,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_043"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F2 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_044
@@ -6921,8 +6921,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_044"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_045
@@ -6943,8 +6943,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_045"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_046
@@ -6965,8 +6965,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_046"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_047
@@ -6987,8 +6987,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_047"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_048
@@ -7009,8 +7009,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_048"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_049
@@ -7031,8 +7031,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_049"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F3 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_050
@@ -7053,8 +7053,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_050"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F4 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_051
@@ -7075,8 +7075,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_051"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F5 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_052
@@ -7097,8 +7097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_052"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F6 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_053
@@ -7119,8 +7119,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_AVQ_053"
           ids.nome: "Requisito de Equipamento de AVAC"
           req.instrução: "Em Fase: F7 - Código: I-14 - Objeto: Equipamento de climatização - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Equipamento de AVAC"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Equipamento de AVAC"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Circuitos
@@ -7134,8 +7134,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Circuitos"
           ids.nome: "Requisitos de Circuitos Elétricos"
           req.instrução: "Conteiner de especificações de Circuitos elétricos do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Circuitos Elétricos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Circuitos Elétricos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_001
@@ -7158,8 +7158,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_002
@@ -7182,8 +7182,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_003
@@ -7206,8 +7206,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_004
@@ -7230,8 +7230,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_005
@@ -7254,8 +7254,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_006
@@ -7278,8 +7278,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_007
@@ -7302,8 +7302,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_008
@@ -7326,8 +7326,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_009
@@ -7348,8 +7348,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_009"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_010
@@ -7370,8 +7370,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_010"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_011
@@ -7392,8 +7392,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_011"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_012
@@ -7414,8 +7414,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_012"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_013
@@ -7436,8 +7436,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_013"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_014
@@ -7458,8 +7458,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_014"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_015
@@ -7480,8 +7480,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_015"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_016
@@ -7502,8 +7502,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_016"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_017
@@ -7524,8 +7524,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_017"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_018
@@ -7546,8 +7546,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_018"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_019
@@ -7568,8 +7568,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_019"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_020
@@ -7590,8 +7590,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_020"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_021
@@ -7612,8 +7612,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_021"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_022
@@ -7634,8 +7634,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_022"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_023
@@ -7656,8 +7656,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_023"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_024
@@ -7678,8 +7678,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_024"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_025
@@ -7700,8 +7700,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_025"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_026
@@ -7722,8 +7722,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_026"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_027
@@ -7744,8 +7744,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_027"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_028
@@ -7766,8 +7766,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_028"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_029
@@ -7787,8 +7787,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_029"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_030
@@ -7808,8 +7808,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_030"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_031
@@ -7829,8 +7829,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_031"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_032
@@ -7850,8 +7850,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_032"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_033
@@ -7871,8 +7871,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_033"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_034
@@ -7892,8 +7892,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_034"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_035
@@ -7914,8 +7914,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_035"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_036
@@ -7936,8 +7936,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_036"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_037
@@ -7958,8 +7958,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_037"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_038
@@ -7980,8 +7980,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_038"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_039
@@ -8002,8 +8002,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_039"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_040
@@ -8024,8 +8024,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_040"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_041
@@ -8046,8 +8046,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_041"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_042
@@ -8068,8 +8068,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_042"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_043
@@ -8090,8 +8090,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_043"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_044
@@ -8112,8 +8112,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_044"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_045
@@ -8134,8 +8134,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_045"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_046
@@ -8156,8 +8156,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_046"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_047
@@ -8180,8 +8180,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_047"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_048
@@ -8204,8 +8204,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_048"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_049
@@ -8228,8 +8228,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_049"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_050
@@ -8252,8 +8252,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELC_050"
           ids.nome: "Requisito de Circuito Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-10 - Objeto: Circuito ou condutor - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Circuito Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Circuito Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Disjuntores
@@ -8267,8 +8267,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Disjuntores"
           ids.nome: "Requisitos de Disjuntores Elétricos"
           req.instrução: "Conteiner de especificações de Disjuntores elétricos do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Disjuntores Elétricos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Disjuntores Elétricos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_001
@@ -8291,8 +8291,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_002
@@ -8315,8 +8315,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_003
@@ -8339,8 +8339,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_004
@@ -8363,8 +8363,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_005
@@ -8387,8 +8387,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_006
@@ -8411,8 +8411,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_007
@@ -8435,8 +8435,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_008
@@ -8459,8 +8459,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_009
@@ -8481,8 +8481,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_009"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_010
@@ -8503,8 +8503,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_010"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_011
@@ -8525,8 +8525,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_011"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_012
@@ -8547,8 +8547,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_012"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_013
@@ -8569,8 +8569,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_013"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_014
@@ -8591,8 +8591,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_014"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_015
@@ -8613,8 +8613,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_015"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_016
@@ -8635,8 +8635,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_016"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_017
@@ -8657,8 +8657,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_017"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_018
@@ -8679,8 +8679,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_018"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_019
@@ -8701,8 +8701,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_019"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_020
@@ -8723,8 +8723,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_020"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_021
@@ -8745,8 +8745,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_021"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_022
@@ -8767,8 +8767,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_022"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_023
@@ -8789,8 +8789,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_023"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_024
@@ -8811,8 +8811,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_024"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_025
@@ -8833,8 +8833,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_025"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_026
@@ -8855,8 +8855,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_026"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_027
@@ -8877,8 +8877,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_027"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_028
@@ -8899,8 +8899,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_028"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_029
@@ -8920,8 +8920,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_029"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_030
@@ -8941,8 +8941,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_030"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_031
@@ -8962,8 +8962,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_031"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_032
@@ -8983,8 +8983,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_032"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_033
@@ -9004,8 +9004,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_033"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_034
@@ -9025,8 +9025,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_034"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_035
@@ -9047,8 +9047,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_035"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_036
@@ -9069,8 +9069,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_036"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_037
@@ -9091,8 +9091,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_037"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_038
@@ -9113,8 +9113,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_038"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_039
@@ -9135,8 +9135,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_039"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_040
@@ -9157,8 +9157,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_040"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_041
@@ -9179,8 +9179,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_041"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_042
@@ -9201,8 +9201,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_042"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_043
@@ -9223,8 +9223,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_043"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_044
@@ -9245,8 +9245,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_044"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_045
@@ -9267,8 +9267,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_045"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_046
@@ -9289,8 +9289,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_046"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_047
@@ -9311,8 +9311,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_047"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_048
@@ -9333,8 +9333,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_048"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_049
@@ -9355,8 +9355,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_049"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_050
@@ -9377,8 +9377,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELJ_050"
           ids.nome: "Requisito de Disjuntor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-08 - Objeto: Disjuntor ou dispositivo de proteção - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Disjuntor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Disjuntor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Eletrodutos
@@ -9392,8 +9392,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Eletrodutos"
           ids.nome: "Requisitos de Eletrodutos"
           req.instrução: "Conteiner de especificações de Eletrodutos e Eletrocalhas do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Eletrodutos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Eletrodutos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_001
@@ -9416,8 +9416,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_002
@@ -9440,8 +9440,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_003
@@ -9464,8 +9464,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_004
@@ -9488,8 +9488,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_005
@@ -9512,8 +9512,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_006
@@ -9536,8 +9536,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_007
@@ -9560,8 +9560,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_008
@@ -9584,8 +9584,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_009
@@ -9606,8 +9606,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_009"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_010
@@ -9628,8 +9628,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_010"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_011
@@ -9650,8 +9650,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_011"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_012
@@ -9672,8 +9672,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_012"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_013
@@ -9694,8 +9694,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_013"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_014
@@ -9716,8 +9716,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_014"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_015
@@ -9738,8 +9738,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_015"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_016
@@ -9760,8 +9760,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_016"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_017
@@ -9782,8 +9782,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_017"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_018
@@ -9804,8 +9804,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_018"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_019
@@ -9826,8 +9826,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_019"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_020
@@ -9848,8 +9848,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_020"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_021
@@ -9870,8 +9870,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_021"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_022
@@ -9892,8 +9892,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_022"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_023
@@ -9914,8 +9914,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_023"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_024
@@ -9936,8 +9936,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_024"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_025
@@ -9958,8 +9958,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_025"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_026
@@ -9980,8 +9980,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_026"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_027
@@ -10002,8 +10002,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_027"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_028
@@ -10024,8 +10024,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_028"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_029
@@ -10045,8 +10045,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_029"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_030
@@ -10066,8 +10066,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_030"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_031
@@ -10087,8 +10087,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_031"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_032
@@ -10108,8 +10108,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_032"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_033
@@ -10129,8 +10129,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_033"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_034
@@ -10150,8 +10150,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_034"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_035
@@ -10172,8 +10172,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_035"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_036
@@ -10194,8 +10194,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_036"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F2 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_037
@@ -10216,8 +10216,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_037"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_038
@@ -10238,8 +10238,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_038"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_039
@@ -10260,8 +10260,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_039"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_040
@@ -10282,8 +10282,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_040"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_041
@@ -10304,8 +10304,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_041"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_042
@@ -10326,8 +10326,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_042"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F0 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_043
@@ -10348,8 +10348,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_043"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F3 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_044
@@ -10370,8 +10370,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_044"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F4 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_045
@@ -10392,8 +10392,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_045"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F5 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_046
@@ -10414,8 +10414,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_046"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F6 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_047
@@ -10436,8 +10436,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELT_047"
           ids.nome: "Requisito de Eletroduto"
           req.instrução: "Em Fase: F7 - Código: I-09 - Objeto: Eletroduto ou eletrocalha - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_048
@@ -10460,8 +10460,8 @@ Ontologia:
           req.propriedade.nome: "NominalWidth"
           req.propriedade.tipo: "IFCNONNEGATIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_049
@@ -10484,8 +10484,8 @@ Ontologia:
           req.propriedade.nome: "NominalWidth"
           req.propriedade.tipo: "IFCNONNEGATIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_050
@@ -10508,8 +10508,8 @@ Ontologia:
           req.propriedade.nome: "NominalWidth"
           req.propriedade.tipo: "IFCNONNEGATIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_051
@@ -10532,8 +10532,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_052
@@ -10556,8 +10556,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_053
@@ -10580,8 +10580,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_054
@@ -10604,8 +10604,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Eletroduto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Eletroduto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Interruptores
@@ -10619,8 +10619,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Interruptores"
           ids.nome: "Requisitos de Interruptores Elétricos"
           req.instrução: "Conteiner de especificações de Interruptores elétricos do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Interruptores Elétricos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Interruptores Elétricos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_001
@@ -10643,8 +10643,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_002
@@ -10667,8 +10667,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_003
@@ -10691,8 +10691,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_004
@@ -10715,8 +10715,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_005
@@ -10739,8 +10739,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_006
@@ -10763,8 +10763,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_007
@@ -10787,8 +10787,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_008
@@ -10811,8 +10811,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_009
@@ -10833,8 +10833,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_009"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_010
@@ -10855,8 +10855,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_010"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_011
@@ -10877,8 +10877,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_011"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_012
@@ -10899,8 +10899,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_012"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_013
@@ -10921,8 +10921,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_013"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_014
@@ -10943,8 +10943,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_014"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_015
@@ -10965,8 +10965,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_015"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_016
@@ -10987,8 +10987,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_016"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_017
@@ -11009,8 +11009,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_017"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_018
@@ -11031,8 +11031,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_018"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_019
@@ -11053,8 +11053,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_019"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_020
@@ -11075,8 +11075,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_020"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_021
@@ -11097,8 +11097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_021"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_022
@@ -11119,8 +11119,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_022"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_023
@@ -11141,8 +11141,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_023"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_024
@@ -11163,8 +11163,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_024"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_025
@@ -11185,8 +11185,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_025"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_026
@@ -11207,8 +11207,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_026"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_027
@@ -11229,8 +11229,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_027"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_028
@@ -11251,8 +11251,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_028"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_029
@@ -11272,8 +11272,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_029"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_030
@@ -11293,8 +11293,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_030"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_031
@@ -11314,8 +11314,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_031"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_032
@@ -11335,8 +11335,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_032"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_033
@@ -11356,8 +11356,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_033"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_034
@@ -11377,8 +11377,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_034"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_035
@@ -11399,8 +11399,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_035"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_036
@@ -11421,8 +11421,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_036"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F2 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_037
@@ -11443,8 +11443,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_037"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_038
@@ -11465,8 +11465,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_038"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_039
@@ -11487,8 +11487,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_039"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_040
@@ -11509,8 +11509,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_040"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_041
@@ -11531,8 +11531,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_041"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_042
@@ -11553,8 +11553,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_042"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F0 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_043
@@ -11575,8 +11575,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_043"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F3 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_044
@@ -11597,8 +11597,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_044"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F4 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_045
@@ -11619,8 +11619,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_045"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F5 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_046
@@ -11641,8 +11641,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_046"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F6 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_047
@@ -11663,8 +11663,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ELI_047"
           ids.nome: "Requisito de Interruptor Elétrico"
           req.instrução: "Em Fase: F7 - Código: I-12 - Objeto: Interruptor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_048
@@ -11687,8 +11687,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfGangs"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_049
@@ -11711,8 +11711,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfGangs"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_050
@@ -11735,8 +11735,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfGangs"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Interruptor Elétrico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Interruptor Elétrico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Luminotécnica
@@ -11750,8 +11750,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Luminotécnica"
           ids.nome: "Requisitos Luminotécnicos"
           req.instrução: "Conteiner de especificações de Luminotécnica do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos Luminotécnicos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos Luminotécnicos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_001
@@ -11772,8 +11772,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_001"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_002
@@ -11796,8 +11796,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_003
@@ -11820,8 +11820,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_004
@@ -11844,8 +11844,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_005
@@ -11868,8 +11868,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_006
@@ -11892,8 +11892,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_007
@@ -11916,8 +11916,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_008
@@ -11940,8 +11940,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_009
@@ -11964,8 +11964,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_010
@@ -11986,8 +11986,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_010"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_011
@@ -12008,8 +12008,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_011"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_012
@@ -12030,8 +12030,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_012"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_013
@@ -12052,8 +12052,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_013"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_014
@@ -12074,8 +12074,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_014"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_015
@@ -12096,8 +12096,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_015"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_016
@@ -12118,8 +12118,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_016"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_017
@@ -12140,8 +12140,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_017"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_018
@@ -12162,8 +12162,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_018"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_019
@@ -12184,8 +12184,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_019"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_020
@@ -12206,8 +12206,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_020"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_021
@@ -12228,8 +12228,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_021"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_022
@@ -12250,8 +12250,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_022"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_023
@@ -12272,8 +12272,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_023"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_024
@@ -12294,8 +12294,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_024"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_025
@@ -12316,8 +12316,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_025"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_026
@@ -12338,8 +12338,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_026"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_027
@@ -12360,8 +12360,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_027"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_028
@@ -12382,8 +12382,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_028"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_029
@@ -12403,8 +12403,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_029"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_030
@@ -12424,8 +12424,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_030"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_031
@@ -12445,8 +12445,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_031"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_032
@@ -12466,8 +12466,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_032"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_033
@@ -12487,8 +12487,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_033"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_034
@@ -12508,8 +12508,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_034"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_035
@@ -12530,8 +12530,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_035"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_036
@@ -12552,8 +12552,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_036"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F2 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_037
@@ -12574,8 +12574,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_037"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_038
@@ -12596,8 +12596,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_038"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_039
@@ -12618,8 +12618,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_039"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_040
@@ -12640,8 +12640,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_040"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_041
@@ -12662,8 +12662,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_041"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_042
@@ -12684,8 +12684,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_042"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F0 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_043
@@ -12706,8 +12706,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_043"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_044
@@ -12728,8 +12728,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_044"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_045
@@ -12750,8 +12750,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_045"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_046
@@ -12772,8 +12772,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_046"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_047
@@ -12794,8 +12794,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_047"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_048
@@ -12818,8 +12818,8 @@ Ontologia:
           req.propriedade.nome: "TotalWattage"
           req.propriedade.tipo: "IFCPOWERMEASURE"
           req.propriedade.valor: "maior a 110"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_049
@@ -12842,8 +12842,8 @@ Ontologia:
           req.propriedade.nome: "TotalWattage"
           req.propriedade.tipo: "IFCPOWERMEASURE"
           req.propriedade.valor: "maior a 110"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_050
@@ -12866,8 +12866,8 @@ Ontologia:
           req.propriedade.nome: "TotalWattage"
           req.propriedade.tipo: "IFCPOWERMEASURE"
           req.propriedade.valor: "maior a 110"
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_051
@@ -12888,8 +12888,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_051"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F3 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_052
@@ -12910,8 +12910,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_052"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F4 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_053
@@ -12932,8 +12932,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_053"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F5 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_054
@@ -12954,8 +12954,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_054"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F6 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_055
@@ -12976,8 +12976,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_LUZ_055"
           ids.nome: "Requisito Luminotécnico"
           req.instrução: "Em Fase: F7 - Código: I-13 - Objeto: Luminária - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito Luminotécnico"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito Luminotécnico"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Quadros
@@ -12991,8 +12991,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Quadros"
           ids.nome: "Requisitos de Quadros de Elétrica"
           req.instrução: "Conteiner de especificações de Quadros elétricos do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Quadros de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Quadros de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_001
@@ -13015,8 +13015,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_002
@@ -13039,8 +13039,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_003
@@ -13063,8 +13063,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_004
@@ -13087,8 +13087,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_005
@@ -13111,8 +13111,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_006
@@ -13135,8 +13135,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_007
@@ -13159,8 +13159,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_008
@@ -13183,8 +13183,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_009
@@ -13205,8 +13205,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_009"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_010
@@ -13227,8 +13227,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_010"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_011
@@ -13249,8 +13249,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_011"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_012
@@ -13271,8 +13271,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_012"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_013
@@ -13293,8 +13293,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_013"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_014
@@ -13315,8 +13315,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_014"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_015
@@ -13337,8 +13337,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_015"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_016
@@ -13359,8 +13359,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_016"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_017
@@ -13381,8 +13381,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_017"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_018
@@ -13403,8 +13403,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_018"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_019
@@ -13425,8 +13425,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_019"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_020
@@ -13447,8 +13447,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_020"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_021
@@ -13469,8 +13469,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_021"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_022
@@ -13491,8 +13491,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_022"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_023
@@ -13513,8 +13513,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_023"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_024
@@ -13535,8 +13535,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_024"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_025
@@ -13557,8 +13557,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_025"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_026
@@ -13579,8 +13579,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_026"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_027
@@ -13601,8 +13601,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_027"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_028
@@ -13623,8 +13623,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_028"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_029
@@ -13645,8 +13645,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_029"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_030
@@ -13667,8 +13667,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_030"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_031
@@ -13689,8 +13689,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_031"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_032
@@ -13711,8 +13711,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_032"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_033
@@ -13733,8 +13733,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_033"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_034
@@ -13755,8 +13755,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_034"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_035
@@ -13776,8 +13776,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_035"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_036
@@ -13797,8 +13797,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_036"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_037
@@ -13818,8 +13818,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_037"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_038
@@ -13839,8 +13839,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_038"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_039
@@ -13860,8 +13860,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_039"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_040
@@ -13881,8 +13881,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_040"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_041
@@ -13903,8 +13903,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_041"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_042
@@ -13925,8 +13925,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_042"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_043
@@ -13947,8 +13947,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_043"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_044
@@ -13969,8 +13969,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_044"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_045
@@ -13991,8 +13991,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_045"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_046
@@ -14013,8 +14013,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_046"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_047
@@ -14035,8 +14035,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_047"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_048
@@ -14057,8 +14057,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_048"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_049
@@ -14078,8 +14078,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_049"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_050
@@ -14100,8 +14100,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_050"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_051
@@ -14122,8 +14122,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_051"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_052
@@ -14144,8 +14144,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_052"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_053
@@ -14166,8 +14166,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_053"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_054
@@ -14188,8 +14188,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_QUA_054"
           ids.nome: "Requisito de Quadro de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-07 - Objeto: Quadro de distribuição - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_055
@@ -14212,8 +14212,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Valor ID"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_056
@@ -14236,8 +14236,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Valor ID"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_057
@@ -14260,8 +14260,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Valor ID"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_058
@@ -14284,8 +14284,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "Valor ID"
-          ghk.natureza: "Requisito de Quadro de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Quadro de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_SPDA
@@ -14299,8 +14299,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_SPDA"
           ids.nome: "Requisitos de Aterramento de Elétrica"
           req.instrução: "Conteiner de especificações de Proteção de descargas atmosféricas do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_001
@@ -14322,8 +14322,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_002
@@ -14345,8 +14345,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_003
@@ -14368,8 +14368,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_004
@@ -14391,8 +14391,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_005
@@ -14414,8 +14414,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_006
@@ -14437,8 +14437,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_007
@@ -14460,8 +14460,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_008
@@ -14483,8 +14483,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_009
@@ -14504,8 +14504,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_009"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_010
@@ -14525,8 +14525,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_010"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_011
@@ -14546,8 +14546,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_011"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_012
@@ -14567,8 +14567,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_012"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_013
@@ -14588,8 +14588,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_013"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_014
@@ -14609,8 +14609,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_014"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_015
@@ -14630,8 +14630,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_015"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_016
@@ -14651,8 +14651,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_016"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_017
@@ -14672,8 +14672,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_017"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_018
@@ -14693,8 +14693,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_018"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_019
@@ -14714,8 +14714,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_019"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_020
@@ -14735,8 +14735,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_020"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_021
@@ -14756,8 +14756,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_021"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_022
@@ -14777,8 +14777,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_022"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_023
@@ -14798,8 +14798,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_023"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_024
@@ -14819,8 +14819,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_024"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_025
@@ -14840,8 +14840,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_025"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_026
@@ -14861,8 +14861,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_026"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_027
@@ -14882,8 +14882,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_027"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_028
@@ -14903,8 +14903,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_028"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_029
@@ -14923,8 +14923,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_029"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_030
@@ -14943,8 +14943,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_030"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_031
@@ -14963,8 +14963,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_031"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_032
@@ -14983,8 +14983,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_032"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_033
@@ -15003,8 +15003,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_033"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_034
@@ -15023,8 +15023,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_034"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_035
@@ -15044,8 +15044,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_035"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_036
@@ -15065,8 +15065,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_036"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_037
@@ -15086,8 +15086,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_037"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_038
@@ -15107,8 +15107,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_038"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_039
@@ -15128,8 +15128,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_039"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_040
@@ -15149,8 +15149,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_040"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_041
@@ -15170,8 +15170,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_041"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_042
@@ -15191,8 +15191,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_042"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_043
@@ -15212,8 +15212,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_043"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_044
@@ -15233,8 +15233,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_044"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_045
@@ -15254,8 +15254,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_045"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_046
@@ -15275,8 +15275,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_046"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_047
@@ -15296,8 +15296,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_047"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_048
@@ -15317,8 +15317,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_048"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_049
@@ -15338,8 +15338,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_049"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_050
@@ -15359,8 +15359,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ATE_050"
           ids.nome: "Requisito de Aterramento de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-19 - Objeto: SPDA (captação, descida, aterramento) - Requisito: O IDS 1.0 não distingue os elementos do SPDA dos demais IfcCableSegment e IfcJunctionBox - o pertencimento ao sistema de SPDA é conferido na análise técnica."
-          ghk.natureza: "Requisito de Aterramento de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aterramento de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ELE_Tomadas
@@ -15374,8 +15374,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Tomadas"
           ids.nome: "Requisitos de Tomadas de Elétrica"
           req.instrução: "Conteiner de especificações de Tomadas de elétrica do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Tomadas de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Tomadas de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_001
@@ -15398,8 +15398,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_002
@@ -15422,8 +15422,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_003
@@ -15446,8 +15446,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_004
@@ -15470,8 +15470,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_005
@@ -15494,8 +15494,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_006
@@ -15518,8 +15518,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_007
@@ -15542,8 +15542,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_008
@@ -15566,8 +15566,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_009
@@ -15588,8 +15588,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_009"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_010
@@ -15610,8 +15610,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_010"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_011
@@ -15632,8 +15632,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_011"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_012
@@ -15654,8 +15654,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_012"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_013
@@ -15676,8 +15676,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_013"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_014
@@ -15698,8 +15698,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_014"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_015
@@ -15720,8 +15720,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_015"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_016
@@ -15742,8 +15742,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_016"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_017
@@ -15764,8 +15764,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_017"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_018
@@ -15786,8 +15786,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_018"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_019
@@ -15808,8 +15808,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_019"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_020
@@ -15830,8 +15830,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_020"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_021
@@ -15852,8 +15852,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_021"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_022
@@ -15874,8 +15874,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_022"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_023
@@ -15896,8 +15896,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_023"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_024
@@ -15918,8 +15918,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_024"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_025
@@ -15940,8 +15940,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_025"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_026
@@ -15962,8 +15962,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_026"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_027
@@ -15984,8 +15984,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_027"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_028
@@ -16006,8 +16006,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_028"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_029
@@ -16027,8 +16027,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_029"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_030
@@ -16048,8 +16048,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_030"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_031
@@ -16069,8 +16069,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_031"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_032
@@ -16090,8 +16090,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_032"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_033
@@ -16111,8 +16111,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_033"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_034
@@ -16132,8 +16132,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_034"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_035
@@ -16154,8 +16154,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_035"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_036
@@ -16176,8 +16176,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_036"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F2 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_037
@@ -16198,8 +16198,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_037"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_038
@@ -16220,8 +16220,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_038"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_039
@@ -16242,8 +16242,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_039"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_040
@@ -16264,8 +16264,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_040"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_041
@@ -16286,8 +16286,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_041"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_042
@@ -16308,8 +16308,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_042"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F0 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_043
@@ -16330,8 +16330,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_043"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F3 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_044
@@ -16352,8 +16352,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_044"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_045
@@ -16374,8 +16374,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_045"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_046
@@ -16396,8 +16396,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_046"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_047
@@ -16418,8 +16418,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_047"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_048
@@ -16442,8 +16442,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfSockets"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_049
@@ -16466,8 +16466,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfSockets"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_050
@@ -16490,8 +16490,8 @@ Ontologia:
           req.propriedade.nome: "NumberOfSockets"
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_051
@@ -16514,8 +16514,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_051"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F4 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_052
@@ -16538,8 +16538,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_052"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F5 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_053
@@ -16562,8 +16562,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_053"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F6 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_054
@@ -16586,8 +16586,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TOM_054"
           ids.nome: "Requisito de Tomada de Elétrica"
           req.instrução: "Em Fase: F7 - Código: I-11 - Objeto: Tomada - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tomada de Elétrica"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tomada de Elétrica"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ESG_Equipamentos
@@ -16601,8 +16601,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ESG_Equipamentos"
           ids.nome: "Requisitos de Aparelhos Sanitários"
           req.instrução: "Conteiner de especificações de Equipamento sanitários do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Aparelhos Sanitários"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Aparelhos Sanitários"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_001
@@ -16625,8 +16625,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_002
@@ -16649,8 +16649,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_003
@@ -16673,8 +16673,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_004
@@ -16697,8 +16697,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_005
@@ -16721,8 +16721,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_006
@@ -16745,8 +16745,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_007
@@ -16769,8 +16769,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_008
@@ -16793,8 +16793,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_009
@@ -16815,8 +16815,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_009"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_010
@@ -16837,8 +16837,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_010"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_011
@@ -16859,8 +16859,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_011"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_012
@@ -16881,8 +16881,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_012"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_013
@@ -16903,8 +16903,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_013"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_014
@@ -16925,8 +16925,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_014"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_015
@@ -16947,8 +16947,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_015"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_016
@@ -16969,8 +16969,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_016"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_017
@@ -16991,8 +16991,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_017"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_018
@@ -17013,8 +17013,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_018"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_019
@@ -17035,8 +17035,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_019"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_020
@@ -17057,8 +17057,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_020"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_021
@@ -17079,8 +17079,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_021"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_022
@@ -17101,8 +17101,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_022"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_023
@@ -17123,8 +17123,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_023"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_024
@@ -17145,8 +17145,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_024"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_025
@@ -17167,8 +17167,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_025"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_026
@@ -17189,8 +17189,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_026"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_027
@@ -17211,8 +17211,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_027"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_028
@@ -17233,8 +17233,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_028"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_029
@@ -17254,8 +17254,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_029"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_030
@@ -17275,8 +17275,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_030"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_031
@@ -17296,8 +17296,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_031"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_032
@@ -17317,8 +17317,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_032"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_033
@@ -17338,8 +17338,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_033"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_034
@@ -17359,8 +17359,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_034"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_035
@@ -17381,8 +17381,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_035"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_036
@@ -17403,8 +17403,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_036"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F2 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_037
@@ -17425,8 +17425,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_037"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_038
@@ -17447,8 +17447,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_038"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_039
@@ -17469,8 +17469,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_039"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_040
@@ -17491,8 +17491,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_040"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_041
@@ -17513,8 +17513,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_041"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_042
@@ -17535,8 +17535,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_042"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F0 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_043
@@ -17557,8 +17557,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_043"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_044
@@ -17579,8 +17579,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_044"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_045
@@ -17601,8 +17601,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_045"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_046
@@ -17623,8 +17623,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_046"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_047
@@ -17645,8 +17645,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_047"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_048
@@ -17667,8 +17667,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_048"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F3 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_049
@@ -17689,8 +17689,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_049"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F4 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_050
@@ -17711,8 +17711,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_050"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F5 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_051
@@ -17733,8 +17733,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_051"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F6 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_052
@@ -17755,8 +17755,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_EQS_052"
           ids.nome: "Requisito de Aparelho Sanitário"
           req.instrução: "Em Fase: F7 - Código: A-11 - Objeto: Aparelho sanitário - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Aparelho Sanitário"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Aparelho Sanitário"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_ESG_Caixas
@@ -17770,8 +17770,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ESG_Caixas"
           ids.nome: "Requisitos de Caixas de Esgoto"
           req.instrução: "Conteiner de especificações de Caixas de esgoto do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Caixas de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Caixas de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_001
@@ -17794,8 +17794,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_002
@@ -17818,8 +17818,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_003
@@ -17842,8 +17842,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_004
@@ -17866,8 +17866,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_005
@@ -17890,8 +17890,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_006
@@ -17914,8 +17914,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_007
@@ -17938,8 +17938,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_008
@@ -17962,8 +17962,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_009
@@ -17984,8 +17984,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_009"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_010
@@ -18006,8 +18006,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_010"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_011
@@ -18028,8 +18028,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_011"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_012
@@ -18050,8 +18050,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_012"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_013
@@ -18072,8 +18072,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_013"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_014
@@ -18094,8 +18094,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_014"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_015
@@ -18116,8 +18116,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_015"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_016
@@ -18138,8 +18138,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_016"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_017
@@ -18160,8 +18160,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_017"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_018
@@ -18182,8 +18182,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_018"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_019
@@ -18204,8 +18204,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_019"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_020
@@ -18226,8 +18226,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_020"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_021
@@ -18248,8 +18248,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_021"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_022
@@ -18270,8 +18270,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_022"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_023
@@ -18292,8 +18292,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_023"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_024
@@ -18314,8 +18314,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_024"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_025
@@ -18336,8 +18336,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_025"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_026
@@ -18358,8 +18358,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_026"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_027
@@ -18380,8 +18380,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_027"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_028
@@ -18402,8 +18402,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_028"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_029
@@ -18423,8 +18423,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_029"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_030
@@ -18444,8 +18444,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_030"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_031
@@ -18465,8 +18465,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_031"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_032
@@ -18486,8 +18486,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_032"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_033
@@ -18507,8 +18507,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_033"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_034
@@ -18528,8 +18528,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_034"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_035
@@ -18550,8 +18550,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_035"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_036
@@ -18572,8 +18572,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_036"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_037
@@ -18594,8 +18594,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_037"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_038
@@ -18616,8 +18616,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_038"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_039
@@ -18638,8 +18638,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_039"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_040
@@ -18660,8 +18660,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_040"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_041
@@ -18682,8 +18682,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_041"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_042
@@ -18704,8 +18704,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_042"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_043
@@ -18726,8 +18726,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_043"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_044
@@ -18748,8 +18748,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_044"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_045
@@ -18770,8 +18770,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_045"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_046
@@ -18792,8 +18792,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_046"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_047
@@ -18814,8 +18814,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_047"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_048
@@ -18836,8 +18836,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_048"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_049
@@ -18858,8 +18858,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_049"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_050
@@ -18880,8 +18880,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_050"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_051
@@ -18902,8 +18902,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_051"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_052
@@ -18924,8 +18924,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CAI_052"
           ids.nome: "Requisito de Caixa de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-06 - Objeto: Caixa de inspeção ou gordura ou passagem - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Caixa de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Caixa de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_TUB_Esgotos
@@ -18939,8 +18939,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Esgotos"
           ids.nome: "Requisitos de Tubulações de Esgoto"
           req.instrução: "Conteiner de especificações de Tubulações de esgoto do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Tubulações de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Tubulações de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_001
@@ -18963,8 +18963,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_002
@@ -18987,8 +18987,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_003
@@ -19011,8 +19011,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_004
@@ -19035,8 +19035,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_005
@@ -19059,8 +19059,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_006
@@ -19083,8 +19083,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_007
@@ -19107,8 +19107,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_008
@@ -19131,8 +19131,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_009
@@ -19153,8 +19153,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_009"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_010
@@ -19175,8 +19175,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_010"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_011
@@ -19197,8 +19197,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_011"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_012
@@ -19219,8 +19219,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_012"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_013
@@ -19241,8 +19241,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_013"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_014
@@ -19263,8 +19263,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_014"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_015
@@ -19285,8 +19285,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_015"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_016
@@ -19307,8 +19307,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_016"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_017
@@ -19329,8 +19329,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_017"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_018
@@ -19351,8 +19351,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_018"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_019
@@ -19373,8 +19373,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_019"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_020
@@ -19395,8 +19395,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_020"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_021
@@ -19417,8 +19417,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_021"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_022
@@ -19439,8 +19439,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_022"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_023
@@ -19461,8 +19461,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_023"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_024
@@ -19483,8 +19483,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_024"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_025
@@ -19505,8 +19505,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_025"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_026
@@ -19527,8 +19527,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_026"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_027
@@ -19549,8 +19549,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_027"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_028
@@ -19571,8 +19571,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_028"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_029
@@ -19592,8 +19592,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_029"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_030
@@ -19613,8 +19613,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_030"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_031
@@ -19634,8 +19634,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_031"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_032
@@ -19655,8 +19655,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_032"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_033
@@ -19676,8 +19676,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_033"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_034
@@ -19697,8 +19697,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_034"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_035
@@ -19719,8 +19719,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_035"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_036
@@ -19741,8 +19741,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_036"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F2 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_037
@@ -19763,8 +19763,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_037"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_038
@@ -19785,8 +19785,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_038"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_039
@@ -19807,8 +19807,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_039"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_040
@@ -19829,8 +19829,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_040"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_041
@@ -19851,8 +19851,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_041"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_042
@@ -19873,8 +19873,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_042"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F0 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_043
@@ -19895,8 +19895,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_043"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_044
@@ -19917,8 +19917,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_044"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_045
@@ -19939,8 +19939,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_045"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_046
@@ -19961,8 +19961,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_046"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_047
@@ -19983,8 +19983,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_047"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_048
@@ -20007,8 +20007,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_049
@@ -20031,8 +20031,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_050
@@ -20055,8 +20055,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_051
@@ -20079,8 +20079,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_052
@@ -20103,8 +20103,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_053
@@ -20127,8 +20127,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_054
@@ -20151,8 +20151,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_055
@@ -20175,8 +20175,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_056
@@ -20199,8 +20199,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_056"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F3 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_057
@@ -20223,8 +20223,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_057"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F4 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_058
@@ -20247,8 +20247,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_058"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F5 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_059
@@ -20271,8 +20271,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_059"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F6 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_060
@@ -20295,8 +20295,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ESG_060"
           ids.nome: "Requisito de Tubulação de Esgoto"
           req.instrução: "Em Fase: F7 - Código: I-05 - Objeto: Tubulação de esgoto ou pluvial - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubulação de Esgoto"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubulação de Esgoto"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_TUB_Conexões
@@ -20310,8 +20310,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Conexões"
           ids.nome: "Requisitos de Conexões de Tubulações"
           req.instrução: "Conteiner de especificações de Conexões hidráulicas do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Conexões de Tubulações"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Conexões de Tubulações"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_001
@@ -20333,8 +20333,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_002
@@ -20356,8 +20356,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_003
@@ -20379,8 +20379,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_004
@@ -20402,8 +20402,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_005
@@ -20425,8 +20425,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_006
@@ -20448,8 +20448,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_007
@@ -20471,8 +20471,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_008
@@ -20494,8 +20494,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_009
@@ -20515,8 +20515,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_009"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_010
@@ -20536,8 +20536,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_010"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_011
@@ -20557,8 +20557,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_011"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_012
@@ -20578,8 +20578,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_012"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_013
@@ -20599,8 +20599,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_013"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_014
@@ -20620,8 +20620,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_014"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_015
@@ -20641,8 +20641,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_015"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_016
@@ -20662,8 +20662,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_016"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_017
@@ -20683,8 +20683,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_017"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_018
@@ -20704,8 +20704,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_018"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_019
@@ -20725,8 +20725,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_019"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_020
@@ -20746,8 +20746,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_020"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_021
@@ -20767,8 +20767,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_021"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_022
@@ -20788,8 +20788,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_022"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_023
@@ -20809,8 +20809,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_023"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_024
@@ -20830,8 +20830,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_024"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_025
@@ -20851,8 +20851,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_025"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_026
@@ -20872,8 +20872,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_026"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_027
@@ -20893,8 +20893,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_027"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_028
@@ -20914,8 +20914,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_028"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_029
@@ -20934,8 +20934,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_029"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_030
@@ -20954,8 +20954,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_030"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_031
@@ -20974,8 +20974,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_031"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_032
@@ -20994,8 +20994,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_032"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_033
@@ -21014,8 +21014,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_033"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_034
@@ -21034,8 +21034,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_034"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_035
@@ -21055,8 +21055,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_035"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_036
@@ -21076,8 +21076,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_036"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F2 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_037
@@ -21097,8 +21097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_037"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_038
@@ -21118,8 +21118,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_038"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_039
@@ -21139,8 +21139,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_039"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_040
@@ -21160,8 +21160,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_040"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_041
@@ -21181,8 +21181,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_041"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_042
@@ -21202,8 +21202,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_042"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F0 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_043
@@ -21223,8 +21223,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_043"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F3 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_044
@@ -21244,8 +21244,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_044"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_045
@@ -21265,8 +21265,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_045"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_046
@@ -21286,8 +21286,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_046"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_047
@@ -21307,8 +21307,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_047"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_048
@@ -21328,8 +21328,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_048"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F4 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_049
@@ -21349,8 +21349,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_049"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F5 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_050
@@ -21370,8 +21370,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_050"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F6 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_051
@@ -21391,8 +21391,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_CNX_051"
           ids.nome: "Requisito de Conexão de Tubulação"
           req.instrução: "Em Fase: F7 - Código: I-02 - Objeto: Conexão hidráulica - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Conexão de Tubulação"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Conexão de Tubulação"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_TUB_Válvulas
@@ -21406,8 +21406,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Válvulas"
           ids.nome: "Requisitos de Válvulas"
           req.instrução: "Conteiner de especificações de Válvulas e registros de hidráulica do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Válvulas"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Válvulas"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_001
@@ -21429,8 +21429,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_002
@@ -21452,8 +21452,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_003
@@ -21475,8 +21475,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_004
@@ -21498,8 +21498,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_005
@@ -21521,8 +21521,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_006
@@ -21544,8 +21544,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_007
@@ -21567,8 +21567,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_008
@@ -21590,8 +21590,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_009
@@ -21611,8 +21611,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_009"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_010
@@ -21632,8 +21632,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_010"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_011
@@ -21653,8 +21653,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_011"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_012
@@ -21674,8 +21674,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_012"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_013
@@ -21695,8 +21695,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_013"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_014
@@ -21716,8 +21716,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_014"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_015
@@ -21737,8 +21737,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_015"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_016
@@ -21758,8 +21758,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_016"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_017
@@ -21779,8 +21779,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_017"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_018
@@ -21800,8 +21800,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_018"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_019
@@ -21821,8 +21821,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_019"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_020
@@ -21842,8 +21842,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_020"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_021
@@ -21863,8 +21863,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_021"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_022
@@ -21884,8 +21884,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_022"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_023
@@ -21905,8 +21905,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_023"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_024
@@ -21926,8 +21926,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_024"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_025
@@ -21947,8 +21947,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_025"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_026
@@ -21968,8 +21968,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_026"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_027
@@ -21989,8 +21989,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_027"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_028
@@ -22010,8 +22010,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_028"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_029
@@ -22030,8 +22030,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_029"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_030
@@ -22050,8 +22050,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_030"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_031
@@ -22070,8 +22070,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_031"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_032
@@ -22090,8 +22090,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_032"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_033
@@ -22110,8 +22110,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_033"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_034
@@ -22130,8 +22130,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_034"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_035
@@ -22151,8 +22151,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_035"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_036
@@ -22172,8 +22172,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_036"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F2 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_037
@@ -22193,8 +22193,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_037"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_038
@@ -22214,8 +22214,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_038"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_039
@@ -22235,8 +22235,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_039"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_040
@@ -22256,8 +22256,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_040"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_041
@@ -22277,8 +22277,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_041"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_042
@@ -22298,8 +22298,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_042"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F0 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_043
@@ -22319,8 +22319,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_043"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F3 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_044
@@ -22340,8 +22340,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_044"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F4 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_045
@@ -22361,8 +22361,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_045"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F5 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_046
@@ -22382,8 +22382,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_046"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F6 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_047
@@ -22403,8 +22403,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_VAL_047"
           ids.nome: "Requisito de Válvula"
           req.instrução: "Em Fase: F7 - Código: I-03 - Objeto: Registro ou válvula - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_048
@@ -22426,8 +22426,8 @@ Ontologia:
           req.propriedade.nome: "Size"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_049
@@ -22449,8 +22449,8 @@ Ontologia:
           req.propriedade.nome: "Size"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_050
@@ -22472,8 +22472,8 @@ Ontologia:
           req.propriedade.nome: "Size"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Válvula"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Válvula"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_TUB_Reservatórios
@@ -22487,8 +22487,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Reservatórios"
           ids.nome: "Requisitos de Reservatórios"
           req.instrução: "Conteiner de especificações de Reservatórios de água do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Reservatórios"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Reservatórios"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_001
@@ -22511,8 +22511,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_002
@@ -22535,8 +22535,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_003
@@ -22559,8 +22559,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_004
@@ -22583,8 +22583,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_005
@@ -22607,8 +22607,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_006
@@ -22631,8 +22631,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_007
@@ -22655,8 +22655,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_008
@@ -22679,8 +22679,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_009
@@ -22701,8 +22701,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_009"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_010
@@ -22723,8 +22723,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_010"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_011
@@ -22745,8 +22745,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_011"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_012
@@ -22767,8 +22767,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_012"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_013
@@ -22789,8 +22789,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_013"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_014
@@ -22811,8 +22811,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_014"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_015
@@ -22833,8 +22833,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_015"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_016
@@ -22855,8 +22855,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_016"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_017
@@ -22877,8 +22877,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_017"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_018
@@ -22899,8 +22899,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_018"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_019
@@ -22921,8 +22921,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_019"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_020
@@ -22943,8 +22943,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_020"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_021
@@ -22965,8 +22965,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_021"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_022
@@ -22987,8 +22987,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_022"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_023
@@ -23009,8 +23009,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_023"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_024
@@ -23031,8 +23031,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_024"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_025
@@ -23053,8 +23053,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_025"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_026
@@ -23075,8 +23075,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_026"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_027
@@ -23097,8 +23097,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_027"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_028
@@ -23119,8 +23119,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_028"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_029
@@ -23140,8 +23140,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_029"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_030
@@ -23161,8 +23161,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_030"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_031
@@ -23182,8 +23182,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_031"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_032
@@ -23203,8 +23203,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_032"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_033
@@ -23224,8 +23224,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_033"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_034
@@ -23245,8 +23245,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_034"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_035
@@ -23267,8 +23267,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_035"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_036
@@ -23289,8 +23289,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_036"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_037
@@ -23311,8 +23311,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_037"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_038
@@ -23333,8 +23333,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_038"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_039
@@ -23355,8 +23355,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_039"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_040
@@ -23377,8 +23377,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_040"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_041
@@ -23399,8 +23399,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_041"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_042
@@ -23421,8 +23421,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_042"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F0 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_043
@@ -23443,8 +23443,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_043"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F2 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_044
@@ -23465,8 +23465,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_044"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F3 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_045
@@ -23487,8 +23487,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_045"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F4 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_046
@@ -23509,8 +23509,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_046"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F5 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_047
@@ -23531,8 +23531,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_047"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F6 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_048
@@ -23553,8 +23553,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_RES_048"
           ids.nome: "Requisito de Reservatório"
           req.instrução: "Em Fase: F7 - Código: I-04 - Objeto: Reservatório - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_049
@@ -23577,8 +23577,8 @@ Ontologia:
           req.propriedade.nome: "TankNominalCapacity"
           req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_050
@@ -23601,8 +23601,8 @@ Ontologia:
           req.propriedade.nome: "TankNominalCapacity"
           req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_051
@@ -23625,8 +23625,8 @@ Ontologia:
           req.propriedade.nome: "TankNominalCapacity"
           req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_052
@@ -23649,8 +23649,8 @@ Ontologia:
           req.propriedade.nome: "TankNominalCapacity"
           req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Reservatório"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Reservatório"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_TUB_Hidráulicas
@@ -23664,8 +23664,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Hidráulicas"
           ids.nome: "Requisitos de Tubos"
           req.instrução: "Conteiner de especificações de Tubulação hidráulica do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Tubos"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Tubos"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_001
@@ -23688,8 +23688,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_002
@@ -23712,8 +23712,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_003
@@ -23736,8 +23736,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_004
@@ -23760,8 +23760,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_005
@@ -23784,8 +23784,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_006
@@ -23808,8 +23808,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_007
@@ -23832,8 +23832,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_008
@@ -23856,8 +23856,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_009
@@ -23878,8 +23878,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_009"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_010
@@ -23900,8 +23900,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_010"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_011
@@ -23922,8 +23922,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_011"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_012
@@ -23944,8 +23944,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_012"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_013
@@ -23966,8 +23966,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_013"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_014
@@ -23988,8 +23988,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_014"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_015
@@ -24010,8 +24010,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_015"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_016
@@ -24032,8 +24032,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_016"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_017
@@ -24054,8 +24054,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_017"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_018
@@ -24076,8 +24076,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_018"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_019
@@ -24098,8 +24098,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_019"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_020
@@ -24120,8 +24120,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_020"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_021
@@ -24142,8 +24142,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_021"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_022
@@ -24164,8 +24164,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_022"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_023
@@ -24186,8 +24186,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_023"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_024
@@ -24208,8 +24208,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_024"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_025
@@ -24230,8 +24230,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_025"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_026
@@ -24252,8 +24252,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_026"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_027
@@ -24274,8 +24274,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_027"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_028
@@ -24296,8 +24296,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_028"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_029
@@ -24317,8 +24317,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_029"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_030
@@ -24338,8 +24338,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_030"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_031
@@ -24359,8 +24359,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_031"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_032
@@ -24380,8 +24380,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_032"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_033
@@ -24401,8 +24401,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_033"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_034
@@ -24422,8 +24422,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_034"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_035
@@ -24444,8 +24444,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_035"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_036
@@ -24466,8 +24466,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_036"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F2 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_037
@@ -24488,8 +24488,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_037"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_038
@@ -24510,8 +24510,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_038"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_039
@@ -24532,8 +24532,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_039"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_040
@@ -24554,8 +24554,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_040"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_041
@@ -24576,8 +24576,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_041"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_042
@@ -24598,8 +24598,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_042"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F0 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_043
@@ -24620,8 +24620,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_043"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_044
@@ -24642,8 +24642,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_044"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_045
@@ -24664,8 +24664,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_045"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_046
@@ -24686,8 +24686,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_046"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_047
@@ -24708,8 +24708,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_047"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_048
@@ -24731,8 +24731,8 @@ Ontologia:
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
           req.material: "[ Alumínio : Aço : Madeira : FoFo ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_049
@@ -24754,8 +24754,8 @@ Ontologia:
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
           req.material: "[ Alumínio : Aço : Madeira : FoFo ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_050
@@ -24777,8 +24777,8 @@ Ontologia:
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
           req.material: "[ Alumínio : Aço : Madeira : FoFo ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_051
@@ -24800,8 +24800,8 @@ Ontologia:
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Presença de material - composição verificada na Verificação_T."
           req.material: "[ Alumínio : Aço : Madeira : FoFo ]"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_052
@@ -24824,8 +24824,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_053
@@ -24848,8 +24848,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_054
@@ -24872,8 +24872,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_055
@@ -24896,8 +24896,8 @@ Ontologia:
           req.propriedade.nome: "NominalDiameter"
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_056
@@ -24920,8 +24920,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_057
@@ -24944,8 +24944,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_058
@@ -24968,8 +24968,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_059
@@ -24992,8 +24992,8 @@ Ontologia:
           req.propriedade.nome: "Length"
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_060
@@ -25016,8 +25016,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_060"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F3 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_061
@@ -25040,8 +25040,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_061"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F4 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_062
@@ -25064,8 +25064,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_062"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F5 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_063
@@ -25088,8 +25088,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_063"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F6 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_064
@@ -25112,8 +25112,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_TUB_064"
           ids.nome: "Requisito de Tubo"
           req.instrução: "Em Fase: F7 - Código: I-01 - Objeto: Tubulação de água - Requisito: Parte de um sistema de distribuição."
-          ghk.natureza: "Requisito de Tubo"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Tubo"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_INC_Combate
@@ -25127,8 +25127,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_INC_Combate"
           ids.nome: "Requisitos de Combate a Incêndio"
           req.instrução: "Conteiner de especificações de Combate a incêndio do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_001
@@ -25151,8 +25151,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_002
@@ -25175,8 +25175,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_003
@@ -25199,8 +25199,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_004
@@ -25223,8 +25223,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_005
@@ -25247,8 +25247,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_006
@@ -25271,8 +25271,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_007
@@ -25295,8 +25295,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_008
@@ -25319,8 +25319,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_009
@@ -25341,8 +25341,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_009"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_010
@@ -25363,8 +25363,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_010"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_011
@@ -25385,8 +25385,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_011"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_012
@@ -25407,8 +25407,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_012"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_013
@@ -25429,8 +25429,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_013"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_014
@@ -25451,8 +25451,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_014"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_015
@@ -25473,8 +25473,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_015"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_016
@@ -25495,8 +25495,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_016"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_017
@@ -25517,8 +25517,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_017"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_018
@@ -25539,8 +25539,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_018"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_019
@@ -25561,8 +25561,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_019"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_020
@@ -25583,8 +25583,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_020"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_021
@@ -25605,8 +25605,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_021"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_022
@@ -25627,8 +25627,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_022"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_023
@@ -25649,8 +25649,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_023"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_024
@@ -25671,8 +25671,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_024"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_025
@@ -25693,8 +25693,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_025"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_026
@@ -25715,8 +25715,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_026"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_027
@@ -25737,8 +25737,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_027"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_028
@@ -25759,8 +25759,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_028"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_029
@@ -25780,8 +25780,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_029"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_030
@@ -25801,8 +25801,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_030"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_031
@@ -25822,8 +25822,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_031"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_032
@@ -25843,8 +25843,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_032"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_033
@@ -25864,8 +25864,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_033"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_034
@@ -25885,8 +25885,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_034"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_035
@@ -25907,8 +25907,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_035"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_036
@@ -25929,8 +25929,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_036"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_037
@@ -25951,8 +25951,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_037"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_038
@@ -25973,8 +25973,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_038"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_039
@@ -25995,8 +25995,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_039"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_040
@@ -26017,8 +26017,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_040"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_041
@@ -26039,8 +26039,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_041"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_042
@@ -26061,8 +26061,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_042"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_043
@@ -26083,8 +26083,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_043"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_044
@@ -26105,8 +26105,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_044"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_045
@@ -26127,8 +26127,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_045"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_046
@@ -26149,8 +26149,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_046"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_047
@@ -26171,8 +26171,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_047"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_048
@@ -26193,8 +26193,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_048"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_049
@@ -26215,8 +26215,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_049"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_050
@@ -26237,8 +26237,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_050"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_051
@@ -26259,8 +26259,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_051"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_052
@@ -26281,8 +26281,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_ICB_052"
           ids.nome: "Requisito de Combate a Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-17 - Objeto: Hidrante ou extintor - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Combate a Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Combate a Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: BR_Req_de_INC_Deteccão
@@ -26296,8 +26296,8 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_INC_Deteccão"
           ids.nome: "Requisitos de Detecção de Incêndio"
           req.instrução: "Conteiner de especificações de Detetores de Incêndio do projeto. Em Fase de revisão."
-          ghk.natureza: "Requisitos de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisitos de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_001
@@ -26320,8 +26320,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_002
@@ -26344,8 +26344,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_003
@@ -26368,8 +26368,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_004
@@ -26392,8 +26392,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_005
@@ -26416,8 +26416,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_006
@@ -26440,8 +26440,8 @@ Ontologia:
           req.propriedade.nome: "CodigoEAP"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_007
@@ -26464,8 +26464,8 @@ Ontologia:
           req.propriedade.nome: "StatusExecucao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_008
@@ -26488,8 +26488,8 @@ Ontologia:
           req.propriedade.nome: "DataConclusao"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_009
@@ -26510,8 +26510,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_009"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_010
@@ -26532,8 +26532,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_010"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_011
@@ -26554,8 +26554,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_011"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_012
@@ -26576,8 +26576,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_012"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_013
@@ -26598,8 +26598,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_013"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_014
@@ -26620,8 +26620,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_014"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_015
@@ -26642,8 +26642,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_015"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_016
@@ -26664,8 +26664,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_016"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_017
@@ -26686,8 +26686,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_017"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_018
@@ -26708,8 +26708,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_018"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_019
@@ -26730,8 +26730,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_019"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_020
@@ -26752,8 +26752,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_020"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_021
@@ -26774,8 +26774,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_021"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_022
@@ -26796,8 +26796,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_022"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_023
@@ -26818,8 +26818,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_023"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_024
@@ -26840,8 +26840,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_024"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_025
@@ -26862,8 +26862,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_025"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_026
@@ -26884,8 +26884,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_026"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: GlobalId exigido - Verificação técnica."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_027
@@ -26906,8 +26906,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_027"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_028
@@ -26928,8 +26928,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_028"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Atributo exigido."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_029
@@ -26949,8 +26949,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_029"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_030
@@ -26970,8 +26970,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_030"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_031
@@ -26991,8 +26991,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_031"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_032
@@ -27012,8 +27012,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_032"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_033
@@ -27033,8 +27033,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_033"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_034
@@ -27054,8 +27054,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_034"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Classificação - Sistema declarado na ficha e fases Apêndice C (RQ-6.12) - Admitir Código de nível superior quando não houver no sistema (RQ-6.13). Confere parte requerente ou IDS próprio do órgão."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_035
@@ -27076,8 +27076,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_035"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_036
@@ -27098,8 +27098,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_036"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F2 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_037
@@ -27120,8 +27120,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_037"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F3 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_038
@@ -27142,8 +27142,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_038"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_039
@@ -27164,8 +27164,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_039"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_040
@@ -27186,8 +27186,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_040"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_041
@@ -27208,8 +27208,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_041"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Parte de Andar."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_042
@@ -27230,8 +27230,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_042"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F0 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_043
@@ -27252,8 +27252,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_043"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_044
@@ -27274,8 +27274,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_044"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_045
@@ -27296,8 +27296,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_045"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_046
@@ -27318,8 +27318,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_046"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Informação geométrica - Verificar em coordenação / inspeção não IDS."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_047
@@ -27340,8 +27340,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_047"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F4 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_048
@@ -27362,8 +27362,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_048"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F5 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_049
@@ -27384,8 +27384,8 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_049"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F6 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_050
@@ -27406,7 +27406,7 @@ Ontologia:
           ids.id: "BIM_BR - Req_IDT_050"
           ids.nome: "Requisito de Detecção de Incêndio"
           req.instrução: "Em Fase: F7 - Código: I-18 - Objeto: Detector ou alarme ou sinalização de emergência - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos - IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
-          ghk.natureza: "Requisito de Detecção de Incêndio"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "Requisito de Detecção de Incêndio"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
 ---
