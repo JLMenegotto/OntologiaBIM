@@ -411,14 +411,12 @@
 				<property  dataType="IFCLABEL"  cardinality="required">
 					<propertySet><simpleValue>Pset_WallCommon</simpleValue></propertySet>
 					<baseName><simpleValue>FireRating</simpleValue></baseName>
-						<value>
 							<xs:restriction base="xs:string">
 								<xs:enumeration value="30 min"/>
 								<xs:enumeration value="60 min"/>
 								<xs:enumeration value="90 min"/>
 								<xs:enumeration value="120 min"/>
 							</xs:restriction>
-						</value>
 				</property>
 			</requirements>
 		</specification>
@@ -639,14 +637,12 @@
 				<property  dataType="IFCIDENTIFIER"  cardinality="required">
 					<propertySet><simpleValue>Pset_WindowCommon</simpleValue></propertySet>
 					<baseName><simpleValue>Reference</simpleValue></baseName>
-						<value>
 							<xs:restriction base="xs:string">
 								<xs:enumeration value="CT_JAN_120x120"/>
 								<xs:enumeration value="CT_JAN_240x120"/>
 								<xs:enumeration value="CT_JAN_125x60"/>
 								<xs:enumeration value="CT_JAN_120x300"/>
 							</xs:restriction>
-						</value>
 				</property>
 				<material  cardinality="required">
 					<value><simpleValue>Alumínio</simpleValue></value>
@@ -692,34 +688,30 @@
 		</specification>
 
 		<!-- Material proibido. -->
-		<specification name="[ Amianto : amianto: Asbesto : asbesto ]" ifcVersion="IFC4x3_ADD2" identifier="Req_Mat_Proibido_01" description="Material proibido.">
+		<specification name="[ Amianto | amianto | Asbesto | asbesto ]" ifcVersion="IFC4x3_ADD2" identifier="Req_Mat_Proibido_01" description="Material proibido.">
 			<applicability>
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
 				</entity>
 				<attribute>
 					<name><simpleValue>Name</simpleValue></name>
-						<value>
 							<xs:restriction base="xs:string">
 								<xs:enumeration value="Amianto"/>
 								<xs:enumeration value="amianto"/>
 								<xs:enumeration value="Asbesto"/>
 								<xs:enumeration value="asbesto"/>
 							</xs:restriction>
-						</value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<attribute  cardinality="prohibited">
 					<name><simpleValue>Name</simpleValue></name>
-						<value>
 							<xs:restriction base="xs:string">
 								<xs:enumeration value="Amianto"/>
 								<xs:enumeration value="amianto"/>
 								<xs:enumeration value="Asbesto"/>
 								<xs:enumeration value="asbesto"/>
 							</xs:restriction>
-						</value>
 				</attribute>
 			</requirements>
 		</specification>
