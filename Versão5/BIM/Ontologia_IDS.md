@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 9:30:14
+data: 26/12/2026 9:46:53
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 9:29:22"
+          DataHora: "26/12/2026 9:45:55"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3954,7 +3954,7 @@ Ontologia:
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
-          req.propriedade.valor: "[30 min : 60 min : 90 min : 120 min ]"
+          req.propriedade.valor: "[30 min | 60 min | 90 min | 120 min ]"
           objeto: "parede"
           gherkin.ação: "[ selecionar : ordenar ]"
 
@@ -4194,7 +4194,7 @@ Ontologia:
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"
+          req.propriedade.valor: "[ CT_JAN_120x120 | CT_JAN_240x120 | CT_JAN_125x60 | CT_JAN_120x300 ]"
           objeto: "janela"
           gherkin.ação: "[ selecionar : verificar ]"
 
@@ -4256,14 +4256,14 @@ Ontologia:
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
           ids.atributo.nome: "Name"
-          ids.atributo.valor: "[ Amianto : amianto: Asbesto : asbesto ]"
+          ids.atributo.valor: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.atributo.nome: "Name"
-          req.atributo.valor: "[ Amianto : amianto: Asbesto : asbesto ]"
+          req.atributo.valor: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.cardinalidade: "prohibited"
           ids.id: "Req_Mat_Proibido_01"
-          ids.nome: "[ Amianto : amianto: Asbesto : asbesto ]"
+          ids.nome: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.instrução: "Material proibido."
-          req.pset: "Pset_MaterialCommon"
+          objeto: "material proibido"
           gherkin.ação: "[ selecionar : verificar ]"
 
 ---
