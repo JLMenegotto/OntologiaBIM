@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 7:37:54
+data: 26/12/2026 7:51:55
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 7:36:59"
+          DataHora: "26/12/2026 7:51:01"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3544,6 +3544,7 @@ Ontologia:
         nome: IDS_Projeto_A
         classe: Raiz.IDS
         Fatos:
+          é.pertencente.a: "BIM"
           ids.seção.especificação: "raiz IDS"
           método.revit: "IDS_IDS_Abre"
           ids.descrição: "Especificação IDS do projeto CT da UFRJ"
@@ -3587,8 +3588,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
-          ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular área : verificar ]"
+          objeto: "ambiente"
+          gherkin.ação: "[ selecionar : calcular área : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_02
@@ -3618,8 +3619,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
-          ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular área : verificar ]"
+          objeto: "ambiente"
+          gherkin.ação: "[ selecionar : calcular área : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_03
@@ -3649,8 +3650,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
-          ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular área : verificar ]"
+          objeto: "ambiente"
+          gherkin.ação: "[ selecionar : calcular área : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_04
@@ -3680,8 +3681,8 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
-          ghk.natureza: "ambiente"
-          ghk.ações: "[ selecionar : calcular área : verificar ]"
+          objeto: "ambiente"
+          gherkin.ação: "[ selecionar : calcular área : verificar ]"
 
     - Indivíduo:
         nome: Req_de_Materiais
@@ -3823,8 +3824,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_Par_02
@@ -3854,8 +3855,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_Par_03
@@ -3885,8 +3886,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_Par_04
@@ -3916,8 +3917,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
@@ -3955,8 +3956,8 @@ Ontologia:
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min : 60 min : 90 min : 120 min ]"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar : ordenar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_de_Portas
@@ -3991,8 +3992,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_60"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_02
@@ -4019,8 +4020,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_70"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_03
@@ -4047,8 +4048,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_04
@@ -4075,8 +4076,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_05
@@ -4103,8 +4104,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_120_DUP"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_06
@@ -4131,8 +4132,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80_ACU"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_Por_07
@@ -4159,8 +4160,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90_VIS"
-          ghk.natureza: "porta"
-          ghk.ações: "[ selecionar : contar ]"
+          objeto: "porta"
+          gherkin.ação: "[ selecionar : contar ]"
 
     - Indivíduo:
         nome: Req_de_Janelas
@@ -4195,8 +4196,8 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 : CT_JAN_240x120 : CT_JAN_125x60 : CT_JAN_120x300 ]"
-          ghk.natureza: "janela"
-          ghk.ações: "[ selecionar : verificar ]"
+          objeto: "janela"
+          gherkin.ação: "[ selecionar : verificar ]"
 
     - Indivíduo:
         nome: Req_Predial
@@ -4234,8 +4235,8 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
-          ghk.natureza: "parede"
-          ghk.ações: "[ selecionar ]"
+          objeto: "parede"
+          gherkin.ação: "[ selecionar ]"
 
     - Indivíduo:
         nome: Req_de_NãoUsar
