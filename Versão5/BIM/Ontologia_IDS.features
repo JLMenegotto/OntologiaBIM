@@ -7,264 +7,452 @@
 # Exemplos de ações estruturadas e escritas em GHERKIN 
 # ----------------------------------------------------- 
 # -----------------------------
-Funcionalidade: CALCULAR ÁREA MÍNIMA DE QUARTOS do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE QUARTOS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCSPACE
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCSPACE
-      Dado que o indivíduo REQ_AMB_01 é do tipo de classe ontológica REQUER.AMBIENTE
-      E que é representado pela entidade IFC IFCSPACE
-      E o atributo NAME é igual a REGEX QUARTO.*
-      Entao o objeto AMBIENTE nomeado como REGEX QUARTO.* deve classificar com código igual a 4A.19.01.01 do sistema de classificação NBR-15965-4A
-      E a propriedade NETFLOORAREA é MAIOR A 10
-      Quando CALCULAR ÁREA o objeto AMBIENTE
-      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
-      E o dado será expresso como IFCAREAMEASURE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA AMBIENTE
+    Dado que podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao o atributo NAME da entidade IFCSPACE deve ser igual a REGEX QUARTO.*
+    Quando o objeto AMBIENTE é nomeado como REGEX QUARTO.*
+    Entao deve classificar por NBR-15965-4A com código igual a 4A.19.01.01
 # -----------------------------
-Funcionalidade: CALCULAR ÁREA MÍNIMA DE SALAS do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE QUARTOS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCSPACE
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCSPACE
-      Dado que o indivíduo REQ_AMB_02 é do tipo de classe ontológica REQUER.AMBIENTE
-      E que é representado pela entidade IFC IFCSPACE
-      E o atributo NAME é igual a REGEX SALA.*
-      Entao o objeto AMBIENTE nomeado como REGEX SALA.* deve classificar com código igual a 4A.19.01.07 do sistema de classificação NBR-15965-4A
-      E a propriedade NETFLOORAREA é 30
-      Quando CALCULAR ÁREA o objeto AMBIENTE
-      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
-      E o dado será expresso como IFCAREAMEASURE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA NETFLOORAREA
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E que a entidade IFCSPACE possui uma propriedade NETFLOORAREA
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao a propriedade NETFLOORAREA deve estar preenchida
+    E o seu valor deve ser igual a MAIOR A 10
+    E o dado é expresso como IFCAREAMEASURE
 # -----------------------------
-Funcionalidade: CALCULAR ÁREA MÍNIMA DE BANHEIROS do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE QUARTOS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCSPACE
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCSPACE
-      Dado que o indivíduo REQ_AMB_03 é do tipo de classe ontológica REQUER.AMBIENTE
-      E que é representado pela entidade IFC IFCSPACE
-      E o atributo NAME é igual a BANHEIRO
-      Entao o objeto AMBIENTE nomeado como BANHEIRO deve classificar com código igual a 4A.19.04.07 do sistema de classificação NBR-15965-4A
-      E a propriedade NETFLOORAREA é MAIOR A 3
-      Quando CALCULAR ÁREA o objeto AMBIENTE
-      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
-      E o dado será expresso como IFCAREAMEASURE
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: CALCULAR ÁREA MÍNIMA DE COZINHAS do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE SALAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCSPACE
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCSPACE
-      Dado que o indivíduo REQ_AMB_04 é do tipo de classe ontológica REQUER.AMBIENTE
-      E que é representado pela entidade IFC IFCSPACE
-      E o atributo NAME é igual a COZINHA
-      Entao o objeto AMBIENTE nomeado como COZINHA deve classificar com código igual a 4A.19.01.25 do sistema de classificação NBR-15965-4A
-      E a propriedade NETFLOORAREA é 8
-      Quando CALCULAR ÁREA o objeto AMBIENTE
-      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
-      E o dado será expresso como IFCAREAMEASURE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA AMBIENTE
+    Dado que podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao o atributo NAME da entidade IFCSPACE deve ser igual a REGEX SALA.*
+    Quando o objeto AMBIENTE é nomeado como REGEX SALA.*
+    Entao deve classificar por NBR-15965-4A com código igual a 4A.19.01.07
 # -----------------------------
-Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE SALAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_PAR_01 é do tipo de classe ontológica REQUER.PAREDE
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a PAREDE 10CM
-      Entao o objeto PAREDE nomeado como PAREDE 10CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_PAR_10
-      Quando ORDENAR POR TIPO o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA NETFLOORAREA
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E que a entidade IFCSPACE possui uma propriedade NETFLOORAREA
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao a propriedade NETFLOORAREA deve estar preenchida
+    E o seu valor deve ser igual a 30
+    E o dado é expresso como IFCAREAMEASURE
 # -----------------------------
-Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE SALAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_PAR_02 é do tipo de classe ontológica REQUER.PAREDE
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a PAREDE 15CM
-      Entao o objeto PAREDE nomeado como PAREDE 15CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_PAR_15
-      Quando ORDENAR POR TIPO o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE BANHEIROS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_PAR_03 é do tipo de classe ontológica REQUER.PAREDE
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a PAREDE 20CM
-      Entao o objeto PAREDE nomeado como PAREDE 20CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_PAR_20
-      Quando ORDENAR POR TIPO o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA AMBIENTE
+    Dado que podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao o atributo NAME da entidade IFCSPACE deve ser igual a BANHEIRO
+    Quando o objeto AMBIENTE é nomeado como BANHEIRO
+    Entao deve classificar por NBR-15965-4A com código igual a 4A.19.04.07
 # -----------------------------
-Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE BANHEIROS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_PAR_04 é do tipo de classe ontológica REQUER.PAREDE
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a PAREDE 25CM
-      Entao o objeto PAREDE nomeado como PAREDE 25CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_PAR_25
-      Quando ORDENAR POR TIPO o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA NETFLOORAREA
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E que a entidade IFCSPACE possui uma propriedade NETFLOORAREA
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao a propriedade NETFLOORAREA deve estar preenchida
+    E o seu valor deve ser igual a MAIOR A 3
+    E o dado é expresso como IFCAREAMEASURE
 # -----------------------------
-Funcionalidade: ORDENAR INDICE DE TTRF RESISTÊNCIA AO FOGO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE BANHEIROS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_INC_01 é do tipo de classe ontológica REQUER.INCÊNDIO
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a PAREDE 10CM
-      Entao o objeto PAREDE nomeado como PAREDE 10CM deve classificar com código igual a 0P.60.60.03 do sistema de classificação NBR-15965-0P
-      E a propriedade FIRERATING é [30 MIN | 60 MIN | 90 MIN | 120 MIN ]
-      Quando ORDENAR o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser FIRERATING
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE COZINHAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_01 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA SIMPLES DE 60 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_60
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA AMBIENTE
+    Dado que podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao o atributo NAME da entidade IFCSPACE deve ser igual a COZINHA
+    Quando o objeto AMBIENTE é nomeado como COZINHA
+    Entao deve classificar por NBR-15965-4A com código igual a 4A.19.01.25
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE COZINHAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_02 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA SIMPLES DE 70 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_70
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: CALCULAR ÁREA NETFLOORAREA
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E que a entidade IFCSPACE possui uma propriedade NETFLOORAREA
+    Quando o sistema VERIFICAR a entidade IFCSPACE
+    Entao a propriedade NETFLOORAREA deve estar preenchida
+    E o seu valor deve ser igual a 8
+    E o dado é expresso como IFCAREAMEASURE
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ÁREA MÍNIMA DE COZINHAS para objeto AMBIENTE que é uma entidade IFC IFCSPACE
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_03 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA SIMPLES DE 80 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_80
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCSPACE
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_04 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA SIMPLES DE 90 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_90
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: ORDENAR POR TIPO PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a PAREDE 10CM
+    Quando o objeto PAREDE é nomeado como PAREDE 10CM
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.14.02
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_05 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA DUPLA DE 1.20 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_120_DUP
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: ORDENAR POR TIPO REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade REFERENCE
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_PAR_10
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_06 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA ACÚSTICA DE 80 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_80_ACU
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCDOOR
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCDOOR
-      Dado que o indivíduo REQ_POR_07 é do tipo de classe ontológica REQUER.PORTA
-      E que é representado pela entidade IFC IFCDOOR
-      Entao o objeto PORTA nomeado como PORTA COM VISOR DE 90 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
-      E a propriedade REFERENCE é CT_POR_90_VIS
-      Quando CONTAR o objeto PORTA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: ORDENAR POR TIPO PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a PAREDE 15CM
+    Quando o objeto PAREDE é nomeado como PAREDE 15CM
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.14.02
 # -----------------------------
-Funcionalidade: VERIFICAR JANELA USADA NO PROJETO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWINDOW
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWINDOW
-      Dado que o indivíduo REQ_JAN_01 é do tipo de classe ontológica REQUER.JANELA
-      E que é representado pela entidade IFC IFCWINDOW
-      E a propriedade REFERENCE é [ CT_JAN_120X120 | CT_JAN_240X120 | CT_JAN_125X60 | CT_JAN_120X300 ]
-      Quando VERIFICAR o objeto JANELA
-      Entao a propriedade utilizada na operação deve ser REFERENCE
-      Entao o elemento é REQUIRED
+  Cenario: ORDENAR POR TIPO REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade REFERENCE
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_PAR_15
 # -----------------------------
-Funcionalidade: VERIFICAR ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCWALL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCWALL
-      Dado que o indivíduo REQ_PREDIAL_01 é do tipo de classe ontológica REQUER.EDIFÍCIO
-      E que é representado pela entidade IFC IFCWALL
-      E o atributo NAME é igual a REGEX ANDAR 5.*
-      Entao o objeto PAREDE nomeado como REGEX ANDAR 5.* deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
-      E a propriedade LOADBEARING é TRUE
-      Quando VERIFICAR o objeto PAREDE
-      Entao a propriedade utilizada na operação deve ser LOADBEARING
-      Entao o elemento é REQUIRED
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
 # -----------------------------
-Funcionalidade: VERIFICAR MATERIAL PROIBIDO do modelo
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
   Contexto: 
-    Dado que o esquema do modelo BIM é IFC4X3_ADD2
-    E que existem entidades da classe IFC IFCMATERIAL
-    Cenario: SELECIONAR entidades da classe IFC iguais a IFCMATERIAL
-      Dado que o indivíduo REQ_MAT_PROIBIDO_01 é do tipo de classe ontológica REQUISITO.PROIBIDO
-      E que é representado pela entidade IFC IFCMATERIAL
-      E o atributo NAME é igual a [ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]
-      Quando VERIFICAR o objeto MATERIAL PROIBIDO
-      Entao o elemento é PROHIBITED
+  Cenario: ORDENAR POR TIPO PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a PAREDE 20CM
+    Quando o objeto PAREDE é nomeado como PAREDE 20CM
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.14.02
+# -----------------------------
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: ORDENAR POR TIPO REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade REFERENCE
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_PAR_20
+# -----------------------------
+Funcionalidade: SELECIONAR ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a PAREDE 25CM
+    Quando o objeto PAREDE é nomeado como PAREDE 25CM
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.14.02
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_PAR_25
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS USADAS NO PROJETO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA INDICE DE TTRF RESISTÊNCIA AO FOGO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a PAREDE 10CM
+    Quando o objeto PAREDE é nomeado como PAREDE 10CM
+    Entao deve classificar por NBR-15965-0P com código igual a 0P.60.60.03
+# -----------------------------
+Funcionalidade: VERIFICA INDICE DE TTRF RESISTÊNCIA AO FOGO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA FIRERATING
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade FIRERATING
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao a propriedade FIRERATING deve estar preenchida
+    E o seu valor deve ser igual a [30 MIN | 60 MIN | 90 MIN | 120 MIN ]
+# -----------------------------
+Funcionalidade: VERIFICA INDICE DE TTRF RESISTÊNCIA AO FOGO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_60
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_70
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_80
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_90
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_120_DUP
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_80_ACU
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA PORTA
+    Dado que podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.02.02
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCDOOR
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a CT_POR_90_VIS
+# -----------------------------
+Funcionalidade: VERIFICA PORTA USADA NO PROJETO para objeto PORTA que é uma entidade IFC IFCDOOR
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCDOOR
+    E que a entidade IFCDOOR possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA JANELA USADA NO PROJETO para objeto JANELA que é uma entidade IFC IFCWINDOW
+  Contexto: 
+  Cenario: VALIDA JANELA
+    Dado que podem existir entidades IFCWINDOW no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCWINDOW
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.20.04.02
+# -----------------------------
+Funcionalidade: VERIFICA JANELA USADA NO PROJETO para objeto JANELA que é uma entidade IFC IFCWINDOW
+  Contexto: 
+  Cenario: VALIDA REFERENCE
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWINDOW
+    E que a entidade IFCWINDOW possui uma propriedade REFERENCE
+    Quando o sistema SELECIONA a entidade IFCWINDOW
+    Entao a propriedade REFERENCE deve estar preenchida
+    E o seu valor deve ser igual a [ CT_JAN_120X120 | CT_JAN_240X120 | CT_JAN_125X60 | CT_JAN_120X300 ]
+# -----------------------------
+Funcionalidade: VERIFICA JANELA USADA NO PROJETO para objeto JANELA que é uma entidade IFC IFCWINDOW
+  Contexto: 
+  Cenario: VALIDA ALUMÍNIO
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWINDOW
+    E que a entidade IFCWINDOW possui material ALUMÍNIO
+    Quando o sistema SELECIONA o material ALUMÍNIO
+    Entao o ALUMÍNIO
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA PAREDE
+    Dado que podem existir entidades IFCWALL no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao o atributo NAME da entidade IFCWALL deve ser igual a REGEX ANDAR 5.*
+    Quando o objeto PAREDE é nomeado como REGEX ANDAR 5.*
+    Entao deve classificar por NBR-15965-3E com código igual a 3E.14.02
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+  Cenario: VALIDA LOADBEARING
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E que a entidade IFCWALL possui uma propriedade LOADBEARING
+    Quando o sistema SELECIONA a entidade IFCWALL
+    Entao a propriedade LOADBEARING deve estar preenchida
+    E o seu valor deve ser igual a TRUE
+# -----------------------------
+Funcionalidade: VERIFICA ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO para objeto PAREDE que é uma entidade IFC IFCWALL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCWALL
+    E não deve ser REQUIRED
+# -----------------------------
+Funcionalidade: VERIFICA MATERIAL PROIBIDO para objeto MATERIAL PROIBIDO que é uma entidade IFC IFCMATERIAL
+  Contexto: 
+  Cenario: VALIDA MATERIAL PROIBIDO
+    Dado que podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
+    Quando o sistema SELECIONA a entidade IFCMATERIAL
+    Entao o atributo NAME da entidade IFCMATERIAL deve ser igual a [ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]
+    Quando o objeto MATERIAL PROIBIDO é nomeado como [ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]
+# -----------------------------
+Funcionalidade: VERIFICA MATERIAL PROIBIDO para objeto MATERIAL PROIBIDO que é uma entidade IFC IFCMATERIAL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCMATERIAL
+    Quando o sistema SELECIONA a entidade IFCMATERIAL
+# -----------------------------
+Funcionalidade: VERIFICA MATERIAL PROIBIDO para objeto MATERIAL PROIBIDO que é uma entidade IFC IFCMATERIAL
+  Contexto: 
+    Dado que no modelo IFC4X3_ADD2 podem existir entidades IFCMATERIAL
+    E não deve ser PROHIBITED
 # ----------------------------
 # Fim do arquivo GHERKIN      
-# Data de criação: 2026-12-26     
+# Data de criação: 2026-12-27     
 # ----------------------------
