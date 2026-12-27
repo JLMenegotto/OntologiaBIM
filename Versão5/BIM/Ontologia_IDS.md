@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 11:05:37
+data: 27/12/2026 12:15:51
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 11:04:36"
+          DataHora: "27/12/2026 12:14:58"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3588,7 +3588,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
           objeto: "ambiente"
-          gherkin.ação: "[ calcula : verifica : seleciona ]"
+          gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
         nome: Req_Amb_02
@@ -3619,7 +3619,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
           objeto: "ambiente"
-          gherkin.ação: "[ calcula : verifica : seleciona ]"
+          gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
         nome: Req_Amb_03
@@ -3650,7 +3650,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
           objeto: "ambiente"
-          gherkin.ação: "[ calcula : verifica : seleciona ]"
+          gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
         nome: Req_Amb_04
@@ -3681,7 +3681,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
           objeto: "ambiente"
-          gherkin.ação: "[ calcula : verifica : seleciona ]"
+          gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
         nome: Req_de_Materiais
@@ -3715,7 +3715,7 @@ Ontologia:
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
           objeto: "material"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Mat_02
@@ -3741,7 +3741,7 @@ Ontologia:
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
           objeto: "material"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Mat_03
@@ -3767,7 +3767,7 @@ Ontologia:
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
           objeto: "material"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Mat_04
@@ -3793,7 +3793,7 @@ Ontologia:
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
           objeto: "material"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_de_Paredes
@@ -3832,7 +3832,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Par_02
@@ -3863,7 +3863,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Par_03
@@ -3894,7 +3894,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Par_04
@@ -3925,7 +3925,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
@@ -3964,7 +3964,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min | 60 min | 90 min | 120 min ]"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_de_Portas
@@ -4000,7 +4000,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_60"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_02
@@ -4028,7 +4028,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_70"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_03
@@ -4056,7 +4056,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_04
@@ -4084,7 +4084,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_05
@@ -4112,7 +4112,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_120_DUP"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_06
@@ -4140,7 +4140,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80_ACU"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Por_07
@@ -4168,7 +4168,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90_VIS"
           objeto: "porta"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_de_Janelas
@@ -4204,7 +4204,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 | CT_JAN_240x120 | CT_JAN_125x60 | CT_JAN_120x300 ]"
           objeto: "janela"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_Predial
@@ -4243,7 +4243,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
           objeto: "parede"
-          gherkin.ação: "[ lista : verifica : seleciona ]"
+          gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
         nome: Req_de_NãoUsar
@@ -4273,6 +4273,6 @@ Ontologia:
           req.instrução: "materiais proibidos"
           req.material: "Proibido"
           objeto: "material proibido"
-          gherkin.ação: "[ adverte : verifica : seleciona ]"
+          gherkin.ação: "[ adverte : verifica ]"
 
 ---
