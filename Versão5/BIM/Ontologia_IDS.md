@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 13:08:04
+data: 27/12/2026 13:12:30
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 13:07:10"
+          DataHora: "27/12/2026 13:11:36"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4242,7 +4242,7 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
-          objeto: "parede"
+          objeto: "alvenaria estrutural"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
