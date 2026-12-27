@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 21:10:40
+data: 27/12/2026 10:21:02
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 21:09:47"
+          DataHora: "27/12/2026 10:20:05"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3917,7 +3917,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar por tipo ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
@@ -3956,7 +3956,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min | 60 min | 90 min | 120 min ]"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_de_Portas
@@ -3992,7 +3992,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_60"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_02
@@ -4020,7 +4020,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_70"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_03
@@ -4048,7 +4048,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_04
@@ -4076,7 +4076,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_05
@@ -4104,7 +4104,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_120_DUP"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_06
@@ -4132,7 +4132,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80_ACU"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Por_07
@@ -4160,7 +4160,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90_VIS"
           objeto: "porta"
-          gherkin.ação: "[ selecionar : contar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_de_Janelas
@@ -4196,7 +4196,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 | CT_JAN_240x120 | CT_JAN_125x60 | CT_JAN_120x300 ]"
           objeto: "janela"
-          gherkin.ação: "[ selecionar : verificar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_Predial
@@ -4235,7 +4235,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
           objeto: "parede"
-          gherkin.ação: "[ selecionar : verificar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
     - Indivíduo:
         nome: Req_de_NãoUsar
@@ -4264,6 +4264,6 @@ Ontologia:
           ids.nome: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.instrução: "Material proibido"
           objeto: "material proibido"
-          gherkin.ação: "[ selecionar : verificar ]"
+          gherkin.ação: "[ verifica : valida : seleciona ]"
 
 ---
