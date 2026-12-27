@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 26/12/2026 12:30:43"@pt ;
+	  bim:Info "DataHora: 27/12/2026 14:10:29"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: IDS_BR_Arquitetura"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 26/12/2026 12:30:44"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 27/12/2026 14:10:30"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal para elementos de arquitetura (Em revisão)."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal para elementos arquitectónicos (en revisión)."@es ;
 	  bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government for architectural elements (Under review)."@en ;
@@ -24197,13 +24197,42 @@ bim:p.agir   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.gherkin   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.agir ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a agir: é.gherkin" ; 
+                    bim:Chave               "d.agir.125" ; 
+                    bim:Ação                "Ação de agir" ; 
+                    bim:Definição           "Declara uma funcionalidade em Gherkin, linguagem utilizada em BDD (Behavior-Driven Development) Desenvolvimento orientado por comportamento. Metodologia de desenvolvimento de software que utiliza exemplos e cenários para definir e validar como um sistema deve se comportar."@pt ; 
+                    bim:Definición          "Declara una funcionalidad en Gherkin, un lenguaje utilizado en BDD (Desarrollo Guiado por el Comportamiento) Desarrollo guiado por el comportamiento. Metodología de desarrollo de software que utiliza ejemplos y escenarios para definir y validar cómo debe comportarse un sistema."@es ; bim:Definition          "Declares a functionality in Gherkin, a language used in BDD (Behavior-Driven Development) Behavior-driven development. Software development methodology that uses examples and scenarios to define and validate how a system should behave."@en ; 
+                    owl:equivalentProperty  bim:é.gherkin.funcionalidade ; . 
+
+
+bim:d.agir   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gherkin   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.agir ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para agir: gherkin -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.agir.125" ; 
+                    bim:Ação                "Ação de agir" ; 
+                    bim:Definição           "Declara uma funcionalidade em Gherkin, linguagem utilizada em BDD (Behavior-Driven Development) Desenvolvimento orientado por comportamento. Metodologia de desenvolvimento de software que utiliza exemplos e cenários para definir e validar como um sistema deve se comportar."@pt ; 
+                    bim:Definición          "Declara una funcionalidad en Gherkin, un lenguaje utilizado en BDD (Desarrollo Guiado por el Comportamiento) Desarrollo guiado por el comportamiento. Metodología de desarrollo de software que utiliza ejemplos y escenarios para definir y validar cómo debe comportarse un sistema."@es ; bim:Definition          "Declares a functionality in Gherkin, a language used in BDD (Behavior-Driven Development) Behavior-driven development. Software development methodology that uses examples and scenarios to define and validate how a system should behave."@en ; . 
+
+
+bim:p.agir   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.gherkin.ação   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.agir ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a agir: é.gherkin.ação" ; 
-                    bim:Chave               "d.agir.125" ; 
+                    bim:Chave               "d.agir.126" ; 
                     bim:Ação                "Ação de agir" ; 
-                    bim:Definição           "Declara um evento de ação para o agente. Pode ser um When (Quando) de Gherkin. O evento que executa o comportamento desejado."@pt ; 
+                    bim:Definição           "Declara um evento de ação para o agente. Pode ser um When (Quando) de Gherkin. O evento que executa o comportamento desejado. BDD (Behavior-Driven Development)."@pt ; 
                     bim:Definición          "Declara un evento de acción para el agente. Puede ser un Gherkin Cuando. El evento que realiza el comportamiento deseado."@es ; bim:Definition          "Declare an action event for the agent. It can be a Gherkin When. The event that performs the desired behavior."@en ; . 
 
 
@@ -24215,10 +24244,39 @@ bim:gherkin.ação   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.agir ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para agir: gherkin.ação -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.agir.125" ; 
+                    bim:Chave               "d.agir.126" ; 
                     bim:Ação                "Ação de agir" ; 
-                    bim:Definição           "Declara um evento de ação para o agente. Pode ser um When (Quando) de Gherkin. O evento que executa o comportamento desejado."@pt ; 
+                    bim:Definição           "Declara um evento de ação para o agente. Pode ser um When (Quando) de Gherkin. O evento que executa o comportamento desejado. BDD (Behavior-Driven Development)."@pt ; 
                     bim:Definición          "Declara un evento de acción para el agente. Puede ser un Gherkin Cuando. El evento que realiza el comportamiento deseado."@es ; bim:Definition          "Declare an action event for the agent. It can be a Gherkin When. The event that performs the desired behavior."@en ; . 
+
+
+bim:p.agir   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.gherkin.funcionalidade   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.agir ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a agir: é.gherkin.funcionalidade" ; 
+                    bim:Chave               "d.agir.129" ; 
+                    bim:Ação                "Ação de agir" ; 
+                    bim:Definição           "Declara o arquivo de funcionalidade Gherkin (arquivo .feature)."@pt ; 
+                    bim:Definición          "Declara el archivo de funcionalidad Gherkin (archivo .feature)."@es ; bim:Definition          "Declare the Gherkin functionality file (.feature)."@en ; 
+                    owl:equivalentProperty  bim:é.gherkin ; . 
+
+
+bim:d.agir   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:gherkin.funcionalidade   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.agir ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para agir: gherkin.funcionalidade -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.agir.129" ; 
+                    bim:Ação                "Ação de agir" ; 
+                    bim:Definição           "Declara o arquivo de funcionalidade Gherkin (arquivo .feature)."@pt ; 
+                    bim:Definición          "Declara el archivo de funcionalidad Gherkin (archivo .feature)."@es ; bim:Definition          "Declare the Gherkin functionality file (.feature)."@en ; . 
 
 
 bim:p.agrupar   rdf:type  owl:ObjectProperty ; 
@@ -51205,7 +51263,7 @@ bim:é.fato   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.fato" ; 
-                    bim:Chave               "d.memorizar.101" ; 
+                    bim:Chave               "d.memorizar.103" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara que é um fato concreto e objetivo a ser memorizado."@pt ; 
                     bim:Definición          "Declara que es um hecho concreto y objetivo que debe memorizarse."@es ; bim:Definition          "Declare that it is a concrete and objective fact to be memorized."@en ; 
@@ -51220,7 +51278,7 @@ bim:fato   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: fato -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.101" ; 
+                    bim:Chave               "d.memorizar.103" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara que é um fato concreto e objetivo a ser memorizado."@pt ; 
                     bim:Definición          "Declara que es um hecho concreto y objetivo que debe memorizarse."@es ; bim:Definition          "Declare that it is a concrete and objective fact to be memorized."@en ; . 
@@ -51230,29 +51288,29 @@ bim:p.memorizar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
-bim:é.opinião   rdf:type  owl:ObjectProperty ; 
+bim:é.okf   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
-                    rdfs:label              "Propriedade destinada a memorizar: é.opinião" ; 
-                    bim:Chave               "d.memorizar.103" ; 
+                    rdfs:label              "Propriedade destinada a memorizar: é.okf" ; 
+                    bim:Chave               "d.memorizar.106" ; 
                     bim:Ação                "Ação de memorizar" ; 
-                    bim:Definição           "Declara que é uma opinião ou creência subjetiva do agente humano ou artificial a ser memorizada."@pt ; 
-                    bim:Definición          "Declara que es una opinión o creencia subjetiva del agente humano que debe memorizarse."@es ; bim:Definition          "Declare that it is a subjective opinion or belief of the human agent to be memorized."@en ; 
-                    owl:inverseOf           bim:é.fato ; . 
+                    bim:Definição           "Declara um OKF (Open Knowledge Format), ou Formato Aberto de Conhecimento. Especificação aberta de Google Cloud (junho de 2026) para representar conhecimento, metadados e contexto de negócios de maneira portátil e compreensível por humanos e agentes de IA."@pt ; 
+                    bim:Definición          "Declara un OKF  (Open Knowledge Format) ou Formato de Conocimiento Abierto. Especificación de Google Cloud (junio de 2026) para representar conocimiento, metadatos y contexto de forma portátil y comprensible para humanos y agentes de IA."@es ; bim:Definition          "Declare an OKF, Google Cloud open specification (June 2026) to represent knowledge, metadata, and context in a portable way understandable by humans and AI agents."@en ; 
+                    owl:equivalentProperty  bim:é.okf.resultado ; . 
 
 
 bim:d.memorizar   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:BIMData ; . 
 
 
-bim:opinião   rdf:type  owl:DatatypeProperty ; 
+bim:okf   rdf:type  owl:DatatypeProperty ; 
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: opinião -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.103" ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.memorizar.106" ; 
                     bim:Ação                "Ação de memorizar" ; 
-                    bim:Definição           "Declara que é uma opinião ou creência subjetiva do agente humano ou artificial a ser memorizada."@pt ; 
-                    bim:Definición          "Declara que es una opinión o creencia subjetiva del agente humano que debe memorizarse."@es ; bim:Definition          "Declare that it is a subjective opinion or belief of the human agent to be memorized."@en ; . 
+                    bim:Definição           "Declara um OKF (Open Knowledge Format), ou Formato Aberto de Conhecimento. Especificação aberta de Google Cloud (junho de 2026) para representar conhecimento, metadados e contexto de negócios de maneira portátil e compreensível por humanos e agentes de IA."@pt ; 
+                    bim:Definición          "Declara un OKF  (Open Knowledge Format) ou Formato de Conocimiento Abierto. Especificación de Google Cloud (junio de 2026) para representar conocimiento, metadatos y contexto de forma portátil y comprensible para humanos y agentes de IA."@es ; bim:Definition          "Declare an OKF, Google Cloud open specification (June 2026) to represent knowledge, metadata, and context in a portable way understandable by humans and AI agents."@en ; . 
 
 
 bim:p.memorizar   rdf:type  owl:ObjectProperty ; 
@@ -51263,11 +51321,11 @@ bim:é.okf.dado   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.okf.dado" ; 
-                    bim:Chave               "d.memorizar.104" ; 
+                    bim:Chave               "d.memorizar.107" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um dado que deve ser memorizado."@pt ; 
                     bim:Definición          "Declara un dato que debe memorizarse."@es ; bim:Definition          "Declare a piece of data that must be memorized."@en ; 
-                    owl:equivalentProperty  bim:é.okf.resultado ; . 
+                    owl:equivalentProperty  bim:é.okf ; . 
 
 
 bim:d.memorizar   rdf:type  owl:DatatypeProperty ; 
@@ -51278,7 +51336,7 @@ bim:okf.dado   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf.dado -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.104" ; 
+                    bim:Chave               "d.memorizar.107" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um dado que deve ser memorizado."@pt ; 
                     bim:Definición          "Declara un dato que debe memorizarse."@es ; bim:Definition          "Declare a piece of data that must be memorized."@en ; . 
@@ -51292,7 +51350,7 @@ bim:é.okf.resultado   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.okf.resultado" ; 
-                    bim:Chave               "d.memorizar.105" ; 
+                    bim:Chave               "d.memorizar.108" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse."@es ; bim:Definition          "Declare a result that must be memorized."@en ; 
@@ -51307,7 +51365,7 @@ bim:okf.resultado   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf.resultado -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.105" ; 
+                    bim:Chave               "d.memorizar.108" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse."@es ; bim:Definition          "Declare a result that must be memorized."@en ; . 
@@ -51321,7 +51379,7 @@ bim:é.okf.resultado.crítico   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.okf.resultado.crítico" ; 
-                    bim:Chave               "d.memorizar.106" ; 
+                    bim:Chave               "d.memorizar.109" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado como algo importante e crítico."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse como algo importante y crítico."@es ; bim:Definition          "Declare an outcome that should be memorized as something important and critical."@en ; 
@@ -51336,7 +51394,7 @@ bim:okf.resultado.crítico   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf.resultado.crítico -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.106" ; 
+                    bim:Chave               "d.memorizar.109" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado como algo importante e crítico."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse como algo importante y crítico."@es ; bim:Definition          "Declare an outcome that should be memorized as something important and critical."@en ; . 
@@ -51350,7 +51408,7 @@ bim:é.okf.resultado.permanente   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.okf.resultado.permanente" ; 
-                    bim:Chave               "d.memorizar.107" ; 
+                    bim:Chave               "d.memorizar.110" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado como algo permanente."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse como algo permanente."@es ; bim:Definition          "Declare a result that must be memorized as something permanent."@en ; 
@@ -51365,7 +51423,7 @@ bim:okf.resultado.permanente   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf.resultado.permanente -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.107" ; 
+                    bim:Chave               "d.memorizar.110" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado como algo permanente."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse como algo permanente."@es ; bim:Definition          "Declare a result that must be memorized as something permanent."@en ; . 
@@ -51379,7 +51437,7 @@ bim:é.okf.resultado.temporário   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.memorizar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a memorizar: é.okf.resultado.temporário" ; 
-                    bim:Chave               "d.memorizar.108" ; 
+                    bim:Chave               "d.memorizar.111" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado temporariamente."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse temporalmente."@es ; bim:Definition          "Declare a result that must be memorized temporarily."@en ; 
@@ -51394,10 +51452,97 @@ bim:okf.resultado.temporário   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.memorizar ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: okf.resultado.temporário -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.memorizar.108" ; 
+                    bim:Chave               "d.memorizar.111" ; 
                     bim:Ação                "Ação de memorizar" ; 
                     bim:Definição           "Declara um resultado que deve ser memorizado temporariamente."@pt ; 
                     bim:Definición          "Declara un resultado que debe memorizarse temporalmente."@es ; bim:Definition          "Declare a result that must be memorized temporarily."@en ; . 
+
+
+bim:p.memorizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.olap   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.memorizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a memorizar: é.olap" ; 
+                    bim:Chave               "d.memorizar.112" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara uma base de dados OLAP (On Line Analitical Processing). Base de dados estruturada para ter capacidade analítica, não apenas um tipo específico de banco de dados."@pt ; 
+                    bim:Definición          "Declara una base de datos OLAP (Procesamiento Analítico en Línea). Base de datos estructurada para tener capacidad analítica, no solo un tipo específico de base de datos."@es ; bim:Definition          "Declare an OLAP (On Line Analytical Processing) database. Database structured to have analytical capability, not just a specific type of database."@en ; 
+                    owl:equivalentProperty  bim:é.olap.sistema ; . 
+
+
+bim:d.memorizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:olap   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.memorizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: olap -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.memorizar.112" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara uma base de dados OLAP (On Line Analitical Processing). Base de dados estruturada para ter capacidade analítica, não apenas um tipo específico de banco de dados."@pt ; 
+                    bim:Definición          "Declara una base de datos OLAP (Procesamiento Analítico en Línea). Base de datos estructurada para tener capacidad analítica, no solo un tipo específico de base de datos."@es ; bim:Definition          "Declare an OLAP (On Line Analytical Processing) database. Database structured to have analytical capability, not just a specific type of database."@en ; . 
+
+
+bim:p.memorizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.olap.sistema   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.memorizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a memorizar: é.olap.sistema" ; 
+                    bim:Chave               "d.memorizar.113" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara um sistema OLAP (On Line Analitical Processing). Base de dados estruturada para ter capacidade analítica, não apenas um tipo específico de banco de dados."@pt ; 
+                    bim:Definición          "Declara un sistema OLAP (Procesamiento Analítico en Línea). Base de datos estructurada para tener capacidad analítica, no solo un tipo específico de base de datos."@es ; bim:Definition          "Declare an OLAP (On Line Analytical Processing) system. Database structured to have analytical capability, not just a specific type of database."@en ; 
+                    owl:equivalentProperty  bim:é.olap ; . 
+
+
+bim:d.memorizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:olap.sistema   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.memorizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: olap.sistema -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.memorizar.113" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara um sistema OLAP (On Line Analitical Processing). Base de dados estruturada para ter capacidade analítica, não apenas um tipo específico de banco de dados."@pt ; 
+                    bim:Definición          "Declara un sistema OLAP (Procesamiento Analítico en Línea). Base de datos estructurada para tener capacidad analítica, no solo un tipo específico de base de datos."@es ; bim:Definition          "Declare an OLAP (On Line Analytical Processing) system. Database structured to have analytical capability, not just a specific type of database."@en ; . 
+
+
+bim:p.memorizar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.opinião   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.memorizar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a memorizar: é.opinião" ; 
+                    bim:Chave               "d.memorizar.115" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara que é uma opinião ou creência subjetiva do agente humano ou artificial a ser memorizada."@pt ; 
+                    bim:Definición          "Declara que es una opinión o creencia subjetiva del agente humano que debe memorizarse."@es ; bim:Definition          "Declare that it is a subjective opinion or belief of the human agent to be memorized."@en ; 
+                    owl:inverseOf           bim:é.fato ; . 
+
+
+bim:d.memorizar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:opinião   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.memorizar ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para memorizar: opinião -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.memorizar.115" ; 
+                    bim:Ação                "Ação de memorizar" ; 
+                    bim:Definição           "Declara que é uma opinião ou creência subjetiva do agente humano ou artificial a ser memorizada."@pt ; 
+                    bim:Definición          "Declara que es una opinión o creencia subjetiva del agente humano que debe memorizarse."@es ; bim:Definition          "Declare that it is a subjective opinion or belief of the human agent to be memorized."@en ; . 
 
 
 bim:p.modificar   rdf:type  owl:ObjectProperty ; 
@@ -75507,5 +75652,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS_BR_ARQ
-##  Criada em 26/12/2026 12:30:48
+##  Criada em 27/12/2026 14:10:35
 #################################################################
