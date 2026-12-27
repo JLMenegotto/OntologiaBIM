@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 26/12/2026 12:33:13
+data: 27/12/2026 14:12:30
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "26/12/2026 12:30:43"
+          DataHora: "27/12/2026 14:10:29"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
