@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 13:12:30
+data: 27/12/2026 13:46:44
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 13:11:36"
+          DataHora: "27/12/2026 13:45:50"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3587,7 +3587,7 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
-          objeto: "ambiente"
+          objeto: "área mínima de quartos"
           gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
@@ -3597,7 +3597,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "área  mínima de salas"
+          ids.descrição: "área mínima de salas"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3613,12 +3613,12 @@ Ontologia:
           req.classificação.código: "4A.19.01.07"
           ids.id: "Req_Amb_02"
           ids.nome: "Regex Sala.*"
-          req.instrução: "área  mínima de salas"
+          req.instrução: "área mínima de salas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
-          objeto: "ambiente"
+          objeto: "área mínima de salas"
           gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
@@ -3628,7 +3628,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "área  mínima de banheiros"
+          ids.descrição: "área mínima de banheiros"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3644,12 +3644,12 @@ Ontologia:
           req.classificação.código: "4A.19.04.07"
           ids.id: "Req_Amb_03"
           ids.nome: "Banheiro"
-          req.instrução: "área  mínima de banheiros"
+          req.instrução: "área mínima de banheiros"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
-          objeto: "ambiente"
+          objeto: "área mínima de banheiros"
           gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
@@ -3659,7 +3659,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "área  mínima de cozinhas"
+          ids.descrição: "área mínima de cozinhas"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3675,12 +3675,12 @@ Ontologia:
           req.classificação.código: "4A.19.01.25"
           ids.id: "Req_Amb_04"
           ids.nome: "Cozinha"
-          req.instrução: "área  mínima de cozinhas"
+          req.instrução: "área mínima de cozinhas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
-          objeto: "ambiente"
+          objeto: "área mínima de cozinhas"
           gherkin.ação: "[ calcula : verifica  ]"
 
     - Indivíduo:
@@ -3714,7 +3714,7 @@ Ontologia:
           ids.nome: "Vidro"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material"
+          objeto: "material usado"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3740,7 +3740,7 @@ Ontologia:
           ids.nome: "Cerâmica"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material"
+          objeto: "material usado"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3766,7 +3766,7 @@ Ontologia:
           ids.nome: "Cimento CPI"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material"
+          objeto: "material usado"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3792,7 +3792,33 @@ Ontologia:
           ids.nome: "Madeira"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material"
+          objeto: "material usado"
+          gherkin.ação: "[ lista : verifica ]"
+
+    - Indivíduo:
+        nome: Req_Mat_05
+        classe: Requer.Material
+        Fatos:
+          é.pertencente.a: "Req_de_Materiais"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "material usado"
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCMATERIAL"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "Name"
+          ids.atributo.valor: "Tijolo ceâmico"
+          req.atributo.nome: "Name"
+          req.atributo.valor: "Tijolo ceâmico"
+          req.cardinalidade: "required"
+          req.classificação.sistema: "NBR-15965-OM"
+          req.classificação.código: "0M.20.30.03.01"
+          ids.id: "Req_Mat_05"
+          ids.nome: "Tijolo ceâmico"
+          req.instrução: "material usado"
+          req.pset: "Pset_MaterialCommon"
+          objeto: "material usado"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3800,7 +3826,7 @@ Ontologia:
         classe: Requisito.Alvenaria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais do projeto"
+          ids.descrição: "Conteiner de especificação das Paredes do projeto"
           ids.id: "Req_de_Paredes"
 
     - Indivíduo:
@@ -3810,7 +3836,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "alvenarias usadas"
+          ids.descrição: "Parede 10cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3826,12 +3852,13 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_01"
           ids.nome: "Parede 10cm"
-          req.instrução: "alvenarias usadas"
+          req.instrução: "Parede 10cm"
+          req.material: "Tijolo cerâmico"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
-          objeto: "parede"
+          objeto: "Parede 10cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3841,7 +3868,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "alvenarias usadas"
+          ids.descrição: "Parede 15cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3857,12 +3884,13 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_02"
           ids.nome: "Parede 15cm"
-          req.instrução: "alvenarias usadas"
+          req.instrução: "Parede 15cm"
+          req.material: "Tijolo cerâmico"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
-          objeto: "parede"
+          objeto: "Parede 15cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3872,7 +3900,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "alvenarias usadas"
+          ids.descrição: "Parede 20cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3888,12 +3916,13 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_03"
           ids.nome: "Parede 20cm"
-          req.instrução: "alvenarias usadas"
+          req.instrução: "Parede 20cm"
+          req.material: "Tijolo cerâmico"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
-          objeto: "parede"
+          objeto: "Parede 20cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3903,7 +3932,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "alvenarias usadas"
+          ids.descrição: "Parede 25cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3919,12 +3948,13 @@ Ontologia:
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Par_04"
           ids.nome: "Parede 25cm"
-          req.instrução: "alvenarias usadas"
+          req.instrução: "Parede 25cm"
+          req.material: "Tijolo cerâmico"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
-          objeto: "parede"
+          objeto: "Parede 25cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3932,7 +3962,7 @@ Ontologia:
         classe: Requisito.Incêndio
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais do projeto"
+          ids.descrição: "Conteiner de especificação de Incêndio do projeto"
           ids.id: "Req_de_Bombeiros"
 
     - Indivíduo:
@@ -3942,7 +3972,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Bombeiros"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Indices de TTRF resistência ao Fogo"
+          ids.descrição: "Parede 10cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWALL"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3958,12 +3988,12 @@ Ontologia:
           req.classificação.código: "0P.60.60.03"
           ids.id: "Req_Inc_01"
           ids.nome: "Parede 10cm"
-          req.instrução: "Indices de TTRF resistência ao Fogo"
+          req.instrução: "Parede 10cm"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min | 60 min | 90 min | 120 min ]"
-          objeto: "parede"
+          objeto: "Parede 10cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -3971,7 +4001,7 @@ Ontologia:
         classe: Requisito.Esquadria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação das Portas do projeto"
+          ids.descrição: "Conteiner de especificação de Portas do projeto"
           ids.id: "Req_de_Portas"
 
     - Indivíduo:
@@ -3981,7 +4011,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta simples de 60 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -3993,13 +4023,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_01"
           ids.nome: "Porta simples de 60 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta simples de 60 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_60"
-          objeto: "porta"
+          objeto: "Porta simples de 60 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4009,7 +4039,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta simples de 70 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4021,13 +4051,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_02"
           ids.nome: "Porta simples de 70 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta simples de 70 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_70"
-          objeto: "porta"
+          objeto: "Porta simples de 70 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4037,7 +4067,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta simples de 80 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4049,13 +4079,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_03"
           ids.nome: "Porta simples de 80 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta simples de 80 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80"
-          objeto: "porta"
+          objeto: "Porta simples de 80 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4065,7 +4095,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta simples de 90 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4077,13 +4107,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_04"
           ids.nome: "Porta simples de 90 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta simples de 90 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90"
-          objeto: "porta"
+          objeto: "Porta simples de 90 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4093,7 +4123,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta dupla de 1.20 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4105,13 +4135,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_05"
           ids.nome: "Porta dupla de 1.20 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta dupla de 1.20 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_120_DUP"
-          objeto: "porta"
+          objeto: "Porta dupla de 1.20 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4121,7 +4151,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta acústica de 80 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4133,13 +4163,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_06"
           ids.nome: "Porta acústica de 80 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta acústica de 80 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_80_ACU"
-          objeto: "porta"
+          objeto: "Porta acústica de 80 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4149,7 +4179,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "porta usada no projeto"
+          ids.descrição: "Porta com visor de 90 cm"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCDOOR"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4161,13 +4191,13 @@ Ontologia:
           req.classificação.código: "3E.20.02.02"
           ids.id: "Req_Por_07"
           ids.nome: "Porta com visor de 90 cm"
-          req.instrução: "porta usada no projeto"
+          req.instrução: "Porta com visor de 90 cm"
           req.material: "Alumínio"
           req.pset: "Pset_DoorCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_POR_90_VIS"
-          objeto: "porta"
+          objeto: "Porta com visor de 90 cm"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4175,7 +4205,7 @@ Ontologia:
         classe: Requisito.Esquadria
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação das Janelas do projeto"
+          ids.descrição: "Conteiner de especificação de Janelas do projeto"
           ids.id: "Req_de_Janelas"
 
     - Indivíduo:
@@ -4185,7 +4215,7 @@ Ontologia:
           é.pertencente.a: "Req_de_Janelas"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "janela usada no projeto"
+          ids.descrição: "janela usada no projeto CT"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCWINDOW"
           ids.parte.de: "IFCBUILDINGSTOREY"
@@ -4197,13 +4227,13 @@ Ontologia:
           req.classificação.código: "3E.20.04.02"
           ids.id: "Req_Jan_01"
           ids.nome: "null"
-          req.instrução: "janela usada no projeto"
+          req.instrução: "janela usada no projeto CT"
           req.material: "Alumínio"
           req.pset: "Pset_WindowCommon"
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ CT_JAN_120x120 | CT_JAN_240x120 | CT_JAN_125x60 | CT_JAN_120x300 ]"
-          objeto: "janela"
+          objeto: "janela usada no projeto CT"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4211,7 +4241,7 @@ Ontologia:
         classe: Requer.Edifício
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação geral prédio"
+          ids.descrição: "Conteiner de especificação de alvenaria estrurural do projeto"
           ids.id: "Req_Predial"
 
     - Indivíduo:
@@ -4242,7 +4272,7 @@ Ontologia:
           req.propriedade.nome: "LoadBearing"
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "True"
-          objeto: "alvenaria estrutural"
+          objeto: "alvenaria estrutural usada no 5° andar do prédio"
           gherkin.ação: "[ lista : verifica ]"
 
     - Indivíduo:
@@ -4250,7 +4280,7 @@ Ontologia:
         classe: Requisito.Proibido
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
-          ids.descrição: "Conteiner de especificação dos Materiais proibidos no projeto"
+          ids.descrição: "Conteiner de especificações Proibidas"
           ids.id: "Req_de_NãoUsar"
 
     - Indivíduo:
@@ -4272,7 +4302,7 @@ Ontologia:
           ids.nome: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.instrução: "materiais proibidos"
           req.material: "Proibido"
-          objeto: "material proibido"
+          objeto: "materiais proibidos"
           gherkin.ação: "[ adverte : verifica ]"
 
 ---
