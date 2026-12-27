@@ -52,8 +52,8 @@
 			</requirements>
 		</specification>
 
-		<!-- área  mínima de salas -->
-		<specification name="Regex Sala.*" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_02" description="área  mínima de salas">
+		<!-- área mínima de salas -->
+		<specification name="Regex Sala.*" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_02" description="área mínima de salas">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
@@ -89,8 +89,8 @@
 			</requirements>
 		</specification>
 
-		<!-- área  mínima de banheiros -->
-		<specification name="Banheiro" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_03" description="área  mínima de banheiros">
+		<!-- área mínima de banheiros -->
+		<specification name="Banheiro" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_03" description="área mínima de banheiros">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
@@ -126,8 +126,8 @@
 			</requirements>
 		</specification>
 
-		<!-- área  mínima de cozinhas -->
-		<specification name="Cozinha" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_04" description="área  mínima de cozinhas">
+		<!-- área mínima de cozinhas -->
+		<specification name="Cozinha" ifcVersion="IFC4x3_ADD2" identifier="Req_Amb_04" description="área mínima de cozinhas">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCSPACE</simpleValue></name>
@@ -251,8 +251,31 @@
 			</requirements>
 		</specification>
 
-		<!-- alvenarias usadas -->
-		<specification name="Parede 10cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_01" description="alvenarias usadas">
+		<!-- material usado -->
+		<specification name="Tijolo ceâmico" ifcVersion="IFC4x3_ADD2" identifier="Req_Mat_05" description="material usado">
+			<applicability minOccurs= "1" maxOccurs= "unbounded">
+				<entity>
+					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+				</entity>
+				<attribute>
+					<name><simpleValue>Name</simpleValue></name>
+					<value><simpleValue>Tijolo ceâmico</simpleValue></value>
+				</attribute>
+			</applicability>
+			<requirements>
+				<classification  cardinality="required">
+					<system><simpleValue>NBR-15965-OM</simpleValue></system>
+					<value><simpleValue>0M.20.30.03.01</simpleValue></value>
+				</classification>
+				<attribute  cardinality="required">
+					<name><simpleValue>Name</simpleValue></name>
+					<value><simpleValue>Tijolo ceâmico</simpleValue></value>
+				</attribute>
+			</requirements>
+		</specification>
+
+		<!-- Parede 10cm -->
+		<specification name="Parede 10cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_01" description="Parede 10cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -281,11 +304,14 @@
 					<baseName><simpleValue>Reference</simpleValue></baseName>
 					<value><simpleValue>CT_PAR_10</simpleValue></value>
 				</property>
+				<material  cardinality="required">
+					<value><simpleValue>Tijolo cerâmico</simpleValue></value>
+				</material>
 			</requirements>
 		</specification>
 
-		<!-- alvenarias usadas -->
-		<specification name="Parede 15cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_02" description="alvenarias usadas">
+		<!-- Parede 15cm -->
+		<specification name="Parede 15cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_02" description="Parede 15cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -314,11 +340,14 @@
 					<baseName><simpleValue>Reference</simpleValue></baseName>
 					<value><simpleValue>CT_PAR_15</simpleValue></value>
 				</property>
+				<material  cardinality="required">
+					<value><simpleValue>Tijolo cerâmico</simpleValue></value>
+				</material>
 			</requirements>
 		</specification>
 
-		<!-- alvenarias usadas -->
-		<specification name="Parede 20cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_03" description="alvenarias usadas">
+		<!-- Parede 20cm -->
+		<specification name="Parede 20cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_03" description="Parede 20cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -347,11 +376,14 @@
 					<baseName><simpleValue>Reference</simpleValue></baseName>
 					<value><simpleValue>CT_PAR_20</simpleValue></value>
 				</property>
+				<material  cardinality="required">
+					<value><simpleValue>Tijolo cerâmico</simpleValue></value>
+				</material>
 			</requirements>
 		</specification>
 
-		<!-- alvenarias usadas -->
-		<specification name="Parede 25cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_04" description="alvenarias usadas">
+		<!-- Parede 25cm -->
+		<specification name="Parede 25cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Par_04" description="Parede 25cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -380,11 +412,14 @@
 					<baseName><simpleValue>Reference</simpleValue></baseName>
 					<value><simpleValue>CT_PAR_25</simpleValue></value>
 				</property>
+				<material  cardinality="required">
+					<value><simpleValue>Tijolo cerâmico</simpleValue></value>
+				</material>
 			</requirements>
 		</specification>
 
-		<!-- Indices de TTRF resistência ao Fogo -->
-		<specification name="Parede 10cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Inc_01" description="Indices de TTRF resistência ao Fogo">
+		<!-- Parede 10cm -->
+		<specification name="Parede 10cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Inc_01" description="Parede 10cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -421,8 +456,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta simples de 60 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_01" description="porta usada no projeto">
+		<!-- Porta simples de 60 cm -->
+		<specification name="Porta simples de 60 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_01" description="Porta simples de 60 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -449,8 +484,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta simples de 70 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_02" description="porta usada no projeto">
+		<!-- Porta simples de 70 cm -->
+		<specification name="Porta simples de 70 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_02" description="Porta simples de 70 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -477,8 +512,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta simples de 80 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_03" description="porta usada no projeto">
+		<!-- Porta simples de 80 cm -->
+		<specification name="Porta simples de 80 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_03" description="Porta simples de 80 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -505,8 +540,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta simples de 90 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_04" description="porta usada no projeto">
+		<!-- Porta simples de 90 cm -->
+		<specification name="Porta simples de 90 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_04" description="Porta simples de 90 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -533,8 +568,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta dupla de 1.20 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_05" description="porta usada no projeto">
+		<!-- Porta dupla de 1.20 cm -->
+		<specification name="Porta dupla de 1.20 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_05" description="Porta dupla de 1.20 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -561,8 +596,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta acústica de 80 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_06" description="porta usada no projeto">
+		<!-- Porta acústica de 80 cm -->
+		<specification name="Porta acústica de 80 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_06" description="Porta acústica de 80 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -589,8 +624,8 @@
 			</requirements>
 		</specification>
 
-		<!-- porta usada no projeto -->
-		<specification name="Porta com visor de 90 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_07" description="porta usada no projeto">
+		<!-- Porta com visor de 90 cm -->
+		<specification name="Porta com visor de 90 cm" ifcVersion="IFC4x3_ADD2" identifier="Req_Por_07" description="Porta com visor de 90 cm">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCDOOR</simpleValue></name>
@@ -617,8 +652,8 @@
 			</requirements>
 		</specification>
 
-		<!-- janela usada no projeto -->
-		<specification ifcVersion="IFC4x3_ADD2" identifier="Req_Jan_01" description="janela usada no projeto">
+		<!-- janela usada no projeto CT -->
+		<specification ifcVersion="IFC4x3_ADD2" identifier="Req_Jan_01" description="janela usada no projeto CT">
 			<applicability minOccurs= "1" maxOccurs= "unbounded">
 				<entity>
 					<name><simpleValue>IFCWINDOW</simpleValue></name>
