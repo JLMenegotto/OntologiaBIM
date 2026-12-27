@@ -7,7 +7,7 @@
 # Exemplos de ações estruturadas e escritas em GHERKIN 
 # ----------------------------------------------------- 
 # -----------------------------
-Funcionalidade: ÁREA MÍNIMA DE QUARTOS do modelo
+Funcionalidade: CALCULAR ÁREA MÍNIMA DE QUARTOS do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCSPACE
@@ -16,8 +16,13 @@ Funcionalidade: ÁREA MÍNIMA DE QUARTOS do modelo
       E que é representado pela entidade IFC IFCSPACE
       E o atributo NAME é igual a REGEX QUARTO.*
       Entao o objeto AMBIENTE nomeado como REGEX QUARTO.* deve classificar com código igual a 4A.19.01.01 do sistema de classificação NBR-15965-4A
+      E a propriedade NETFLOORAREA é MAIOR A 10
+      Quando CALCULAR ÁREA o objeto AMBIENTE
+      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
+      E o dado será expresso como IFCAREAMEASURE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ÁREA MÍNIMA DE SALAS do modelo
+Funcionalidade: CALCULAR ÁREA MÍNIMA DE SALAS do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCSPACE
@@ -26,8 +31,13 @@ Funcionalidade: ÁREA MÍNIMA DE SALAS do modelo
       E que é representado pela entidade IFC IFCSPACE
       E o atributo NAME é igual a REGEX SALA.*
       Entao o objeto AMBIENTE nomeado como REGEX SALA.* deve classificar com código igual a 4A.19.01.07 do sistema de classificação NBR-15965-4A
+      E a propriedade NETFLOORAREA é 30
+      Quando CALCULAR ÁREA o objeto AMBIENTE
+      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
+      E o dado será expresso como IFCAREAMEASURE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ÁREA MÍNIMA DE BANHEIROS do modelo
+Funcionalidade: CALCULAR ÁREA MÍNIMA DE BANHEIROS do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCSPACE
@@ -36,8 +46,13 @@ Funcionalidade: ÁREA MÍNIMA DE BANHEIROS do modelo
       E que é representado pela entidade IFC IFCSPACE
       E o atributo NAME é igual a BANHEIRO
       Entao o objeto AMBIENTE nomeado como BANHEIRO deve classificar com código igual a 4A.19.04.07 do sistema de classificação NBR-15965-4A
+      E a propriedade NETFLOORAREA é MAIOR A 3
+      Quando CALCULAR ÁREA o objeto AMBIENTE
+      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
+      E o dado será expresso como IFCAREAMEASURE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ÁREA MÍNIMA DE COZINHAS do modelo
+Funcionalidade: CALCULAR ÁREA MÍNIMA DE COZINHAS do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCSPACE
@@ -46,8 +61,13 @@ Funcionalidade: ÁREA MÍNIMA DE COZINHAS do modelo
       E que é representado pela entidade IFC IFCSPACE
       E o atributo NAME é igual a COZINHA
       Entao o objeto AMBIENTE nomeado como COZINHA deve classificar com código igual a 4A.19.01.25 do sistema de classificação NBR-15965-4A
+      E a propriedade NETFLOORAREA é 8
+      Quando CALCULAR ÁREA o objeto AMBIENTE
+      Entao a propriedade utilizada na operação deve ser NETFLOORAREA
+      E o dado será expresso como IFCAREAMEASURE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -56,8 +76,12 @@ Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a PAREDE 10CM
       Entao o objeto PAREDE nomeado como PAREDE 10CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_PAR_10
+      Quando ORDENAR POR TIPO o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -66,8 +90,12 @@ Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a PAREDE 15CM
       Entao o objeto PAREDE nomeado como PAREDE 15CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_PAR_15
+      Quando ORDENAR POR TIPO o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -76,8 +104,12 @@ Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a PAREDE 20CM
       Entao o objeto PAREDE nomeado como PAREDE 20CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_PAR_20
+      Quando ORDENAR POR TIPO o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
+Funcionalidade: ORDENAR POR TIPO ALVENARIAS USADAS NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -86,8 +118,12 @@ Funcionalidade: ALVENARIAS USADAS NO PROJETO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a PAREDE 25CM
       Entao o objeto PAREDE nomeado como PAREDE 25CM deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_PAR_25
+      Quando ORDENAR POR TIPO o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: INDICE DE TTRF RESISTÊNCIA AO FOGO do modelo
+Funcionalidade: ORDENAR INDICE DE TTRF RESISTÊNCIA AO FOGO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -96,8 +132,12 @@ Funcionalidade: INDICE DE TTRF RESISTÊNCIA AO FOGO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a PAREDE 10CM
       Entao o objeto PAREDE nomeado como PAREDE 10CM deve classificar com código igual a 0P.60.60.03 do sistema de classificação NBR-15965-0P
+      E a propriedade FIRERATING é [30 MIN | 60 MIN | 90 MIN | 120 MIN ]
+      Quando ORDENAR o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser FIRERATING
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -105,8 +145,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_01 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA SIMPLES DE 60 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_60
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -114,8 +158,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_02 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA SIMPLES DE 70 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_70
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -123,8 +171,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_03 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA SIMPLES DE 80 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_80
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -132,8 +184,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_04 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA SIMPLES DE 90 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_90
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -141,8 +197,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_05 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA DUPLA DE 1.20 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_120_DUP
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -150,8 +210,12 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_06 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA ACÚSTICA DE 80 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_80_ACU
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: PORTA USADA NO PROJETO do modelo
+Funcionalidade: CONTAR PORTA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCDOOR
@@ -159,16 +223,24 @@ Funcionalidade: PORTA USADA NO PROJETO do modelo
       Dado que o indivíduo REQ_POR_07 é do tipo de classe ontológica REQUER.PORTA
       E que é representado pela entidade IFC IFCDOOR
       Entao o objeto PORTA nomeado como PORTA COM VISOR DE 90 CM deve classificar com código igual a 3E.20.02.02 do sistema de classificação NBR-15965-3E
+      E a propriedade REFERENCE é CT_POR_90_VIS
+      Quando CONTAR o objeto PORTA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: JANELA USADA NO PROJETO do modelo
+Funcionalidade: VERIFICAR JANELA USADA NO PROJETO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWINDOW
     Cenario: SELECIONAR entidades da classe IFC iguais a IFCWINDOW
       Dado que o indivíduo REQ_JAN_01 é do tipo de classe ontológica REQUER.JANELA
       E que é representado pela entidade IFC IFCWINDOW
+      E a propriedade REFERENCE é [ CT_JAN_120X120 | CT_JAN_240X120 | CT_JAN_125X60 | CT_JAN_120X300 ]
+      Quando VERIFICAR o objeto JANELA
+      Entao a propriedade utilizada na operação deve ser REFERENCE
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO do modelo
+Funcionalidade: VERIFICAR ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCWALL
@@ -177,8 +249,12 @@ Funcionalidade: ALVENARIAS ESTRUTURAIS USADAS NO 5° ANDAR DO PRÉDIO do modelo
       E que é representado pela entidade IFC IFCWALL
       E o atributo NAME é igual a REGEX ANDAR 5.*
       Entao o objeto PAREDE nomeado como REGEX ANDAR 5.* deve classificar com código igual a 3E.14.02 do sistema de classificação NBR-15965-3E
+      E a propriedade LOADBEARING é TRUE
+      Quando VERIFICAR o objeto PAREDE
+      Entao a propriedade utilizada na operação deve ser LOADBEARING
+      Entao o elemento é REQUIRED
 # -----------------------------
-Funcionalidade: MATERIAL PROIBIDO do modelo
+Funcionalidade: VERIFICAR MATERIAL PROIBIDO do modelo
   Contexto: 
     Dado que o esquema do modelo BIM é IFC4X3_ADD2
     E que existem entidades da classe IFC IFCMATERIAL
@@ -186,6 +262,8 @@ Funcionalidade: MATERIAL PROIBIDO do modelo
       Dado que o indivíduo REQ_MAT_PROIBIDO_01 é do tipo de classe ontológica REQUISITO.PROIBIDO
       E que é representado pela entidade IFC IFCMATERIAL
       E o atributo NAME é igual a [ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]
+      Quando VERIFICAR o objeto MATERIAL PROIBIDO
+      Entao o elemento é PROHIBITED
 # ----------------------------
 # Fim do arquivo GHERKIN      
 # Data de criação: 2026-12-26     
