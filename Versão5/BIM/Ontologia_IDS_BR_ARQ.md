@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 28/12/2026 11:40:36
+data: 28/12/2026 12:16:37
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "28/12/2026 11:39:34"
+          DataHora: "28/12/2026 12:14:22"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3653,7 +3653,6 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Parede"
           ids.nome: "Requisitos de parede"
-          objeto: "Requisitos de parede"
 
     - Indivíduo:
         nome: RQ_PAR_001
@@ -5628,7 +5627,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Cobertura"
           ids.nome: "Requisitos de coberturas"
           req.instrução: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
-          objeto: "Requisitos de coberturas"
 
     - Indivíduo:
         nome: Req_COB_001
@@ -6943,7 +6941,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Escada"
           ids.nome: "Requisitos de Escadas"
           req.instrução: "Conteiner de especificação de Escadas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Escadas"
 
     - Indivíduo:
         nome: Req_ESC_001
@@ -8629,7 +8626,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Forro"
           ids.nome: "Requisitos de Forros"
           req.instrução: "Conteiner de especificação de Forros do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Forros"
 
     - Indivíduo:
         nome: Req_FOR_001
@@ -10038,7 +10034,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_GuardaC"
           ids.nome: "Requisitos de Guarda-corpos"
           req.instrução: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Guarda-corpos"
 
     - Indivíduo:
         nome: Req_GUC_001
@@ -11447,7 +11442,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Janela"
           ids.nome: "Requisitos de Janelas"
           req.instrução: "Conteiner de especificação de Janelas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Janelas"
 
     - Indivíduo:
         nome: Req_JAN_001
@@ -13211,7 +13205,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Porta"
           ids.nome: "Requisitos de Portas"
           req.instrução: "Conteiner de especificação de Portas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Portas"
 
     - Indivíduo:
         nome: Req_POR_001
@@ -15083,7 +15076,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Rampa"
           ids.nome: "Requisitos de Rampas"
           req.instrução: "Conteiner de especificação de Rampas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Rampas"
 
     - Indivíduo:
         nome: Req_RAM_001
@@ -16460,7 +16452,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Acab"
           ids.nome: "Requisitos de Acabamentos"
           req.instrução: "Conteiner de especificação de Acabamentos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Acabamentos"
 
     - Indivíduo:
         nome: Req_ACA_001
@@ -17869,7 +17860,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AcabPiso"
           ids.nome: "Requisitos de Acabamentos de pisos"
           req.instrução: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Acabamentos de pisos"
 
     - Indivíduo:
         nome: Req_ACP_001
