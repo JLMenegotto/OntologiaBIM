@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 14:05:42
+data: 28/12/2026 8:46:54
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 14:04:50"
+          DataHora: "28/12/2026 8:46:00"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3588,7 +3588,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
           objeto: "área mínima de quartos"
-          gherkin.ação: "[ calcula : verifica  ]"
+          gherkin.ação: "[ calcular  ]"
 
     - Indivíduo:
         nome: Req_Amb_02
@@ -3619,7 +3619,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
           objeto: "área mínima de salas"
-          gherkin.ação: "[ calcula : verifica  ]"
+          gherkin.ação: "[ calcular  ]"
 
     - Indivíduo:
         nome: Req_Amb_03
@@ -3650,7 +3650,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
           objeto: "área mínima de banheiros"
-          gherkin.ação: "[ calcula : verifica  ]"
+          gherkin.ação: "[ calcular  ]"
 
     - Indivíduo:
         nome: Req_Amb_04
@@ -3681,7 +3681,7 @@ Ontologia:
           req.dado.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
           objeto: "área mínima de cozinhas"
-          gherkin.ação: "[ calcula : verifica  ]"
+          gherkin.ação: "[ calcular  ]"
 
     - Indivíduo:
         nome: Req_de_Materiais
