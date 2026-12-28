@@ -2,13 +2,13 @@
 type: IDS_BR_INS
 título: Arquivo de consulta do tema IDS_BR_INS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 14:11:55
+data: 28/12/2026 12:15:54
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 14:10:42"
+          DataHora: "28/12/2026 12:14:36"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3653,8 +3653,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Terminais"
           ids.nome: "Requisitos de Terminais de AVAC"
           req.instrução: "Conteiner de especificação de Terminais de Avac do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Terminais de AVAC"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVT_001
@@ -4926,8 +4924,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Dutos"
           ids.nome: "Requisitos de Dutos de AVAC"
           req.instrução: "Conteiner de especificações de Dutos de Avac do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Dutos de AVAC"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVD_001
@@ -6235,8 +6231,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_AVA_Equipamentos"
           ids.nome: "Requisitos de Equipamentos de AVAC"
           req.instrução: "Conteiner de especificações de Equipamentos de Avac do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Equipamentos de AVAC"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_AVQ_001
@@ -7531,8 +7525,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Circuitos"
           ids.nome: "Requisitos de Circuitos Elétricos"
           req.instrução: "Conteiner de especificações de Circuitos elétricos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Circuitos Elétricos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELC_001
@@ -8764,8 +8756,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Disjuntores"
           ids.nome: "Requisitos de Disjuntores Elétricos"
           req.instrução: "Conteiner de especificações de Disjuntores elétricos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Disjuntores Elétricos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELJ_001
@@ -9989,8 +9979,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Eletrodutos"
           ids.nome: "Requisitos de Eletrodutos"
           req.instrução: "Conteiner de especificações de Eletrodutos e Eletrocalhas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Eletrodutos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELT_001
@@ -11324,8 +11312,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Interruptores"
           ids.nome: "Requisitos de Interruptores Elétricos"
           req.instrução: "Conteiner de especificações de Interruptores elétricos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Interruptores Elétricos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ELI_001
@@ -12555,8 +12541,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Luminotécnica"
           ids.nome: "Requisitos Luminotécnicos"
           req.instrução: "Conteiner de especificações de Luminotécnica do projeto. Em Fase de revisão."
-          objeto: "Requisitos Luminotécnicos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_LUZ_001
@@ -13906,8 +13890,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Quadros"
           ids.nome: "Requisitos de Quadros de Elétrica"
           req.instrução: "Conteiner de especificações de Quadros elétricos do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Quadros de Elétrica"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_QUA_001
@@ -15330,8 +15312,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_SPDA"
           ids.nome: "Requisitos de Aterramento de Elétrica"
           req.instrução: "Conteiner de especificações de Proteção de descargas atmosféricas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Aterramento de Elétrica"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ATE_001
@@ -16505,8 +16485,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ELE_Tomadas"
           ids.nome: "Requisitos de Tomadas de Elétrica"
           req.instrução: "Conteiner de especificações de Tomadas de elétrica do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Tomadas de Elétrica"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TOM_001
@@ -17840,8 +17818,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ESG_Equipamentos"
           ids.nome: "Requisitos de Aparelhos Sanitários"
           req.instrução: "Conteiner de especificações de Equipamento sanitários do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Aparelhos Sanitários"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_EQS_001
@@ -19113,8 +19089,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_ESG_Caixas"
           ids.nome: "Requisitos de Caixas de Esgoto"
           req.instrução: "Conteiner de especificações de Caixas de esgoto do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Caixas de Esgoto"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CAI_001
@@ -20386,8 +20360,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Esgotos"
           ids.nome: "Requisitos de Tubulações de Esgoto"
           req.instrução: "Conteiner de especificações de Tubulações de esgoto do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Tubulações de Esgoto"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESG_001
@@ -21877,8 +21849,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Conexões"
           ids.nome: "Requisitos de Conexões de Tubulações"
           req.instrução: "Conteiner de especificações de Conexões hidráulicas do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Conexões de Tubulações"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_CNX_001
@@ -23075,8 +23045,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Válvulas"
           ids.nome: "Requisitos de Válvulas"
           req.instrução: "Conteiner de especificações de Válvulas e registros de hidráulica do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Válvulas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_VAL_001
@@ -24256,8 +24224,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Reservatórios"
           ids.nome: "Requisitos de Reservatórios"
           req.instrução: "Conteiner de especificações de Reservatórios de água do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Reservatórios"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RES_001
@@ -25537,8 +25503,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_TUB_Hidráulicas"
           ids.nome: "Requisitos de Tubos"
           req.instrução: "Conteiner de especificações de Tubulação hidráulica do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Tubos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_TUB_001
@@ -27128,8 +27092,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_INC_Combate"
           ids.nome: "Requisitos de Combate a Incêndio"
           req.instrução: "Conteiner de especificações de Combate a incêndio do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Combate a Incêndio"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ICB_001
@@ -28401,8 +28363,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_INC_Deteccão"
           ids.nome: "Requisitos de Detecção de Incêndio"
           req.instrução: "Conteiner de especificações de Detetores de Incêndio do projeto. Em Fase de revisão."
-          objeto: "Requisitos de Detecção de Incêndio"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_IDT_001
