@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 28/12/2026 10:55:22
+data: 28/12/2026 11:10:14
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "28/12/2026 10:54:12"
+          DataHora: "28/12/2026 11:09:13"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3585,7 +3585,7 @@ Ontologia:
           req.instrução: "área mínima de quartos"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
           objeto: "ambientes"
           gherkin.ação: "[ calcular : verificar ]"
@@ -3616,7 +3616,7 @@ Ontologia:
           req.instrução: "área mínima de salas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
           objeto: "ambientes"
           gherkin.ação: "[ calcular : verificar ]"
@@ -3647,7 +3647,7 @@ Ontologia:
           req.instrução: "área mínima de banheiros"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
           objeto: "ambientes"
           gherkin.ação: "[ calcular : verificar ]"
@@ -3678,7 +3678,7 @@ Ontologia:
           req.instrução: "área mínima de cozinhas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
           objeto: "ambientes"
           gherkin.ação: "[ calcular : verificar ]"
@@ -3713,6 +3713,7 @@ Ontologia:
           ids.id: "Req_Mat_01"
           ids.nome: "Vidro"
           req.instrução: "material usado"
+          req.material: "Vidro"
           req.pset: "Pset_MaterialCommon"
           objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
@@ -3739,6 +3740,7 @@ Ontologia:
           ids.id: "Req_Mat_02"
           ids.nome: "Cerâmica"
           req.instrução: "material usado"
+          req.material: "Cerâmica"
           req.pset: "Pset_MaterialCommon"
           objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
@@ -3765,6 +3767,7 @@ Ontologia:
           ids.id: "Req_Mat_03"
           ids.nome: "Cimento CPI"
           req.instrução: "material usado"
+          req.material: "Cimento CPI"
           req.pset: "Pset_MaterialCommon"
           objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
@@ -3791,6 +3794,7 @@ Ontologia:
           ids.id: "Req_Mat_04"
           ids.nome: "Madeira"
           req.instrução: "material usado"
+          req.material: "Madeira"
           req.pset: "Pset_MaterialCommon"
           objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
@@ -3817,6 +3821,7 @@ Ontologia:
           ids.id: "Req_Mat_05"
           ids.nome: "Tijolo ceâmico"
           req.instrução: "material usado"
+          req.material: "Tijolo ceâmico"
           req.pset: "Pset_MaterialCommon"
           objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
