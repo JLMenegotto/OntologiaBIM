@@ -2,13 +2,13 @@
 type: IDS_BR_ARQ
 título: Arquivo de consulta do tema IDS_BR_ARQ
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 14:12:30
+data: 28/12/2026 11:40:36
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 14:10:29"
+          DataHora: "28/12/2026 11:39:34"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3654,7 +3654,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Parede"
           ids.nome: "Requisitos de parede"
           objeto: "Requisitos de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAR_001
@@ -3682,10 +3681,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_002
@@ -3713,10 +3712,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_003
@@ -3744,10 +3743,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_004
@@ -3775,10 +3774,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Externa - IsExternal (TRUE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_005
@@ -3806,10 +3805,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_006
@@ -3837,10 +3836,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_007
@@ -3868,10 +3867,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_008
@@ -3899,10 +3898,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação Interna - IsExternal (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_009
@@ -3930,10 +3929,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_010
@@ -3961,10 +3960,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_011
@@ -3992,10 +3991,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_012
@@ -4023,10 +4022,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - LoadBearing (FALSE)."
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_013
@@ -4054,10 +4053,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
-          req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_014
@@ -4085,10 +4084,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
-          req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_015
@@ -4116,10 +4115,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
-          req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_016
@@ -4147,10 +4146,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetSideArea."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetSideArea"
-          req.dado.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCAREAMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_017
@@ -4178,10 +4177,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_018
@@ -4209,10 +4208,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_019
@@ -4240,10 +4239,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - NetVolume."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
-          req.propriedade.valor: "> 0"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.valor: "maior a 0"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_020
@@ -4271,10 +4270,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
-          req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0.09"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_021
@@ -4302,10 +4301,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
-          req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0.09"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_022
@@ -4333,10 +4332,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
-          req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0.09"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_023
@@ -4364,10 +4363,10 @@ Ontologia:
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Espessura (Width)."
           req.pset: "Qto_WallBaseQuantities"
           req.propriedade.nome: "Width"
-          req.dado.tipo: "IFCLENGTHMEASURE"
-          req.propriedade.valor: "> 0.09"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.valor: "maior a 0.09"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_024
@@ -4398,7 +4397,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_025
@@ -4429,7 +4428,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_026
@@ -4460,7 +4459,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_027
@@ -4491,7 +4490,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_028
@@ -4522,7 +4521,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_029
@@ -4553,7 +4552,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_030
@@ -4584,7 +4583,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_031
@@ -4615,7 +4614,7 @@ Ontologia:
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_032
@@ -4642,7 +4641,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido -  estabilidade entre revisões é verificada por comparação (Verificação_T)."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_033
@@ -4669,7 +4668,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_034
@@ -4696,7 +4695,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_035
@@ -4723,7 +4722,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_036
@@ -4750,7 +4749,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_037
@@ -4777,7 +4776,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_038
@@ -4804,7 +4803,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_039
@@ -4831,7 +4830,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_040
@@ -4858,7 +4857,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_041
@@ -4885,7 +4884,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_042
@@ -4912,7 +4911,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_043
@@ -4939,7 +4938,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_044
@@ -4966,7 +4965,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_045
@@ -4993,7 +4992,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_046
@@ -5020,7 +5019,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_047
@@ -5047,7 +5046,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_048
@@ -5074,7 +5073,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_049
@@ -5101,7 +5100,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - GlobalId exigido - Entre revisões é verificada por Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_050
@@ -5128,7 +5127,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_051
@@ -5155,7 +5154,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Atributo exigido."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_052
@@ -5182,7 +5181,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_053
@@ -5209,7 +5208,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_054
@@ -5236,7 +5235,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_055
@@ -5263,7 +5262,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_056
@@ -5290,7 +5289,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_057
@@ -5317,7 +5316,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando não houver código (RQ-6.13). - Parte requerente deve conferir por IDS próprio do órgão."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_058
@@ -5344,7 +5343,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_059
@@ -5371,7 +5370,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_060
@@ -5398,7 +5397,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_061
@@ -5425,7 +5424,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_062
@@ -5452,7 +5451,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_063
@@ -5479,7 +5478,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_064
@@ -5506,7 +5505,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Parte de Andar."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_065
@@ -5533,7 +5532,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_066
@@ -5560,7 +5559,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_067
@@ -5587,7 +5586,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: RQ_PAR_068
@@ -5614,7 +5613,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-01 - Objeto: Parede de vedação - Presença de material, composição verificada com Verificação Técnica."
           objeto: "Requisito de parede"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Cobertura
@@ -5630,7 +5629,6 @@ Ontologia:
           ids.nome: "Requisitos de coberturas"
           req.instrução: "Conteiner de especificação das Coberturas e Telhados do projeto. Em Fase de desenvolvimento."
           objeto: "Requisitos de coberturas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_COB_001
@@ -5656,7 +5654,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_002
@@ -5682,7 +5680,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_003
@@ -5708,7 +5706,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_004
@@ -5734,7 +5732,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_005
@@ -5760,7 +5758,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_006
@@ -5786,7 +5784,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_007
@@ -5812,7 +5810,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_008
@@ -5838,7 +5836,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "U-10"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_009
@@ -5862,7 +5860,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_010
@@ -5886,7 +5884,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_011
@@ -5910,7 +5908,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_012
@@ -5934,7 +5932,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_013
@@ -5958,7 +5956,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_014
@@ -5982,7 +5980,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_015
@@ -6006,7 +6004,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - Esquema - Requisito: GlobalId exigido - Estabilidade entre revisões verificada por comparação (Verificação_T)."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_016
@@ -6030,7 +6028,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_017
@@ -6054,7 +6052,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_018
@@ -6078,7 +6076,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_019
@@ -6102,7 +6100,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_020
@@ -6126,7 +6124,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_021
@@ -6150,7 +6148,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_022
@@ -6174,7 +6172,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_023
@@ -6198,7 +6196,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_024
@@ -6222,7 +6220,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_025
@@ -6246,7 +6244,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_026
@@ -6270,7 +6268,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_027
@@ -6294,7 +6292,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_028
@@ -6318,7 +6316,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Atributo exigido."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_029
@@ -6342,7 +6340,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_030
@@ -6366,7 +6364,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_031
@@ -6390,7 +6388,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_032
@@ -6414,7 +6412,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_033
@@ -6438,7 +6436,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_034
@@ -6462,7 +6460,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: Classificação exigida - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_035
@@ -6488,7 +6486,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_036
@@ -6514,7 +6512,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_037
@@ -6540,7 +6538,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_038
@@ -6566,7 +6564,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_039
@@ -6592,7 +6590,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_040
@@ -6618,7 +6616,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_041
@@ -6644,7 +6642,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito:  parte do Andar."
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_042
@@ -6667,10 +6665,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_043
@@ -6693,10 +6691,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_044
@@ -6719,10 +6717,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_045
@@ -6745,10 +6743,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de localização."
           req.pset: "Pset_RoofCommon"
           req.propriedade.nome: "IsExternal"
-          req.dado.tipo: "IFCBOOLEAN"
+          req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_046
@@ -6771,10 +6769,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_047
@@ -6797,10 +6795,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_048
@@ -6823,10 +6821,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área neta."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "NetArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_049
@@ -6849,10 +6847,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_050
@@ -6875,10 +6873,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_051
@@ -6901,10 +6899,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_COB_052
@@ -6927,10 +6925,10 @@ Ontologia:
           req.instrução: "Código: A-07 - Objeto: Cobertura ou telhado - IDS_Requisito: de área projetada."
           req.pset: "Qto_RoofBaseQuantities"
           req.propriedade.nome: "ProjectedArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "exigido"
           objeto: "Requisito de cobertura"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Escada
@@ -6946,7 +6944,6 @@ Ontologia:
           ids.nome: "Requisitos de Escadas"
           req.instrução: "Conteiner de especificação de Escadas do projeto. Em Fase de revisão."
           objeto: "Requisitos de Escadas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ESC_001
@@ -6972,7 +6969,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_002
@@ -6998,7 +6995,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_003
@@ -7024,7 +7021,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_004
@@ -7050,7 +7047,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_005
@@ -7076,7 +7073,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_006
@@ -7102,7 +7099,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_007
@@ -7128,7 +7125,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_008
@@ -7154,7 +7151,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_009
@@ -7177,7 +7174,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_010
@@ -7201,7 +7198,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_011
@@ -7225,7 +7222,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_012
@@ -7248,7 +7245,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_013
@@ -7272,7 +7269,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_014
@@ -7295,7 +7292,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_015
@@ -7319,7 +7316,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_016
@@ -7343,7 +7340,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_017
@@ -7366,7 +7363,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_018
@@ -7390,7 +7387,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_019
@@ -7414,7 +7411,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_020
@@ -7437,7 +7434,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_021
@@ -7461,7 +7458,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_022
@@ -7485,7 +7482,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_023
@@ -7508,7 +7505,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_024
@@ -7532,7 +7529,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_025
@@ -7556,7 +7553,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_026
@@ -7579,7 +7576,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_027
@@ -7603,7 +7600,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_028
@@ -7627,7 +7624,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Atributo exigido."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_029
@@ -7651,7 +7648,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_030
@@ -7675,7 +7672,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_031
@@ -7699,7 +7696,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_032
@@ -7723,7 +7720,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_033
@@ -7747,7 +7744,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_034
@@ -7771,7 +7768,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_035
@@ -7795,7 +7792,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_036
@@ -7819,7 +7816,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_037
@@ -7843,7 +7840,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_038
@@ -7867,7 +7864,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_039
@@ -7891,7 +7888,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_040
@@ -7915,7 +7912,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_041
@@ -7939,7 +7936,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Parte de Andar."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_042
@@ -7962,7 +7959,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_043
@@ -7985,7 +7982,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_044
@@ -8008,7 +8005,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_045
@@ -8031,7 +8028,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_046
@@ -8054,7 +8051,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_047
@@ -8077,7 +8074,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_048
@@ -8100,7 +8097,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_049
@@ -8126,7 +8123,7 @@ Ontologia:
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_050
@@ -8152,7 +8149,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_051
@@ -8175,7 +8172,7 @@ Ontologia:
           req.instrução: "Código: A-08 - Objeto: Escada - Requisito: TreadLength."
           req.pset: "TreadLength"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_052
@@ -8201,7 +8198,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_053
@@ -8227,7 +8224,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_054
@@ -8253,7 +8250,7 @@ Ontologia:
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_055
@@ -8279,7 +8276,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_056
@@ -8305,7 +8302,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_057
@@ -8331,7 +8328,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_058
@@ -8357,7 +8354,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_059
@@ -8383,7 +8380,7 @@ Ontologia:
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_060
@@ -8409,7 +8406,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_061
@@ -8435,7 +8432,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_062
@@ -8461,7 +8458,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_063
@@ -8487,7 +8484,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_064
@@ -8513,7 +8510,7 @@ Ontologia:
           req.propriedade.tipo: "IFCCOUNTMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_065
@@ -8539,7 +8536,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_066
@@ -8565,7 +8562,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_067
@@ -8591,7 +8588,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ESC_068
@@ -8617,7 +8614,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Escada"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Forro
@@ -8633,7 +8630,6 @@ Ontologia:
           ids.nome: "Requisitos de Forros"
           req.instrução: "Conteiner de especificação de Forros do projeto. Em Fase de revisão."
           objeto: "Requisitos de Forros"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_FOR_001
@@ -8660,7 +8656,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_002
@@ -8687,7 +8683,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_003
@@ -8714,7 +8710,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_004
@@ -8741,7 +8737,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_005
@@ -8768,7 +8764,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_006
@@ -8795,7 +8791,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_007
@@ -8822,7 +8818,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_008
@@ -8849,7 +8845,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_009
@@ -8873,7 +8869,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_010
@@ -8898,7 +8894,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_011
@@ -8923,7 +8919,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_012
@@ -8947,7 +8943,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_013
@@ -8972,7 +8968,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_014
@@ -8996,7 +8992,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_015
@@ -9021,7 +9017,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_016
@@ -9046,7 +9042,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_017
@@ -9070,7 +9066,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_018
@@ -9095,7 +9091,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_019
@@ -9120,7 +9116,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_020
@@ -9144,7 +9140,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_021
@@ -9169,7 +9165,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_022
@@ -9194,7 +9190,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_023
@@ -9218,7 +9214,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_024
@@ -9243,7 +9239,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_025
@@ -9268,7 +9264,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_026
@@ -9292,7 +9288,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_027
@@ -9317,7 +9313,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_028
@@ -9342,7 +9338,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Atributo exigido."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_029
@@ -9367,7 +9363,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_030
@@ -9392,7 +9388,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_031
@@ -9417,7 +9413,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_032
@@ -9442,7 +9438,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_033
@@ -9467,7 +9463,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_034
@@ -9492,7 +9488,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_035
@@ -9517,7 +9513,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_036
@@ -9542,7 +9538,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_037
@@ -9567,7 +9563,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_038
@@ -9592,7 +9588,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_039
@@ -9617,7 +9613,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_040
@@ -9642,7 +9638,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_041
@@ -9667,7 +9663,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Parte de Andar."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_042
@@ -9691,7 +9687,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_043
@@ -9715,7 +9711,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_044
@@ -9739,7 +9735,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_045
@@ -9763,7 +9759,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_046
@@ -9787,7 +9783,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_047
@@ -9811,7 +9807,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-05 - Objeto: Forro - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_048
@@ -9838,7 +9834,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_049
@@ -9865,7 +9861,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_050
@@ -9892,7 +9888,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_051
@@ -9919,7 +9915,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_052
@@ -9946,7 +9942,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_053
@@ -9973,7 +9969,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_054
@@ -10000,7 +9996,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_FOR_055
@@ -10027,7 +10023,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Forro"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_GuardaC
@@ -10043,7 +10039,6 @@ Ontologia:
           ids.nome: "Requisitos de Guarda-corpos"
           req.instrução: "Conteiner de especificação de Guarda-Corpos do projeto. Em Fase de revisão."
           objeto: "Requisitos de Guarda-corpos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_GUC_001
@@ -10070,7 +10065,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_002
@@ -10097,7 +10092,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_003
@@ -10124,7 +10119,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_004
@@ -10151,7 +10146,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_005
@@ -10178,7 +10173,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_006
@@ -10205,7 +10200,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_007
@@ -10232,7 +10227,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_008
@@ -10259,7 +10254,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_009
@@ -10283,7 +10278,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_010
@@ -10308,7 +10303,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_011
@@ -10333,7 +10328,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_012
@@ -10357,7 +10352,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_013
@@ -10382,7 +10377,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_014
@@ -10406,7 +10401,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_015
@@ -10431,7 +10426,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_016
@@ -10456,7 +10451,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_017
@@ -10480,7 +10475,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_018
@@ -10505,7 +10500,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_019
@@ -10530,7 +10525,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_020
@@ -10554,7 +10549,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_021
@@ -10579,7 +10574,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_022
@@ -10604,7 +10599,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_023
@@ -10628,7 +10623,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_024
@@ -10653,7 +10648,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_025
@@ -10678,7 +10673,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_026
@@ -10702,7 +10697,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_027
@@ -10727,7 +10722,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_028
@@ -10752,7 +10747,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Atributo exigido."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_029
@@ -10777,7 +10772,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_030
@@ -10802,7 +10797,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_031
@@ -10827,7 +10822,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_032
@@ -10852,7 +10847,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_033
@@ -10877,7 +10872,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_034
@@ -10902,7 +10897,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_035
@@ -10927,7 +10922,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_036
@@ -10952,7 +10947,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_037
@@ -10977,7 +10972,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_038
@@ -11002,7 +10997,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_039
@@ -11027,7 +11022,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_040
@@ -11052,7 +11047,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_041
@@ -11077,7 +11072,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Parte de Andar."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_042
@@ -11101,7 +11096,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_043
@@ -11125,7 +11120,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_044
@@ -11149,7 +11144,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_045
@@ -11173,7 +11168,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_046
@@ -11197,7 +11192,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_047
@@ -11221,7 +11216,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-10 - Objeto: Guarda-corpo ou corrimão - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_048
@@ -11248,7 +11243,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_049
@@ -11275,7 +11270,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_050
@@ -11302,7 +11297,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_051
@@ -11329,7 +11324,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPOSITIVELENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_052
@@ -11356,7 +11351,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_053
@@ -11383,7 +11378,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_054
@@ -11410,7 +11405,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_GUC_055
@@ -11437,7 +11432,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Guarda-corpo"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Janela
@@ -11453,7 +11448,6 @@ Ontologia:
           ids.nome: "Requisitos de Janelas"
           req.instrução: "Conteiner de especificação de Janelas do projeto. Em Fase de revisão."
           objeto: "Requisitos de Janelas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_JAN_001
@@ -11480,7 +11474,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_002
@@ -11507,7 +11501,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_003
@@ -11534,7 +11528,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_004
@@ -11561,7 +11555,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_005
@@ -11588,7 +11582,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_006
@@ -11615,7 +11609,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_007
@@ -11642,7 +11636,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_008
@@ -11669,7 +11663,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_009
@@ -11693,7 +11687,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_010
@@ -11718,7 +11712,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_011
@@ -11743,7 +11737,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_012
@@ -11767,7 +11761,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_013
@@ -11792,7 +11786,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_014
@@ -11816,7 +11810,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_015
@@ -11841,7 +11835,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_016
@@ -11866,7 +11860,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_017
@@ -11890,7 +11884,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_018
@@ -11915,7 +11909,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_019
@@ -11940,7 +11934,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_020
@@ -11964,7 +11958,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_021
@@ -11989,7 +11983,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_022
@@ -12014,7 +12008,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_023
@@ -12038,7 +12032,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_024
@@ -12063,7 +12057,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_025
@@ -12088,7 +12082,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_026
@@ -12112,7 +12106,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_027
@@ -12137,7 +12131,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_028
@@ -12162,7 +12156,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Atributo exigido."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_029
@@ -12187,7 +12181,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_030
@@ -12212,7 +12206,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_031
@@ -12237,7 +12231,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_032
@@ -12262,7 +12256,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_033
@@ -12287,7 +12281,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_034
@@ -12312,7 +12306,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_035
@@ -12337,7 +12331,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_036
@@ -12362,7 +12356,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_037
@@ -12387,7 +12381,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_038
@@ -12412,7 +12406,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_039
@@ -12437,7 +12431,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_040
@@ -12462,7 +12456,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_041
@@ -12487,7 +12481,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Parte de Andar."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_042
@@ -12511,7 +12505,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_043
@@ -12535,7 +12529,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_044
@@ -12559,7 +12553,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_045
@@ -12583,7 +12577,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_046
@@ -12607,7 +12601,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_047
@@ -12631,7 +12625,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_048
@@ -12655,7 +12649,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_049
@@ -12682,7 +12676,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_050
@@ -12709,7 +12703,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_051
@@ -12736,7 +12730,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_052
@@ -12763,7 +12757,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_053
@@ -12790,7 +12784,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_054
@@ -12817,7 +12811,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_055
@@ -12844,7 +12838,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_056
@@ -12871,7 +12865,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_057
@@ -12898,7 +12892,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_058
@@ -12925,7 +12919,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_059
@@ -12952,7 +12946,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_060
@@ -12979,7 +12973,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_061
@@ -13006,7 +13000,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_062
@@ -13033,7 +13027,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_063
@@ -13060,7 +13054,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_064
@@ -13087,7 +13081,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_065
@@ -13110,7 +13104,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_066
@@ -13133,7 +13127,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_067
@@ -13156,7 +13150,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_068
@@ -13179,7 +13173,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_JAN_069
@@ -13202,7 +13196,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-03 - Objeto: Janela Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Janela"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Porta
@@ -13218,7 +13212,6 @@ Ontologia:
           ids.nome: "Requisitos de Portas"
           req.instrução: "Conteiner de especificação de Portas do projeto. Em Fase de revisão."
           objeto: "Requisitos de Portas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_POR_001
@@ -13245,7 +13238,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_002
@@ -13272,7 +13265,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_003
@@ -13299,7 +13292,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_004
@@ -13326,7 +13319,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_005
@@ -13353,7 +13346,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_006
@@ -13380,7 +13373,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_007
@@ -13407,7 +13400,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_008
@@ -13434,7 +13427,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_009
@@ -13458,7 +13451,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_010
@@ -13483,7 +13476,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_011
@@ -13508,7 +13501,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_012
@@ -13532,7 +13525,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_013
@@ -13557,7 +13550,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_014
@@ -13581,7 +13574,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_015
@@ -13606,7 +13599,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_016
@@ -13631,7 +13624,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_017
@@ -13655,7 +13648,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_018
@@ -13680,7 +13673,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_019
@@ -13705,7 +13698,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_020
@@ -13729,7 +13722,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_021
@@ -13754,7 +13747,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_022
@@ -13779,7 +13772,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_023
@@ -13803,7 +13796,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_024
@@ -13828,7 +13821,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_025
@@ -13853,7 +13846,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_026
@@ -13877,7 +13870,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_027
@@ -13902,7 +13895,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_028
@@ -13927,7 +13920,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Atributo exigido."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_029
@@ -13952,7 +13945,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_030
@@ -13977,7 +13970,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_031
@@ -14002,7 +13995,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_032
@@ -14027,7 +14020,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_033
@@ -14052,7 +14045,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_034
@@ -14077,7 +14070,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_035
@@ -14102,7 +14095,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_036
@@ -14127,7 +14120,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_037
@@ -14152,7 +14145,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_038
@@ -14177,7 +14170,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_039
@@ -14202,7 +14195,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_040
@@ -14227,7 +14220,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_041
@@ -14252,7 +14245,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Parte de Andar."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_042
@@ -14276,7 +14269,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_043
@@ -14300,7 +14293,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_044
@@ -14324,7 +14317,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_045
@@ -14348,7 +14341,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_046
@@ -14372,7 +14365,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_047
@@ -14396,7 +14389,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_048
@@ -14420,7 +14413,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_049
@@ -14447,7 +14440,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_050
@@ -14474,7 +14467,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_051
@@ -14501,7 +14494,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_052
@@ -14528,7 +14521,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_053
@@ -14555,7 +14548,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_054
@@ -14582,7 +14575,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_055
@@ -14609,7 +14602,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_056
@@ -14636,7 +14629,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_057
@@ -14663,7 +14656,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_058
@@ -14690,7 +14683,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_059
@@ -14717,7 +14710,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_060
@@ -14744,7 +14737,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "FALSE"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_061
@@ -14771,7 +14764,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_062
@@ -14798,7 +14791,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_063
@@ -14825,7 +14818,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_064
@@ -14852,7 +14845,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_065
@@ -14879,7 +14872,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_066
@@ -14906,7 +14899,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_067
@@ -14933,7 +14926,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_068
@@ -14960,7 +14953,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_069
@@ -14983,7 +14976,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_070
@@ -15006,7 +14999,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_071
@@ -15029,7 +15022,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_072
@@ -15052,7 +15045,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_POR_073
@@ -15075,7 +15068,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-02 - Objeto: Porta Verificação_T - Requisito: Name do tipo conferido no quadro de esquadrias/equipamentos; IDS 1.0 não expressa exigência de tipo com nome livre de forma útil."
           objeto: "Requisito de Porta"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Rampa
@@ -15091,7 +15084,6 @@ Ontologia:
           ids.nome: "Requisitos de Rampas"
           req.instrução: "Conteiner de especificação de Rampas do projeto. Em Fase de revisão."
           objeto: "Requisitos de Rampas"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_RAM_001
@@ -15117,7 +15109,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_002
@@ -15143,7 +15135,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_003
@@ -15169,7 +15161,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_004
@@ -15195,7 +15187,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_005
@@ -15221,7 +15213,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_006
@@ -15247,7 +15239,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_007
@@ -15273,7 +15265,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_008
@@ -15299,7 +15291,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_009
@@ -15322,7 +15314,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_010
@@ -15346,7 +15338,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_011
@@ -15370,7 +15362,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_012
@@ -15393,7 +15385,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_013
@@ -15417,7 +15409,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_014
@@ -15440,7 +15432,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_015
@@ -15464,7 +15456,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_016
@@ -15488,7 +15480,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_017
@@ -15511,7 +15503,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_018
@@ -15535,7 +15527,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_019
@@ -15559,7 +15551,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_020
@@ -15582,7 +15574,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_021
@@ -15606,7 +15598,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_022
@@ -15630,7 +15622,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_023
@@ -15653,7 +15645,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_024
@@ -15677,7 +15669,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_025
@@ -15701,7 +15693,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_026
@@ -15724,7 +15716,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_027
@@ -15748,7 +15740,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_028
@@ -15772,7 +15764,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Atributo exigido."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_029
@@ -15796,7 +15788,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_030
@@ -15820,7 +15812,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_031
@@ -15844,7 +15836,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_032
@@ -15868,7 +15860,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_033
@@ -15892,7 +15884,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_034
@@ -15916,7 +15908,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_035
@@ -15940,7 +15932,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_036
@@ -15964,7 +15956,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_037
@@ -15988,7 +15980,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_038
@@ -16012,7 +16004,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_039
@@ -16036,7 +16028,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_040
@@ -16060,7 +16052,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_041
@@ -16084,7 +16076,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Parte de Andar."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_042
@@ -16107,7 +16099,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_043
@@ -16130,7 +16122,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_044
@@ -16153,7 +16145,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_045
@@ -16176,7 +16168,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_046
@@ -16199,7 +16191,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_047
@@ -16222,7 +16214,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_048
@@ -16245,7 +16237,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-09 - Objeto: Rampa - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_049
@@ -16271,7 +16263,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_050
@@ -16297,7 +16289,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_051
@@ -16323,7 +16315,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_052
@@ -16349,7 +16341,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_053
@@ -16375,7 +16367,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_054
@@ -16401,7 +16393,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_055
@@ -16427,7 +16419,7 @@ Ontologia:
           req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
           req.propriedade.valor: "menor a 5"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_RAM_056
@@ -16453,7 +16445,7 @@ Ontologia:
           req.propriedade.tipo: "IFCBOOLEAN"
           req.propriedade.valor: "TRUE"
           objeto: "Requisito de Rampa"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_Acab
@@ -16469,7 +16461,6 @@ Ontologia:
           ids.nome: "Requisitos de Acabamentos"
           req.instrução: "Conteiner de especificação de Acabamentos do projeto. Em Fase de revisão."
           objeto: "Requisitos de Acabamentos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACA_001
@@ -16496,7 +16487,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_002
@@ -16523,7 +16514,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_003
@@ -16550,7 +16541,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_004
@@ -16577,7 +16568,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_005
@@ -16604,7 +16595,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_006
@@ -16631,7 +16622,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_007
@@ -16658,7 +16649,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_008
@@ -16685,7 +16676,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_009
@@ -16709,7 +16700,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_010
@@ -16734,7 +16725,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_011
@@ -16759,7 +16750,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_012
@@ -16783,7 +16774,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_013
@@ -16808,7 +16799,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_014
@@ -16832,7 +16823,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_015
@@ -16857,7 +16848,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_016
@@ -16882,7 +16873,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_017
@@ -16906,7 +16897,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_018
@@ -16931,7 +16922,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_019
@@ -16956,7 +16947,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_020
@@ -16980,7 +16971,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_021
@@ -17005,7 +16996,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_022
@@ -17030,7 +17021,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_023
@@ -17054,7 +17045,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_024
@@ -17079,7 +17070,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_025
@@ -17104,7 +17095,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_026
@@ -17128,7 +17119,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_027
@@ -17153,7 +17144,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_028
@@ -17178,7 +17169,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_029
@@ -17203,7 +17194,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_030
@@ -17228,7 +17219,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_031
@@ -17253,7 +17244,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_032
@@ -17278,7 +17269,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_033
@@ -17303,7 +17294,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_034
@@ -17328,7 +17319,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_035
@@ -17353,7 +17344,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_036
@@ -17378,7 +17369,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_037
@@ -17403,7 +17394,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_038
@@ -17428,7 +17419,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_039
@@ -17453,7 +17444,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_040
@@ -17478,7 +17469,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_041
@@ -17503,7 +17494,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_042
@@ -17527,7 +17518,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_043
@@ -17551,7 +17542,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_044
@@ -17575,7 +17566,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_045
@@ -17599,7 +17590,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_046
@@ -17623,7 +17614,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_047
@@ -17647,7 +17638,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-06 - Objeto: Revestimento de parede - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_048
@@ -17674,7 +17665,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_049
@@ -17701,7 +17692,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_050
@@ -17728,7 +17719,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_051
@@ -17755,7 +17746,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_052
@@ -17782,7 +17773,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_053
@@ -17809,7 +17800,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_054
@@ -17836,7 +17827,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACA_055
@@ -17863,7 +17854,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: BR_Req_de_AcabPiso
@@ -17879,7 +17870,6 @@ Ontologia:
           ids.nome: "Requisitos de Acabamentos de pisos"
           req.instrução: "Conteiner de especificação de Acabamentos de Pisos do projeto. Em Fase de revisão."
           objeto: "Requisitos de Acabamentos de pisos"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: Req_ACP_001
@@ -17906,7 +17896,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_002
@@ -17933,7 +17923,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_003
@@ -17960,7 +17950,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_004
@@ -17987,7 +17977,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_005
@@ -18014,7 +18004,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_006
@@ -18041,7 +18031,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-6.15 | EAP | U-06 | U-08 | U-09 | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_007
@@ -18068,7 +18058,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_008
@@ -18095,7 +18085,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[ RQ-10.14 | CEX | U-10 ]"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_009
@@ -18119,7 +18109,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_010
@@ -18144,7 +18134,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_011
@@ -18169,7 +18159,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_012
@@ -18193,7 +18183,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_013
@@ -18218,7 +18208,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_014
@@ -18242,7 +18232,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_015
@@ -18267,7 +18257,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_016
@@ -18292,7 +18282,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_017
@@ -18316,7 +18306,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_018
@@ -18341,7 +18331,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_019
@@ -18366,7 +18356,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_020
@@ -18390,7 +18380,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_021
@@ -18415,7 +18405,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_022
@@ -18440,7 +18430,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_023
@@ -18464,7 +18454,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_024
@@ -18489,7 +18479,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_025
@@ -18514,7 +18504,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_026
@@ -18538,7 +18528,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso Esquema - Requisito: GlobalId exigido. - Estabilidade entre revisões verificação técnica."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_027
@@ -18563,7 +18553,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_028
@@ -18588,7 +18578,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Atributo exigido."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_029
@@ -18613,7 +18603,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_030
@@ -18638,7 +18628,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_031
@@ -18663,7 +18653,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_032
@@ -18688,7 +18678,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_033
@@ -18713,7 +18703,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_034
@@ -18738,7 +18728,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Classificação - Sistema declarado na ficha e fases do Apêndice C (RQ-6.12) - Código de nível superior admitido quando o sistema não detalhar (RQ-6.13), conferidos pelo requerente ou por IDS próprio do órgão."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_035
@@ -18763,7 +18753,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_036
@@ -18788,7 +18778,7 @@ Ontologia:
           fase: "F2"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_037
@@ -18813,7 +18803,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_038
@@ -18838,7 +18828,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_039
@@ -18863,7 +18853,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_040
@@ -18888,7 +18878,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_041
@@ -18913,7 +18903,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Parte de Andar."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_042
@@ -18937,7 +18927,7 @@ Ontologia:
           fase: "F0"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_043
@@ -18961,7 +18951,7 @@ Ontologia:
           fase: "F3"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_044
@@ -18985,7 +18975,7 @@ Ontologia:
           fase: "F4"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_045
@@ -19009,7 +18999,7 @@ Ontologia:
           fase: "F5"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_046
@@ -19033,7 +19023,7 @@ Ontologia:
           fase: "F6"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_047
@@ -19057,7 +19047,7 @@ Ontologia:
           fase: "F7"
           req.instrução: "Código: A-04 - Objeto: Revestimento de piso - Requisito: Informação geométrica - Verificar em coordenação / inspeção, não IDS."
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_048
@@ -19084,7 +19074,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_049
@@ -19111,7 +19101,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_050
@@ -19138,7 +19128,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_051
@@ -19165,7 +19155,7 @@ Ontologia:
           req.propriedade.tipo: "IFCTEXT"
           req.propriedade.valor: "Valor de acabamento"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_052
@@ -19192,7 +19182,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_053
@@ -19219,7 +19209,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_054
@@ -19246,7 +19236,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_055
@@ -19273,7 +19263,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_056
@@ -19300,7 +19290,7 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_057
@@ -19327,7 +19317,7 @@ Ontologia:
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_ACP_058
@@ -19354,6 +19344,6 @@ Ontologia:
           req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior a 0"
           objeto: "Requisito de Acabamento de piso"
-          gherkin.ação: "[ selecionar : ordenar ]"
+          gherkin.ação: "[ calcular : verificar ]"
 
 ---
