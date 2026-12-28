@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 28/12/2026 10:34:30
+data: 28/12/2026 10:55:22
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "28/12/2026 10:33:28"
+          DataHora: "28/12/2026 10:54:12"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3714,7 +3714,7 @@ Ontologia:
           ids.nome: "Vidro"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material usado"
+          objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
@@ -3740,7 +3740,7 @@ Ontologia:
           ids.nome: "Cerâmica"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material usado"
+          objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
@@ -3766,7 +3766,7 @@ Ontologia:
           ids.nome: "Cimento CPI"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material usado"
+          objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
@@ -3792,7 +3792,7 @@ Ontologia:
           ids.nome: "Madeira"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material usado"
+          objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
@@ -3818,7 +3818,7 @@ Ontologia:
           ids.nome: "Tijolo ceâmico"
           req.instrução: "material usado"
           req.pset: "Pset_MaterialCommon"
-          objeto: "material usado"
+          objeto: "materiais"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
