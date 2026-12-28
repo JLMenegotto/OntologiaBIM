@@ -2,13 +2,13 @@
 type: IDS_BR_EDI
 título: Arquivo de consulta do tema IDS_BR_EDI
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 27/12/2026 14:11:49
+data: 28/12/2026 12:16:04
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "27/12/2026 14:10:23"
+          DataHora: "28/12/2026 12:14:16"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3653,8 +3653,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_Projeto"
           ids.nome: "Requisitos de Projeto"
           req.instrução: "Conteiner de especificação Geral com dados do projeto. Em Fase de Revisão."
-          objeto: "Requisitos de Projeto"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PRO_001
@@ -5634,8 +5632,6 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSITE"
           ids.id: "BIM_BR - BR_Req_de_Terreno"
-          objeto: "Requisitos de Terreno"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_TER_001
@@ -5804,7 +5800,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5829,7 +5825,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5854,7 +5850,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5879,7 +5875,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5904,7 +5900,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5929,7 +5925,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5954,7 +5950,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -5979,7 +5975,7 @@ Ontologia:
           req.instrução: "Código: C-02 - Objeto: Terreno - Requisito: Endereço do empreendimento (país, UF, município, CEP, logradouro) - (em IFC4X3_ADD2 usa Pset_Address)."
           req.pset: "Pset_Address"
           req.propriedade.nome: "[ Country : Region : Town : PostalCode : AddressLines ]"
-          req.dado.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
+          req.propriedade.tipo: "[ IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL : IFCLABEL ]"
           req.propriedade.valor: "[ BR : RJ : Rio de Janeiro : 21941-909 : Athos da Silveira Ramos, 149 ]"
           objeto: "Requisito de Terreno"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6165,8 +6161,6 @@ Ontologia:
           ids.id: "BIM_BR - BR_Req_de_GIS"
           ids.nome: "Requisitos de Georreferenciamento"
           req.instrução: "Conteiner de especificação do Georreferenciamento do Terreno. Em Fase de Revisão."
-          objeto: "Requisitos de Georreferenciamento"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_GIS_001
@@ -6600,8 +6594,6 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCSPACE"
           ids.id: "BIM_BR - BR_Req_de_Ambiente"
-          objeto: "Requisitos de Ambiente"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_AMB_001
@@ -6627,7 +6619,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
-          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6656,7 +6648,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
-          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6685,7 +6677,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
-          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6714,7 +6706,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
-          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6743,7 +6735,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de pé-direito (Height) positivo especificado (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "Height"
-          req.dado.tipo: "IFCLENGTHMEASURE"
+          req.propriedade.tipo: "IFCLENGTHMEASURE"
           req.propriedade.valor: "maior ou igual a 3.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6772,7 +6764,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6801,7 +6793,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6830,7 +6822,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6859,7 +6851,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Area útil (NetFloorArea) maior a 9m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetFloorArea"
-          req.dado.tipo: "IFCAREAMEASURE"
+          req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior ou igual a 9.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6888,7 +6880,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6917,7 +6909,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6946,7 +6938,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -6975,7 +6967,7 @@ Ontologia:
           req.instrução: "Código: C-05 - Objeto: Ambiente - Auditar que os Quartos tenham um valor de Volume (NetVolume) maior a 27m2 (Exemplo)."
           req.pset: "Qto_SpaceBaseQuantities"
           req.propriedade.nome: "NetVolume"
-          req.dado.tipo: "IFCVOLUMEMEASURE"
+          req.propriedade.tipo: "IFCVOLUMEMEASURE"
           req.propriedade.valor: "maior ou igual a 27.0"
           objeto: "Requisito de Ambiente"
           gherkin.ação: "[ selecionar : ordenar ]"
@@ -7329,8 +7321,6 @@ Ontologia:
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCBUILDING"
           ids.id: "BIM_BR - BR_Req_de_Edificação"
-          objeto: "Requisitos do Prédio"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_EDI_001
@@ -8020,8 +8010,6 @@ Ontologia:
           req.cardinalidade: "required"
           ids.id: "BIM_BR - BR_Req_de_Pavimento"
           ids.nome: "Requisitos do Pavimento"
-          objeto: "Requisitos do Pavimento"
-          gherkin.ação: "[ selecionar : ordenar ]"
 
     - Indivíduo:
         nome: RQ_PAV_001
