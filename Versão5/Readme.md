@@ -1,5 +1,5 @@
 <h2>
-  <img src="./Versão5/API/Ico/Extrair_32.png" width="28" />
+  <img src="/API/Ico/Extrair_32.png" width="28" />
   Construtor de Ontologias BIM GIS.
 </h2>
 
