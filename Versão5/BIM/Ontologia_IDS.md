@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 29/12/2026 9:15:53
+data: 29/12/2026 9:37:49
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "29/12/2026 9:14:55"
+          DataHora: "29/12/2026 9:36:52"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2505,7 +2505,7 @@ Ontologia:
         es: "Clase que define un método visual en un bloque de código."
         en: "Class that defines a visual method in a code block."
 
-    - Classe: Requer.Dimensão
+    - Classe: Requisito.Dimensão
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2516,7 +2516,7 @@ Ontologia:
         es: "Declara especificaciones dimensionales de los elementos."
         en: "Declare dimensional specifications of the elements."
 
-    - Classe: Requer.Sítio
+    - Classe: Requisito.Sítio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2527,18 +2527,18 @@ Ontologia:
         es: "Declara las especificaciones del sitio."
         en: "Declare Site Specifications."
 
-    - Classe: Requer.Edifício
+    - Classe: Requisito.Construtivo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: Requisitos.Funcionais
         Niv4: Requisito.Predial
       Definição:
-        pt: "Declara especificações gerais para o Edifício"
-        es: "Declara las especificaciones de construcción"
+        pt: "Declara especificações gerais construtivos do Edifício"
+        es: "Declara las especificaciones constructivas."
         en: "Declare Building Specifications"
 
-    - Classe: Requer.Andar
+    - Classe: Requisito.Andar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2554,7 +2554,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.07.10.07 ]"
 
-    - Classe: Requer.Bloco
+    - Classe: Requisito.Bloco
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2565,7 +2565,7 @@ Ontologia:
         es: "Declara las especificaciones del bloque."
         en: "Declare Block specifications."
 
-    - Classe: Requer.Ambiente
+    - Classe: Requisito.Ambiente
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2581,7 +2581,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.43.04 ]"
 
-    - Classe: Requer.Zona
+    - Classe: Requisito.Zona
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2595,12 +2595,12 @@ Ontologia:
         categoria.revit: "[ OST_MEPZone ]"
         classe.ifc: "[ IfcSpace ]"
 
-    - Classe: Requer.Parede
+    - Classe: Requisito.Parede
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Alvenaria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Alvenarias
       Definição:
         pt: "Declara especificações de Paredes."
         es: "Declara las especificaciones de los muros."
@@ -2609,12 +2609,12 @@ Ontologia:
         categoria.revit: "[ OST_Walls ]"
         classe.ifc: "[ IfcWall ]"
 
-    - Classe: Requer.Porta
+    - Classe: Requisito.Porta
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Esquadrias
       Definição:
         pt: "Declara especificações de Portas."
         es: "Declara las especificaciones de las puertas."
@@ -2623,12 +2623,12 @@ Ontologia:
         categoria.revit: "[ OST_Doors ]"
         classe.ifc: "[ IfcDoor ]"
 
-    - Classe: Requer.Janela
+    - Classe: Requisito.Janela
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Esquadrias
       Definição:
         pt: "Declara especificações de Janelas."
         es: "Declara las especificaciones de las ventanas."
@@ -2637,12 +2637,12 @@ Ontologia:
         categoria.revit: "[ OST_Windows ]"
         classe.ifc: "[ IfcWindow ]"
 
-    - Classe: Requer.Material
+    - Classe: Requisito.Material
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Material
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Materiais
       Definição:
         pt: "Declara especificações de Materiais."
         es: "Declara las especificaciones de materiales."
@@ -2651,56 +2651,56 @@ Ontologia:
         categoria.revit: "[ OST_Materials ]"
         classe.ifc: "[ IfcMaterial ]"
 
-    - Classe: Requer.Térmica
+    - Classe: Requisito.Térmica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Térmico
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Térmicos
       Definição:
         pt: "Declara especificações relativas a eficiência térmica."
         es: "Declara especificaciones de eficiencia térmica."
         en: "Declare specifications for thermal efficiency."
 
-    - Classe: Requer.Acústica
+    - Classe: Requisito.Acústica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Acústico
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Acústicos
       Definição:
         pt: "Declara especificações relativas a eficiência acústica."
         es: "Declara especificaciones relacionadas con la eficiencia acústica."
         en: "Declare specifications relating to acoustic efficiency."
 
-    - Classe: Requer.Resistência
+    - Classe: Requisito.Resistência
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Estrutural
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Estruturais
       Definição:
         pt: "Declara especificações estruturais dos elementos."
         es: "Declara las especificaciones estructurales de los elementos."
         en: "Declare structural specifications of the elements."
 
-    - Classe: Requer.Incêndio
+    - Classe: Requisito.Incêndio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Incêndio
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Segurança
       Definição:
         pt: "Declara especificações de combate a incêndio para atender ao Corpo de Bombeiros."
         es: "Declara especificaciones de extinción de incendios para satisfacer las necesidades del Departamento de Bomberos."
         en: "Declare fire-fighting specifications to meet the needs of the Fire Department."
 
-    - Classe: Requer.Opcional
+    - Classe: Requisito.Opcional
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Opcionais
-        Niv4: Requisito.Opcional
+        Niv3: Requisitos.Optativos
+        Niv4: Requisito.Optativo
       Definição:
         pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
@@ -3553,7 +3553,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_de_Ambientes
-        classe: Requisitos.Funcionais
+        classe: Requisito.Espacial
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação dos Ambientes do projeto"
@@ -3561,7 +3561,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Amb_01
-        classe: Requer.Ambiente
+        classe: Requisito.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -3587,12 +3587,12 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 10"
-          objeto: "ambientes"
+          objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_02
-        classe: Requer.Ambiente
+        classe: Requisito.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -3618,12 +3618,12 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "30"
-          objeto: "ambientes"
+          objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_03
-        classe: Requer.Ambiente
+        classe: Requisito.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -3649,12 +3649,12 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "maior a 3"
-          objeto: "ambientes"
+          objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_Amb_04
-        classe: Requer.Ambiente
+        classe: Requisito.Ambiente
         Fatos:
           é.pertencente.a: "Req_de_Ambientes"
           ids.seção.especificação: "especificação"
@@ -3680,12 +3680,12 @@ Ontologia:
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
           req.propriedade.valor: "8"
-          objeto: "ambientes"
+          objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
     - Indivíduo:
         nome: Req_de_Materiais
-        classe: Requisitos.Materiais
+        classe: Requisito.Materiais
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação dos Materiais do projeto"
@@ -3693,7 +3693,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Mat_01
-        classe: Requer.Material
+        classe: Requisito.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -3715,12 +3715,12 @@ Ontologia:
           req.instrução: "material usado"
           req.material: "Vidro"
           req.pset: "Pset_MaterialCommon"
-          objeto: "materiais"
+          objeto: "material"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Mat_02
-        classe: Requer.Material
+        classe: Requisito.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -3742,12 +3742,12 @@ Ontologia:
           req.instrução: "material usado"
           req.material: "Cerâmica"
           req.pset: "Pset_MaterialCommon"
-          objeto: "materiais"
+          objeto: "material"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Mat_03
-        classe: Requer.Material
+        classe: Requisito.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -3769,12 +3769,12 @@ Ontologia:
           req.instrução: "material usado"
           req.material: "Cimento CPI"
           req.pset: "Pset_MaterialCommon"
-          objeto: "materiais"
+          objeto: "material"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Mat_04
-        classe: Requer.Material
+        classe: Requisito.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -3796,12 +3796,12 @@ Ontologia:
           req.instrução: "material usado"
           req.material: "Madeira"
           req.pset: "Pset_MaterialCommon"
-          objeto: "materiais"
+          objeto: "material"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Mat_05
-        classe: Requer.Material
+        classe: Requisito.Material
         Fatos:
           é.pertencente.a: "Req_de_Materiais"
           ids.seção.especificação: "especificação"
@@ -3823,12 +3823,12 @@ Ontologia:
           req.instrução: "material usado"
           req.material: "Tijolo ceâmico"
           req.pset: "Pset_MaterialCommon"
-          objeto: "materiais"
+          objeto: "material"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_de_Paredes
-        classe: Requisito.Alvenaria
+        classe: Requisito.Alvenarias
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação das Paredes do projeto"
@@ -3836,7 +3836,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Par_01
-        classe: Requer.Parede
+        classe: Requisito.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -3863,12 +3863,12 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_10"
-          objeto: "paredes"
+          objeto: "parede interna"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Par_02
-        classe: Requer.Parede
+        classe: Requisito.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -3895,12 +3895,12 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_15"
-          objeto: "paredes"
+          objeto: "parede interna"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Par_03
-        classe: Requer.Parede
+        classe: Requisito.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -3927,12 +3927,12 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_20"
-          objeto: "paredes"
+          objeto: "parede interna"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_Par_04
-        classe: Requer.Parede
+        classe: Requisito.Parede
         Fatos:
           é.pertencente.a: "Req_de_Paredes"
           ids.seção.especificação: "especificação"
@@ -3959,12 +3959,12 @@ Ontologia:
           req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
           req.propriedade.valor: "CT_PAR_25"
-          objeto: "paredes"
+          objeto: "parede interna"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_de_Bombeiros
-        classe: Requisito.Incêndio
+        classe: Requisito.Segurança
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação de Incêndio do projeto"
@@ -3972,7 +3972,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Inc_01
-        classe: Requer.Incêndio
+        classe: Requisito.Incêndio
         Fatos:
           é.pertencente.a: "Req_de_Bombeiros"
           ids.seção.especificação: "especificação"
@@ -3999,12 +3999,12 @@ Ontologia:
           req.propriedade.nome: "FireRating"
           req.propriedade.tipo: "IFCLABEL"
           req.propriedade.valor: "[30 min | 60 min | 90 min | 120 min ]"
-          objeto: "paredes"
+          objeto: "TTRF de parede"
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
         nome: Req_de_Portas
-        classe: Requisito.Esquadria
+        classe: Requisito.Esquadrias
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação de Portas do projeto"
@@ -4012,7 +4012,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_01
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4045,7 +4045,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_02
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4078,7 +4078,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_03
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4111,7 +4111,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_04
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4144,7 +4144,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_05
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4177,7 +4177,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_06
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4210,7 +4210,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Por_07
-        classe: Requer.Porta
+        classe: Requisito.Porta
         Fatos:
           é.pertencente.a: "Req_de_Portas"
           ids.seção.especificação: "especificação"
@@ -4243,7 +4243,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_de_Janelas
-        classe: Requisito.Esquadria
+        classe: Requisito.Esquadrias
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação de Janelas do projeto"
@@ -4251,7 +4251,7 @@ Ontologia:
 
     - Indivíduo:
         nome: Req_Jan_01
-        classe: Requer.Janela
+        classe: Requisito.Janela
         Fatos:
           é.pertencente.a: "Req_de_Janelas"
           ids.seção.especificação: "especificação"
@@ -4279,18 +4279,18 @@ Ontologia:
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
-        nome: Req_Predial
-        classe: Requer.Edifício
+        nome: Req_Prediais
+        classe: Requisito.Predial
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificação de alvenaria estrurural do projeto"
-          ids.id: "Req_Predial"
+          ids.id: "Req_Prediais"
 
     - Indivíduo:
         nome: Req_Predial_01
-        classe: Requer.Edifício
+        classe: Requisito.Construtivo
         Fatos:
-          é.pertencente.a: "Req_Predial"
+          é.pertencente.a: "Req_Prediais"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
           ids.descrição: "alvenaria estrutural usada no 5° andar do prédio"
@@ -4319,18 +4319,18 @@ Ontologia:
           gherkin.ação: "[ listar : verificar ]"
 
     - Indivíduo:
-        nome: Req_de_NãoUsar
+        nome: Req_de_Proibidos
         classe: Requisito.Proibido
         Fatos:
           é.pertencente.a: "IDS_Projeto_A"
           ids.descrição: "Conteiner de especificações Proibidas"
-          ids.id: "Req_de_NãoUsar"
+          ids.id: "Req_de_Proibidos"
 
     - Indivíduo:
         nome: Req_Mat_Proibido_01
-        classe: Requisito.Proibido
+        classe: Evitar.Material
         Fatos:
-          é.pertencente.a: "Req_de_NãoUsar"
+          é.pertencente.a: "Req_de_Proibidos"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
           ids.descrição: "materiais proibidos"
