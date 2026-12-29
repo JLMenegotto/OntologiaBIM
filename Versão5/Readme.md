@@ -3,14 +3,14 @@
   Construtor de Ontologias BIM GIS.
 </h2>
 
-# Construtor de Ontologias BIM GIS. Versão 5.00.
+## Construtor de Ontologias BIM GIS. Versão 5.00.
 >**Prof. José Luis Menegotto**<br>
 >**jlmenegotto@poli.ufrj.br**<br>
 >Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.<br>
 >PEU Programa de Pós-graduação em Engenharia Urbana<br>
 >PPE Programa de Pós-graduação em Estruturas<br>
 
-## API do Construtor 
+### API do Construtor 
 
 Os arquivos necessários para a instalação do construtor de ontologias BIM estão na pasta **API**.    
 
