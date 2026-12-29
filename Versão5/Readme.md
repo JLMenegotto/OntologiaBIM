@@ -7,8 +7,8 @@
   e-mail: <a href="mailto:jlmenegotto@poli.ufrj.br">jlmenegotto@poli.ufrj.br</a><br>
   Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.<br>
   <sub>
-    PEU Programa de Pós-graduação em Engenharia Urbana.<br>
-    PPE Programa de Pós-graduação em Estruturas.
+    &bull PEU Programa de Pós-graduação em Engenharia Urbana.<br>
+    &bull PPE Programa de Pós-graduação em Estruturas.
   </sub>
 </p>
 
