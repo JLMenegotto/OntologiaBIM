@@ -3,11 +3,11 @@
   Construtor de Ontologias BIM GIS. Versão 5.00.
 </h2>
 
->**Prof. José Luis Menegotto**<br>
->**jlmenegotto@poli.ufrj.br**<br>
->Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.<br>
->PEU Programa de Pós-graduação em Engenharia Urbana<br>
->PPE Programa de Pós-graduação em Estruturas<br>
+**Prof. José Luis Menegotto**  
+**jlmenegotto@poli.ufrj.br**  
+Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.  
+PEU Programa de Pós-graduação em Engenharia Urbana.  
+PPE Programa de Pós-graduação em Estruturas.  
 
 ### API do Construtor 
 
