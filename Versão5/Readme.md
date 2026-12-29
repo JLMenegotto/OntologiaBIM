@@ -1,9 +1,8 @@
 <h2>
   <img src="./API/Ico/Extrair_32.png" width="32" />
-  Construtor de Ontologias BIM GIS.
+  Construtor de Ontologias BIM GIS. Versão 5.00.
 </h2>
 
-## Construtor de Ontologias BIM GIS. Versão 5.00.
 >**Prof. José Luis Menegotto**<br>
 >**jlmenegotto@poli.ufrj.br**<br>
 >Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.<br>
