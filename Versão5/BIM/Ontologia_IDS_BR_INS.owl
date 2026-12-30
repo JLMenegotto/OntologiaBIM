@@ -14,7 +14,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Info "RaizProp: BIMProp"@pt
 	Annotations: bim:Info "RaizData: BIMData"@pt
 	Annotations: bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt
-	Annotations: bim:Info "DataHora: 30/12/2026 12:32:16"@pt
+	Annotations: bim:Info "DataHora: 30/12/2026 15:00:24"@pt
 	Annotations: bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt
 	Annotations: bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt
 	Annotations: bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt
@@ -49,7 +49,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#Geral>
 	Annotations: bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt
 	Annotations: bim:Ontologia "Ontologia-Tema: IDS_BR_Instalações"@pt
 	Annotations: bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt
-	Annotations: bim:Ontologia "Ontologia-DataHora: 30/12/2026 12:32:17"@pt
+	Annotations: bim:Ontologia "Ontologia-DataHora: 30/12/2026 15:00:24"@pt
 	Annotations: bim:Ontologia "Ontologia-Advertência: Ontologia orientativa com definições do catálogo IDS criado pela Estratégia BIM BR fo Governo Federal para elementos de instalações (Em revisão)."@pt
 	Annotations: bim:Ontologia "Ontologia-Aviso: Ontología guía con definiciones del catálogo IDS creado por la Estrategia BIM BR para el Gobierno Federal para elementos de instalación (en revisión)."@es
 	Annotations: bim:Ontologia "Ontologia-Alert: Guiding ontology with definitions from the IDS catalog created by the BIM BR Strategy for the Federal Government for installation elements (Under review)."@en
@@ -58197,7 +58197,7 @@ ObjectProperty: bim:é.mapa.de.riscos
 	SubPropertyOf: bim:p.mapear
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a mapear: é.mapa.de.riscos"@pt
-	Annotations: bim:Chave "d.mapear.101"
+	Annotations: bim:Chave "d.mapear.100"
 	Annotations: bim:Ação "Ação de mapear"@pt
 	Annotations: bim:Definição "Declara que se trata de um mapa de riscos."@pt
 	Annotations: bim:Definición "Declara que es un mapa de riesgos."@es
@@ -58214,7 +58214,7 @@ DataProperty: bim:mapa.de.riscos
 	SubPropertyOf: bim:d.mapear
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para mapear: mapa.de.riscos -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.mapear.101"
+	Annotations: bim:Chave "d.mapear.100"
 	Annotations: bim:Ação "Ação de mapear"@pt
 	Annotations: bim:Definição "Declara que se trata de um mapa de riscos."@pt
 	Annotations: bim:Definición "Declara que es un mapa de riesgos."@es
@@ -58226,11 +58226,73 @@ ObjectProperty: bim:p.mapear
 
 
 
+ObjectProperty: bim:é.mapa.rem
+	SubPropertyOf: bim:p.mapear
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a mapear: é.mapa.rem"@pt
+	Annotations: bim:Chave "d.mapear.101"
+	Annotations: bim:Ação "Ação de mapear"@pt
+	Annotations: bim:Definição "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt
+	Annotations: bim:Definición "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es
+	Annotations: bim:Definition "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en
+	EquivalentTo: bim:é.mapa.rf
+
+DataProperty: bim:d.mapear
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:mapa.rem
+	SubPropertyOf: bim:d.mapear
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para mapear: mapa.rem -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.mapear.101"
+	Annotations: bim:Ação "Ação de mapear"@pt
+	Annotations: bim:Definição "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt
+	Annotations: bim:Definición "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es
+	Annotations: bim:Definition "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en
+
+ObjectProperty: bim:p.mapear
+	SubPropertyOf: bim:BIMProp
+
+
+
+ObjectProperty: bim:é.mapa.rf
+	SubPropertyOf: bim:p.mapear
+	domain: bim:BIM
+	Annotations: bim:Info "Propriedade destinada a mapear: é.mapa.rf"@pt
+	Annotations: bim:Chave "d.mapear.102"
+	Annotations: bim:Ação "Ação de mapear"@pt
+	Annotations: bim:Definição "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt
+	Annotations: bim:Definición "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es
+	Annotations: bim:Definition "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en
+	EquivalentTo: bim:é.mapa.rem
+
+DataProperty: bim:d.mapear
+	SubPropertyOf: bim:BIMData
+
+
+
+DataProperty: bim:mapa.rf
+	SubPropertyOf: bim:d.mapear
+	range: rdfs:Literal or xsd:string
+	Annotations: bim:Info "Dado para mapear: mapa.rf -- Formatado como (rdfs:Literal or xsd:string)"@pt
+	Annotations: bim:Chave "d.mapear.102"
+	Annotations: bim:Ação "Ação de mapear"@pt
+	Annotations: bim:Definição "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt
+	Annotations: bim:Definición "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es
+	Annotations: bim:Definition "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en
+
+ObjectProperty: bim:p.mapear
+	SubPropertyOf: bim:BIMProp
+
+
+
 ObjectProperty: bim:é.matriz.de.riscos
 	SubPropertyOf: bim:p.mapear
 	domain: bim:BIM
 	Annotations: bim:Info "Propriedade destinada a mapear: é.matriz.de.riscos"@pt
-	Annotations: bim:Chave "d.mapear.102"
+	Annotations: bim:Chave "d.mapear.104"
 	Annotations: bim:Ação "Ação de mapear"@pt
 	Annotations: bim:Definição "Declara que se trata de uma matriz de riscos."@pt
 	Annotations: bim:Definición "Declara que es un matriz de riesgos."@es
@@ -58247,7 +58309,7 @@ DataProperty: bim:matriz.de.riscos
 	SubPropertyOf: bim:d.mapear
 	range: rdfs:Literal or xsd:string
 	Annotations: bim:Info "Dado para mapear: matriz.de.riscos -- Formatado como (rdfs:Literal or xsd:string)"@pt
-	Annotations: bim:Chave "d.mapear.102"
+	Annotations: bim:Chave "d.mapear.104"
 	Annotations: bim:Ação "Ação de mapear"@pt
 	Annotations: bim:Definição "Declara que se trata de uma matriz de riscos."@pt
 	Annotations: bim:Definición "Declara que es un matriz de riesgos."@es
@@ -84498,5 +84560,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia IDS_BR_INS
-##  Criada em 30/12/2026 12:32:24
+##  Criada em 30/12/2026 15:00:30
 #################################################################
