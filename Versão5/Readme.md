@@ -1,5 +1,5 @@
 <h2>
-  <img src="./API/Ico/Criar.png" width="32" />
+  <img src="./API/Ico/Criar.png" width="60" />
   Construtor de Ontologias BIM GIS. Versão 5.00.
 </h2>
 <p>
