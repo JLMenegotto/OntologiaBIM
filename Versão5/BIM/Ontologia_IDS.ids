@@ -15,29 +15,29 @@
 		<specification name= "REGEX QUARTO.*" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Amb_01" description="área mínima de quartos">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCSPACE</simpleValue></name>
+					<name><simpleValue>ifcspace</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX QUARTO.*"/>
+						<xs:pattern value="regex quarto.*"/>
 					</xs:restriction></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
-					<value><simpleValue>4A.19.01.01</simpleValue></value>
+					<value><simpleValue>4a.19.01.01</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX QUARTO.*"/>
+						<xs:pattern value="regex quarto.*"/>
 					</xs:restriction></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
@@ -45,7 +45,7 @@
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
 					<value>
 						<xs:restriction base="xs:double">
-							<xs:minInclusive value="10"/>
+							<xs:minInclusive value="9.0"/>
 						</xs:restriction>
 					</value>
 				</property>
@@ -56,29 +56,29 @@
 		<specification name= "REGEX SALA.*" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Amb_02" description="área mínima de salas">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCSPACE</simpleValue></name>
+					<name><simpleValue>ifcspace</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX SALA.*"/>
+						<xs:pattern value="regex sala.*"/>
 					</xs:restriction></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
-					<value><simpleValue>4A.19.01.07</simpleValue></value>
+					<value><simpleValue>4a.19.01.07</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX SALA.*"/>
+						<xs:pattern value="regex sala.*"/>
 					</xs:restriction></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
@@ -97,31 +97,35 @@
 		<specification name= "BANHEIRO" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Amb_03" description="área mínima de banheiros">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCSPACE</simpleValue></name>
+					<name><simpleValue>ifcspace</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>BANHEIRO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>banheiro</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
-					<value><simpleValue>4A.19.04.07</simpleValue></value>
+					<value><simpleValue>4a.19.04.07</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>BANHEIRO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>banheiro</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_SPACECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
-					<value><simpleValue>MAIOR QUE 3.4</simpleValue></value>
+					<value>
+						<xs:restriction base="xs:double">
+							<xs:minInclusive value="3.4"/>
+						</xs:restriction>
+					</value>
 				</property>
 			</requirements>
 		</specification>
@@ -130,31 +134,35 @@
 		<specification name= "COZINHA" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Amb_04" description="área mínima de cozinhas">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCSPACE</simpleValue></name>
+					<name><simpleValue>ifcspace</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>COZINHA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cozinha</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-4A</simpleValue></system>
-					<value><simpleValue>4A.19.01.25</simpleValue></value>
+					<value><simpleValue>4a.19.01.25</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>COZINHA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cozinha</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_SPACECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
-					<value><simpleValue>IGUAL QUE 8.5</simpleValue></value>
+					<value>
+						<xs:restriction base="xs:double">
+							
+						</xs:restriction>
+					</value>
 				</property>
 			</requirements>
 		</specification>
@@ -163,24 +171,24 @@
 		<specification name= "VIDRO" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_01" description="material usado">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>VIDRO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>vidro</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-OM</simpleValue></system>
-					<value><simpleValue>0M.20.10.11.01.01</simpleValue></value>
+					<value><simpleValue>0m.20.10.11.01.01</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>VIDRO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>vidro</simpleValue></value>
 				</attribute>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>VIDRO</simpleValue></value>
+					<value><simpleValue>vidro</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -189,24 +197,24 @@
 		<specification name= "CERÂMICA" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_02" description="material usado">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>CERÂMICA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cerâmica</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-OM</simpleValue></system>
-					<value><simpleValue>0M.20.10.03.09</simpleValue></value>
+					<value><simpleValue>0m.20.10.03.09</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>CERÂMICA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cerâmica</simpleValue></value>
 				</attribute>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>CERÂMICA</simpleValue></value>
+					<value><simpleValue>cerâmica</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -215,24 +223,24 @@
 		<specification name= "CIMENTO CPI" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_03" description="material usado">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>CIMENTO CPI</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cimento cpi</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-OM</simpleValue></system>
-					<value><simpleValue>0M.20.10.05.03.01.01</simpleValue></value>
+					<value><simpleValue>0m.20.10.05.03.01.01</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>CIMENTO CPI</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>cimento cpi</simpleValue></value>
 				</attribute>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>CIMENTO CPI</simpleValue></value>
+					<value><simpleValue>cimento cpi</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -241,24 +249,24 @@
 		<specification name= "MADEIRA" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_04" description="material usado">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>MADEIRA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>madeira</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-OM</simpleValue></system>
-					<value><simpleValue>0M.20.30.03.01</simpleValue></value>
+					<value><simpleValue>0m.20.30.03.01</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>MADEIRA</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>madeira</simpleValue></value>
 				</attribute>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>MADEIRA</simpleValue></value>
+					<value><simpleValue>madeira</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -267,24 +275,24 @@
 		<specification name= "TIJOLO CEÂMICO" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_05" description="material usado">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>TIJOLO CEÂMICO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>tijolo ceâmico</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-OM</simpleValue></system>
-					<value><simpleValue>0M.20.30.03.01</simpleValue></value>
+					<value><simpleValue>0m.20.30.03.01</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>TIJOLO CEÂMICO</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>tijolo ceâmico</simpleValue></value>
 				</attribute>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>TIJOLO CEÂMICO</simpleValue></value>
+					<value><simpleValue>tijolo ceâmico</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -293,34 +301,34 @@
 		<specification name= "PAREDE 10CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Par_01" description="Parede 10cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 10CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 10cm</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.14.02</simpleValue></value>
+					<value><simpleValue>3e.14.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 10CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 10cm</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_PAR_10</simpleValue></value>
+					<value><simpleValue>ct_par_10</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>TIJOLO CERÂMICO</simpleValue></value>
+					<value><simpleValue>tijolo cerâmico</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -329,34 +337,34 @@
 		<specification name= "PAREDE 15CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Par_02" description="Parede 15cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 15CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 15cm</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.14.02</simpleValue></value>
+					<value><simpleValue>3e.14.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 15CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 15cm</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_PAR_15</simpleValue></value>
+					<value><simpleValue>ct_par_15</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>TIJOLO CERÂMICO</simpleValue></value>
+					<value><simpleValue>tijolo cerâmico</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -365,34 +373,34 @@
 		<specification name= "PAREDE 20CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Par_03" description="Parede 20cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 20CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 20cm</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.14.02</simpleValue></value>
+					<value><simpleValue>3e.14.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 20CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 20cm</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_PAR_20</simpleValue></value>
+					<value><simpleValue>ct_par_20</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>TIJOLO CERÂMICO</simpleValue></value>
+					<value><simpleValue>tijolo cerâmico</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -401,34 +409,34 @@
 		<specification name= "PAREDE 25CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Par_04" description="Parede 25cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 25CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 25cm</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.14.02</simpleValue></value>
+					<value><simpleValue>3e.14.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 25CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 25cm</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_PAR_25</simpleValue></value>
+					<value><simpleValue>ct_par_25</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>TIJOLO CERÂMICO</simpleValue></value>
+					<value><simpleValue>tijolo cerâmico</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -437,38 +445,38 @@
 		<specification name= "PAREDE 10CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Inc_01" description="Parede 10cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 10CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 10cm</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-0P</simpleValue></system>
-					<value><simpleValue>0P.60.60.03</simpleValue></value>
+					<value><simpleValue>0p.60.60.03</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
-					<value><simpleValue>PAREDE 10CM</simpleValue></value>
+					<name><simpleValue>name</simpleValue></name>
+					<value><simpleValue>parede 10cm</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCLABEL"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>FIRERATING</simpleValue></baseName>
 							<xs:restriction base="xs:string">
-								<xs:enumeration value="30 MIN"/>
-								<xs:enumeration value="60 MIN"/>
-								<xs:enumeration value="90 MIN"/>
-								<xs:enumeration value="120 MIN"/>
+								<xs:enumeration value="30 min"/>
+								<xs:enumeration value="60 min"/>
+								<xs:enumeration value="90 min"/>
+								<xs:enumeration value="120 min"/>
 							</xs:restriction>
 				</property>
 			</requirements>
@@ -478,37 +486,37 @@
 		<specification name= "PORTA SIMPLES DE 60 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_01" description="Porta simples de 60 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_60</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_60</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_60</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_60</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_60</simpleValue></value>
+					<value><simpleValue>ct_por_60</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -517,37 +525,37 @@
 		<specification name= "PORTA SIMPLES DE 70 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_02" description="Porta simples de 70 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_70</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_70</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_70</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_70</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_70</simpleValue></value>
+					<value><simpleValue>ct_por_70</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -556,37 +564,37 @@
 		<specification name= "PORTA SIMPLES DE 80 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_03" description="Porta simples de 80 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_80</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_80</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_80</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_80</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_80</simpleValue></value>
+					<value><simpleValue>ct_por_80</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -595,37 +603,37 @@
 		<specification name= "PORTA SIMPLES DE 90 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_04" description="Porta simples de 90 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_90</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_90</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_90</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_90</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_90</simpleValue></value>
+					<value><simpleValue>ct_por_90</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -634,37 +642,37 @@
 		<specification name= "PORTA DUPLA DE 1.20 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_05" description="Porta dupla de 1.20 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_120_DUP</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_120_dup</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_120_DUP</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_120_dup</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_120_DUP</simpleValue></value>
+					<value><simpleValue>ct_por_120_dup</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -673,37 +681,37 @@
 		<specification name= "PORTA ACÚSTICA DE 80 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_06" description="Porta acústica de 80 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_80_ACU</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_80_acu</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_80_ACU</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_80_acu</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_80_ACU</simpleValue></value>
+					<value><simpleValue>ct_por_80_acu</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -712,37 +720,37 @@
 		<specification name= "PORTA COM VISOR DE 90 CM" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Por_07" description="Porta com visor de 90 cm">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCDOOR</simpleValue></name>
+					<name><simpleValue>ifcdoor</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_90_VIS</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_90_vis</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.02.02</simpleValue></value>
+					<value><simpleValue>3e.20.02.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>OBJECTTYPE</simpleValue></name>
-					<value><simpleValue>CT_POR_90_VIS</simpleValue></value>
+					<name><simpleValue>objecttype</simpleValue></name>
+					<value><simpleValue>ct_por_90_vis</simpleValue></value>
 				</attribute>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_DOORCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
-					<value><simpleValue>CT_POR_90_VIS</simpleValue></value>
+					<value><simpleValue>ct_por_90_vis</simpleValue></value>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -751,34 +759,34 @@
 		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Jan_01" description="janela usada no projeto CT">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWINDOW</simpleValue></name>
+					<name><simpleValue>ifcwindow</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.20.04.02</simpleValue></value>
+					<value><simpleValue>3e.20.04.02</simpleValue></value>
 				</classification>
 				<property  dataType="IFCIDENTIFIER"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WINDOWCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
 							<xs:restriction base="xs:string">
-								<xs:enumeration value="CT_JAN_120X120"/>
-								<xs:enumeration value="CT_JAN_240X120"/>
-								<xs:enumeration value="CT_JAN_125X60"/>
-								<xs:enumeration value="CT_JAN_120X300"/>
+								<xs:enumeration value="ct_jan_120x120"/>
+								<xs:enumeration value="ct_jan_240x120"/>
+								<xs:enumeration value="ct_jan_125x60"/>
+								<xs:enumeration value="ct_jan_120x300"/>
 							</xs:restriction>
 				</property>
 				<material  cardinality="REQUIRED">
-					<value><simpleValue>ALUMÍNIO</simpleValue></value>
+					<value><simpleValue>alumínio</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -787,38 +795,38 @@
 		<specification name= "REGEX ANDAR 5.*" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Predial_01" description="alvenaria estrutural usada no 5° andar do prédio">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCWALL</simpleValue></name>
+					<name><simpleValue>ifcwall</simpleValue></name>
 						<predefinedType>
-					<simpleValue>IFCRELAGGREGATES</simpleValue>
+					<simpleValue>ifcrelaggregates</simpleValue>
 						</predefinedType>
 				</entity>
 				<partOf  relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" >
 					<entity>
-					<name><simpleValue>IFCBUILDINGSTOREY</simpleValue></name>
+					<name><simpleValue>ifcbuildingstorey</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX ANDAR 5.*"/>
+						<xs:pattern value="regex andar 5.*"/>
 					</xs:restriction></value>
 				</attribute>
 			</applicability>
 			<requirements>
 				<classification  cardinality="REQUIRED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.14.02</simpleValue></value>
+					<value><simpleValue>3e.14.02</simpleValue></value>
 				</classification>
 				<attribute  cardinality="REQUIRED">
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value="REGEX ANDAR 5.*"/>
+						<xs:pattern value="regex andar 5.*"/>
 					</xs:restriction></value>
 				</attribute>
 				<property  dataType="IFCBOOLEAN"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>LOADBEARING</simpleValue></baseName>
-					<value><simpleValue>TRUE</simpleValue></value>
+					<value><simpleValue>true</simpleValue></value>
 				</property>
 			</requirements>
 		</specification>
@@ -827,30 +835,30 @@
 		<specification name= "[ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="materiais proibidos">
 			<applicability>
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>ifcmaterial</simpleValue></name>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 							<xs:restriction base="xs:string">
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="ASBESTO"/>
-								<xs:enumeration value="ASBESTO"/>
+								<xs:enumeration value="amianto"/>
+								<xs:enumeration value="amianto"/>
+								<xs:enumeration value="asbesto"/>
+								<xs:enumeration value="asbesto"/>
 							</xs:restriction>
 				</attribute>
 			</applicability>
 			<requirements>
 				<attribute  cardinality="PROHIBITED">
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>name</simpleValue></name>
 							<xs:restriction base="xs:string">
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="ASBESTO"/>
-								<xs:enumeration value="ASBESTO"/>
+								<xs:enumeration value="amianto"/>
+								<xs:enumeration value="amianto"/>
+								<xs:enumeration value="asbesto"/>
+								<xs:enumeration value="asbesto"/>
 							</xs:restriction>
 				</attribute>
 				<material  cardinality="PROHIBITED">
-					<value><simpleValue>PROIBIDO</simpleValue></value>
+					<value><simpleValue>proibido</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
