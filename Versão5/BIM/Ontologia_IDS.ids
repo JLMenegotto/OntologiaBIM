@@ -7,7 +7,7 @@
 		<version>ESP. 1.0</version>
 		<description>Especificação IDS do projeto CT da UFRJ</description>
 		<author>jlmenegotto@poli.ufrj.br</author>
-		<date>2026-12-29</date>
+		<date>2026-12-30</date>
 	</info>
 	<specifications> 
 
@@ -45,7 +45,7 @@
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
 					<value>
 						<xs:restriction base="xs:double">
-							<xs:minExclusive value="MAIOR A 10"/>
+							<xs:minInclusive value="10"/>
 						</xs:restriction>
 					</value>
 				</property>
@@ -84,7 +84,11 @@
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_SPACECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
-					<value><simpleValue>30</simpleValue></value>
+					<value>
+						<xs:restriction base="xs:double">
+							<xs:minInclusive value="35"/>
+						</xs:restriction>
+					</value>
 				</property>
 			</requirements>
 		</specification>
@@ -117,11 +121,7 @@
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_SPACECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
-					<value>
-						<xs:restriction base="xs:double">
-							<xs:minExclusive value="MAIOR A 3"/>
-						</xs:restriction>
-					</value>
+					<value><simpleValue>MAIOR QUE 3.4</simpleValue></value>
 				</property>
 			</requirements>
 		</specification>
@@ -154,7 +154,7 @@
 				<property  dataType="IFCAREAMEASURE"  cardinality="REQUIRED">
 					<propertySet><simpleValue>PSET_SPACECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>NETFLOORAREA</simpleValue></baseName>
-					<value><simpleValue>8</simpleValue></value>
+					<value><simpleValue>IGUAL QUE 8.5</simpleValue></value>
 				</property>
 			</requirements>
 		</specification>
