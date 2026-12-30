@@ -2,13 +2,13 @@
 type: Ifc_4x3
 título: Arquivo de consulta do tema Ifc_4x3
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 23/12/2026 11:15:10
+data: 30/12/2026 15:20:48
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "23/12/2026 11:13:11"
+          DataHora: "30/12/2026 15:00:31"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2505,7 +2505,7 @@ Ontologia:
         es: "Clase que define un método visual en un bloque de código."
         en: "Class that defines a visual method in a code block."
 
-    - Classe: Requer.Dimensão
+    - Classe: Requisito.Dimensão
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2516,7 +2516,7 @@ Ontologia:
         es: "Declara especificaciones dimensionales de los elementos."
         en: "Declare dimensional specifications of the elements."
 
-    - Classe: Requer.Sítio
+    - Classe: Requisito.Sítio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2527,18 +2527,18 @@ Ontologia:
         es: "Declara las especificaciones del sitio."
         en: "Declare Site Specifications."
 
-    - Classe: Requer.Edifício
+    - Classe: Requisito.Construtivo
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
         Niv3: Requisitos.Funcionais
         Niv4: Requisito.Predial
       Definição:
-        pt: "Declara especificações gerais para o Edifício"
-        es: "Declara las especificaciones de construcción"
+        pt: "Declara especificações gerais construtivos do Edifício"
+        es: "Declara las especificaciones constructivas."
         en: "Declare Building Specifications"
 
-    - Classe: Requer.Andar
+    - Classe: Requisito.Andar
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2554,7 +2554,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.07.10.07 ]"
 
-    - Classe: Requer.Bloco
+    - Classe: Requisito.Bloco
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2565,7 +2565,7 @@ Ontologia:
         es: "Declara las especificaciones del bloque."
         en: "Declare Block specifications."
 
-    - Classe: Requer.Ambiente
+    - Classe: Requisito.Ambiente
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2581,7 +2581,7 @@ Ontologia:
       Códigos:
         código.abnt: "[ 4A.43.04 ]"
 
-    - Classe: Requer.Zona
+    - Classe: Requisito.Zona
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
@@ -2595,12 +2595,12 @@ Ontologia:
         categoria.revit: "[ OST_MEPZone ]"
         classe.ifc: "[ IfcSpace ]"
 
-    - Classe: Requer.Parede
+    - Classe: Requisito.Parede
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Alvenaria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Alvenarias
       Definição:
         pt: "Declara especificações de Paredes."
         es: "Declara las especificaciones de los muros."
@@ -2609,12 +2609,12 @@ Ontologia:
         categoria.revit: "[ OST_Walls ]"
         classe.ifc: "[ IfcWall ]"
 
-    - Classe: Requer.Porta
+    - Classe: Requisito.Porta
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Esquadrias
       Definição:
         pt: "Declara especificações de Portas."
         es: "Declara las especificaciones de las puertas."
@@ -2623,12 +2623,12 @@ Ontologia:
         categoria.revit: "[ OST_Doors ]"
         classe.ifc: "[ IfcDoor ]"
 
-    - Classe: Requer.Janela
+    - Classe: Requisito.Janela
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Esquadria
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Esquadrias
       Definição:
         pt: "Declara especificações de Janelas."
         es: "Declara las especificaciones de las ventanas."
@@ -2637,12 +2637,12 @@ Ontologia:
         categoria.revit: "[ OST_Windows ]"
         classe.ifc: "[ IfcWindow ]"
 
-    - Classe: Requer.Material
+    - Classe: Requisito.Material
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Material
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Materiais
       Definição:
         pt: "Declara especificações de Materiais."
         es: "Declara las especificaciones de materiales."
@@ -2651,56 +2651,56 @@ Ontologia:
         categoria.revit: "[ OST_Materials ]"
         classe.ifc: "[ IfcMaterial ]"
 
-    - Classe: Requer.Térmica
+    - Classe: Requisito.Térmica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Térmico
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Térmicos
       Definição:
         pt: "Declara especificações relativas a eficiência térmica."
         es: "Declara especificaciones de eficiencia térmica."
         en: "Declare specifications for thermal efficiency."
 
-    - Classe: Requer.Acústica
+    - Classe: Requisito.Acústica
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Acústico
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Acústicos
       Definição:
         pt: "Declara especificações relativas a eficiência acústica."
         es: "Declara especificaciones relacionadas con la eficiencia acústica."
         en: "Declare specifications relating to acoustic efficiency."
 
-    - Classe: Requer.Resistência
+    - Classe: Requisito.Resistência
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Estrutural
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Estruturais
       Definição:
         pt: "Declara especificações estruturais dos elementos."
         es: "Declara las especificaciones estructurales de los elementos."
         en: "Declare structural specifications of the elements."
 
-    - Classe: Requer.Incêndio
+    - Classe: Requisito.Incêndio
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Materiais
-        Niv4: Requisito.Incêndio
+        Niv3: Requisitos.Materialidades
+        Niv4: Requisito.Segurança
       Definição:
         pt: "Declara especificações de combate a incêndio para atender ao Corpo de Bombeiros."
         es: "Declara especificaciones de extinción de incendios para satisfacer las necesidades del Departamento de Bomberos."
         en: "Declare fire-fighting specifications to meet the needs of the Fire Department."
 
-    - Classe: Requer.Opcional
+    - Classe: Requisito.Opcional
       Hierarquia:
         Niv1: Projeto
         Niv2: De.Especificação
-        Niv3: Requisitos.Opcionais
-        Niv4: Requisito.Opcional
+        Niv3: Requisitos.Optativos
+        Niv4: Requisito.Optativo
       Definição:
         pt: "Declara especificações de elementos opcionais do projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
         es: "Declara especificaciones de elementos opcionales del proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = 'unbounded')"
