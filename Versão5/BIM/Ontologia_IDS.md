@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 29/12/2026 12:30:39
+data: 30/12/2026 9:47:31
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "29/12/2026 12:29:11"
+          DataHora: "30/12/2026 9:46:17"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3617,7 +3617,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "30"
+          req.propriedade.valor: "maior a 35"
           objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
@@ -3648,7 +3648,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "maior a 3"
+          req.propriedade.valor: "maior que 3.4"
           objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
@@ -3679,7 +3679,7 @@ Ontologia:
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
           req.propriedade.tipo: "IFCAREAMEASURE"
-          req.propriedade.valor: "8"
+          req.propriedade.valor: "igual que 8.5"
           objeto: "ambiente"
           gherkin.ação: "[ calcular : verificar ]"
 
