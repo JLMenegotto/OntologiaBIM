@@ -16,7 +16,7 @@
 Os arquivos necessários para a instalação do construtor de ontologias BIM estão na pasta **API**.    
 [**Consulte os conteúdos das propriedades e das ontologias, em forma de tabela ou de Grafo interativo neste link**](https://jlmenegotto.wixsite.com/jlmenegotto-bim/consulta-obim)
 
-#### Observações 
+### Observações 
 
 <p align="justify">Na versão 5, foi alterada a organização das classes e adicionadas equivalências entre Classe IFC e Categorias Revit. Foram unificados os esquemas de classes e de instâncias. Foram destacadas as Propriedades de objetos e as Anotações personalizadas em um arquivo independente e comum a todas as ontologias. Os nomes foram organizados assim: <br></b></p>
 
@@ -27,7 +27,7 @@ Os arquivos necessários para a instalação do construtor de ontologias BIM est
 |  **Ontologia_ + tema + .ttl**    |  Ontologia correspondente criada em sintaxe Turtle.                                                                |
 |  **Ontologia_ + tema + .ids**    |  Arquivo IDS sincronizado com as Ontologias Manchester e Turtle (Apenas para a ontologia IDS).                     |
 
-## Domínios ontológicos 
+### Domínios ontológicos 
 
 <p align="justify">Foram separados os seguintes domínios ontológicos que estão continuamente sendo revisados.<br></b></p>
 
@@ -44,11 +44,11 @@ Os arquivos necessários para a instalação do construtor de ontologias BIM est
 
 Para abrir a ontologia pode-se baixar e instalar o editor [Protégé](https://protege.stanford.edu/) da Universidade de Stanford.
 
-##### Instalação para executar em Revit como API 
+### Instalação para executar em Revit como API 
 
 Na última versão da API foi modificada a arquitetura do processamento das planilhas obtendo um ganho de performance. 
 
-##### Estrutura de pastas
+### Estrutura de pastas
  1. Criar as pastas  
       * **C:\APIBIM\Onto2025**  
       * **C:\APIBIM\Onto2025\Ico**
@@ -65,13 +65,13 @@ Na última versão da API foi modificada a arquitetura do processamento das plan
 
 ![Pastas](https://github.com/user-attachments/assets/bf1f353e-b34b-4bf3-b80d-db9a12ea78e5)
 
-#### Arquivo Addin para Revit
+### Arquivo Addin para Revit
 Incorporar o conteúdo do arquivo **ONTO2025.addin** na lista de aplicações do seu sistema. A pasta que contém do arquivo de addins é **C:\ProgramData\Autodesk\Revit\Addins\2024**. Caso decida instalar a API numa outra pasta da sua preferência, deverá alterar o caminho  
 presente no conteúdo do arquivo ONTO2025.addin  
 
 ![Onto2025Addin](https://github.com/user-attachments/assets/902bcc39-1c02-4f54-a717-3bc361a255c1)
 
-#### Interface:
+### Interface:
 
 <img width="800" height="120" alt="Interfaceonto" src="https://github.com/user-attachments/assets/a6157ff9-bbe4-489c-a007-947f583e78bf" />
 
@@ -119,7 +119,7 @@ As propriedades extraídas podem ser adicionadas ou retiradas do arquivo Mapa_Pr
 A aplicação do construtor criará o filtro SPARQL automaticamente de acordo à solicitação ingressada no campo Classe da interface.   
 Os campos Individuo 1, 2 e 3 foram preparados, mas ainda estão desabilitados. Na próxima versão será incorporada a definição de Indivíduos ou propriedades para serem pesquisadas em filtros com a linguagem SPARQL (Simple Protocol And Rdf Query Language).   
 
-##### Exemplo de filtro SPARQL
+### Exemplo de filtro SPARQL
 
     * PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>  
     * PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>      
@@ -174,7 +174,7 @@ Os campos Individuo 1, 2 e 3 foram preparados, mas ainda estão desabilitados. N
     * ORDER BY ASC( ?ind )
     * LIMIT 2000
 
-   #### Dataset extraído com o filtro SPARQL e armazenado na pasta X_Dataset. Indivíduos da classe Palmeira cadastrados como fatos em Ontologia_Veget.ttl.  
+   ### Dataset extraído com o filtro SPARQL e armazenado na pasta X_Dataset. Indivíduos da classe Palmeira cadastrados como fatos em Ontologia_Veget.ttl.  
     * Buriti;Palmeira;OST_Planting;IfcGeographicElement;3E.02.12;Fruto oleoso, folhas usadas em cestaria;OST_Planting;IfcGeographicElement;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;Não;Amazônia, Cerrado
     * Butiá;Palmeira;OST_Planting;IfcGeographicElement;3E.02.12;Fruto ácido, usado em doces e licores;OST_Planting;IfcGeographicElement;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;Sim;Pampa
     * Carnaúba;Palmeira;OST_Planting;IfcGeographicElement;3E.02.12;Fonte da cera de carnaúba, muito usada na indústria;OST_Planting;IfcGeographicElement;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;-----;Não;Caatinga
@@ -197,13 +197,13 @@ Os campos Individuo 1, 2 e 3 foram preparados, mas ainda estão desabilitados. N
 ### Preenchimento do arquivo de Propriedades
 O arquivo **Ontologia_Propriedades.xlsx** organiza e centraliza todas as propriedades criadas para o conjunto de ontologias apresentado. Isso não significa que todas as ontologias terão que ter todas as propriedades. As propriedades podem ir sendo adicionadas conforme a necessidade de declarar conhecimento factual sobre cada tema.
 
-#### Adicionar ou mudar uma propriedade de Dado.
+### Adicionar ou mudar uma propriedade de Dado.
 O arquivo tem a estrutura de propriedades de objetos e dados. Ele é atualizado com regularidade pela incorporação de novas propriedades, pela modificação das características de propriedades existentes ou pelo reagrupamento de uma propriedade dentro de outra SubProp1 e SubData1 (colunas C e F). A planilha deve ser preenchida utilizando a coluna G (SubData2) escrevendo o texto em minúscula e separando cada palavra da propriedade por um ponto separador. Quando a propriedade tiver mais de uma palavra elas não podem ser separadas por espaços vazios. A coluna F (SubData1) define a natureza da propriedade definida por um verbo e deve ser iniciada com o prefixo "d.".
 
-#### Propriedades de Objeto.
+### Propriedades de Objeto.
 As propriedades de objetos (colunas C e D) são congruentes com as propriedades de objetos. Elas são construídas automaticamente a partir de fórmulas que utilizam os conteúdos das colunas F e G. A fórmula troca o prefixo d. por p. e agregam o prefixo "é." mantendo o núcleo semântico da propriedade. A coluna G tem uma regra de verificação de valores duplicados para ajudar a criar propriedades que não se repitam.
 
-#### Características das propriedades de Objeto.
+### Características das propriedades de Objeto.
 A possibilidade de inferência que tem uma ontologia, depende da exploração das características das propriedades de objeto, que podem ou não ser definidas a critério do usuário. A sua presença ou ausência definirá a capacidade que a ontologia terá para inferir fatos verdadeiros. Cada propriedade de objeto pode ser associada às características listadas nas colunas J a R da planilha.  
 Essas características, se aplicadas às propriedades de objetos, definem as possibilidades de inferência lógica que os Reasoners terão, esclarecendo que não todos os Reasoners podem processar todas as características. Não pode ter células vazias. Colocar o valor null caso não queira definir a característica. A seguir o significado de cada tipo de característica.
 
@@ -218,7 +218,7 @@ Essas características, se aplicadas às propriedades de objetos, definem as pos
     
 ![Properties_01](https://github.com/user-attachments/assets/ce6afebd-3a07-4fc3-97db-aeb2ca1bb944)
 
-#### Colunas de explicações das propriedades de Objetos e Dados. 
+### Colunas de explicações das propriedades de Objetos e Dados. 
 As colunas U, V e W contem explicações relativas às propriedades definidas. As colunas U e V são preenchidas automaticamente. A coluna W deve ser preenchida manualmente, com comentários que expliquem de maneira objetiva e sucinta o significado da propriedades. Colocar referências às Normas que utilizam a propriedade ou explicações acerca de como ela adquire o seu valor pode ser útil.  
 A coluna X identifica cada grupo de propriedades com um valor formado pelos 4 primeiros caracteres do grupo (lido da coluna F) e sequencialmente numerado desde 100. É utilizada para manter uma indexação para cada grupo.  
 A coluna Y é reservada para futuro desenvolvimento.  
@@ -309,20 +309,20 @@ Os fatos conhecidos descrevem a realidade concreta e são de dois tipos. 1) Fato
 
 - [Exemplo 01: AllegroGraph](https://ag10zjyjrx04ahxu.allegrograph.cloud/webview/repositories/OntoBIM/exec-query/query/SPARQL/Salas~Repo/results)
  
-#### **Exemplos com filtros SPARQL em plataforma Stardog usando recursos RDF**
+### **Exemplos com filtros SPARQL em plataforma Stardog usando recursos RDF**
 
   ![Tela_Stardog_01](https://github.com/JLMenegotto/OntologiaBIM/assets/9437020/97afb135-f525-4887-a92f-cd68f006c1db)
 
 - [Exemplo 02: Filtra Elementos IFC](https://cloud.stardog.com/share/fe71d0581acbde7b)
 
-##### Mais informaçoes sobre o tema nos Livros (Portugûes e español):
+### Mais informaçoes sobre o tema nos Livros (Portugûes e español):
 - [**_O modelo digital. Técnica e arte algorítmica em BIM._**](https://www.amazon.com.br/Modelo-Digital-T%C3%A9cnica-Arte-Algor%C3%ADtmica/dp/6589367833/ref=zg_bs_g_7841300011_sccl_40/140-7766966-1834631?psc=1)
 
 - [**_El modelo digital. Técnica y arte algorítmica en BIM._**](https://bibliotecadigital.cp67.com/reader/el-modelo-digital-tecnica-y-arte-algoritmica-en-bim)
 
 - [**Arquitectura e Inteligencia Artificial. Por una arquitectura de adherencia entre el ser humano y la máquina.**](https://prometeoeditorial.com/productos/arquitectura-e-inteligencia-artificial-jose-luis-menegotto-1cgbh/)
 
-##### Artigos publicados e relacionados com o tema:
+### Artigos publicados e relacionados com o tema:
 
 - [**2019 - Revista PARC - Integração de simulador acústico com ferramenta de modelagem BIM.**](https://periodicos.sbu.unicamp.br/ojs/index.php/parc/article/view/8653934/20808)
 
