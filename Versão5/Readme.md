@@ -5,7 +5,8 @@
 <p>
   <sub>
    <strong>Escola Politécnica da UFRJ - Departamento de Expressão Gráfica.</strong> <br>
-   <strong>Autor: Prof. José Luis Menegotto | e-mail: </strong> <a href="mailto:jlmenegotto@poli.ufrj.br">jlmenegotto@poli.ufrj.br</a><br>
+   <strong>Autor:</strong> Prof. José Luis Menegotto     
+   <strong>e-mail:</strong> <a href="mailto:jlmenegotto@poli.ufrj.br">jlmenegotto@poli.ufrj.br</a><br>
     &bull; <strong>PEU</strong> Programa de Pós-graduação em Engenharia Urbana. <br>
     &bull; <strong>PPE</strong> Programa de Pós-graduação em Estruturas.<br> 
   </sub>
