@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 30/12/2026 11:45:59"@pt ;
+	  bim:Info "DataHora: 30/12/2026 14:58:01"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -61,7 +61,7 @@
 	  bim:Norma "Norma-Explicação: Formaliza a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt ;
 	  bim:Norma "Norma-Explicación: Formaliza el NBR15965 Estándar Brasileño en el ámbito del sistema de clasificación ABNT para la construcción."@es ;
 	  bim:Norma "Norma-Explanation: Formalizes the Brazilian Standard NBR15965 in the field of the ABNT classification system for construction."@en ;
-	  bim:Norma "Norma-DataHora: 30/12/2026 11:45:59"@pt .
+	  bim:Norma "Norma-DataHora: 30/12/2026 14:58:01"@pt .
 
 rdf:PlainLiteral        rdf:type  rdfs:Datatype .
 rdfs:Literal            rdf:type  rdfs:Datatype .
@@ -41299,7 +41299,7 @@ bim:é.mapa.de.riscos   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.mapear ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a mapear: é.mapa.de.riscos" ; 
-                    bim:Chave               "d.mapear.101" ; 
+                    bim:Chave               "d.mapear.100" ; 
                     bim:Ação                "Ação de mapear" ; 
                     bim:Definição           "Declara que se trata de um mapa de riscos. "@pt ; 
                     bim:Definición          "Declara que es un mapa de riesgos."@es ; bim:Definition          "Declare that it is a risk map."@en ; 
@@ -41314,10 +41314,68 @@ bim:mapa.de.riscos   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.mapear ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para mapear: mapa.de.riscos -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.mapear.101" ; 
+                    bim:Chave               "d.mapear.100" ; 
                     bim:Ação                "Ação de mapear" ; 
                     bim:Definição           "Declara que se trata de um mapa de riscos. "@pt ; 
                     bim:Definición          "Declara que es un mapa de riesgos."@es ; bim:Definition          "Declare that it is a risk map."@en ; . 
+
+
+bim:p.mapear   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.mapa.rem   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.mapear ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a mapear: é.mapa.rem" ; 
+                    bim:Chave               "d.mapear.101" ; 
+                    bim:Ação                "Ação de mapear" ; 
+                    bim:Definição           "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt ; 
+                    bim:Definición          "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es ; bim:Definition          "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en ; 
+                    owl:equivalentProperty  bim:é.mapa.rf ; . 
+
+
+bim:d.mapear   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:mapa.rem   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.mapear ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para mapear: mapa.rem -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.mapear.101" ; 
+                    bim:Ação                "Ação de mapear" ; 
+                    bim:Definição           "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt ; 
+                    bim:Definición          "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es ; bim:Definition          "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en ; . 
+
+
+bim:p.mapear   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.mapa.rf   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.mapear ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a mapear: é.mapa.rf" ; 
+                    bim:Chave               "d.mapear.102" ; 
+                    bim:Ação                "Ação de mapear" ; 
+                    bim:Definição           "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt ; 
+                    bim:Definición          "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es ; bim:Definition          "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en ; 
+                    owl:equivalentProperty  bim:é.mapa.rem ; . 
+
+
+bim:d.mapear   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:mapa.rf   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.mapear ; 
+                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
+                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para mapear: mapa.rf -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
+                    bim:Chave               "d.mapear.102" ; 
+                    bim:Ação                "Ação de mapear" ; 
+                    bim:Definição           "Declara um mapa ambiente de rádio frequência. Radio Environment Map (REM), é um mapa digital e dinâmico com os sinais de RF (Wi-Fi, BT LE, etc.) distribuidos nos espaços do prédio."@pt ; 
+                    bim:Definición          "Declara un mapa ambiental de radiofrecuencia. Radio Environment Map (REM) es un mapa digital y dinámico con señales RF (Wi-Fi, BT LE, etc.) distribuidas en los espacio del edificio."@es ; bim:Definition          "Declare a radio frequency ambient map. Radio Environment Map (REM) is a digital and dynamic map with RF signals (Wi-Fi, BT LE, etc.) distributed in building spaces."@en ; . 
 
 
 bim:p.mapear   rdf:type  owl:ObjectProperty ; 
@@ -41328,7 +41386,7 @@ bim:é.matriz.de.riscos   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.mapear ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a mapear: é.matriz.de.riscos" ; 
-                    bim:Chave               "d.mapear.102" ; 
+                    bim:Chave               "d.mapear.104" ; 
                     bim:Ação                "Ação de mapear" ; 
                     bim:Definição           "Declara que se trata de uma matriz de riscos. "@pt ; 
                     bim:Definición          "Declara que es un matriz de riesgos."@es ; bim:Definition          "Declare that it is a risk matrix."@en ; 
@@ -41343,7 +41401,7 @@ bim:matriz.de.riscos   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.mapear ; 
                     rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
                     rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para mapear: matriz.de.riscos -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.mapear.102" ; 
+                    bim:Chave               "d.mapear.104" ; 
                     bim:Ação                "Ação de mapear" ; 
                     bim:Definição           "Declara que se trata de uma matriz de riscos. "@pt ; 
                     bim:Definición          "Declara que es un matriz de riesgos."@es ; bim:Definition          "Declare that it is a risk matrix."@en ; . 
@@ -65614,5 +65672,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 30/12/2026 11:46:03
+##  Criada em 30/12/2026 14:58:06
 #################################################################
