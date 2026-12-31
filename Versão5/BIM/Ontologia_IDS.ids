@@ -843,20 +843,59 @@
 			</requirements>
 		</specification>
 
+		<!-- São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050. -->
+		<specification name= "Inclinação inadequada" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_01" description="São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050.">
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
+				<entity>
+					<name><simpleValue>IFCRAMPFLIGHT</simpleValue></name>
+				</entity>
+				<attribute>
+					<name><simpleValue>DESCRIPTION</simpleValue></name>
+					<value><simpleValue>Rampa acessível</simpleValue></value>
+				</attribute>
+			</applicability>
+			<requirements>
+				<property  dataType="IFCPLANEANGLEMEASURE">
+					<propertySet><simpleValue>Pset_RampFlightCommon</simpleValue></propertySet>
+					<baseName><simpleValue>Slope</simpleValue></baseName>
+					<value>
+						<xs:restriction base="xs:double">
+							<xs:maxInclusive value="8.33%"/>
+						</xs:restriction>
+					</value>
+				</property>
+			</requirements>
+		</specification>
+
 		<!-- Não usar amianto ou asbesto pois são materiais proibidos -->
 		<specification name= "Material proibido por cancerígeno" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="Não usar amianto ou asbesto pois são materiais proibidos">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-						<name>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="IFCWALL"/>
-								<xs:enumeration value="IFCROOF"/>
-							</xs:restriction>
-						</name>
+					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
-					<value><simpleValue>Vedações verticais e horizontais</simpleValue></value>
+					<value><simpleValue>Vedações verticais</simpleValue></value>
+				</attribute>
+			</applicability>
+			<requirements>
+				<material  cardinality="PROHIBITED">
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value=".*(Amianto?|Asbesto?|amianto?|asbesto?)"/>
+					</xs:restriction></value>
+				</material>
+			</requirements>
+		</specification>
+
+		<!-- Não usar amianto ou asbesto pois são materiais proibidos -->
+		<specification name= "Material proibido por cancerígeno" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_02" description="Não usar amianto ou asbesto pois são materiais proibidos">
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
+				<entity>
+					<name><simpleValue>IFCROOF</simpleValue></name>
+				</entity>
+				<attribute>
+					<name><simpleValue>DESCRIPTION</simpleValue></name>
+					<value><simpleValue>Telhados</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
@@ -869,7 +908,7 @@
 		</specification>
 
 		<!-- Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432. -->
-		<specification name= "Material inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_02" description="Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432.">
+		<specification name= "Material inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432.">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
@@ -895,34 +934,6 @@
 			</requirements>
 		</specification>
 
-		<!-- Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
-		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
-			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
-				<entity>
-					<name><simpleValue>IFCDISTRIBUTIONSYSTEM</simpleValue></name>
-						<predefinedType>
-					<simpleValue>DOMESTICHOTWATER</simpleValue>
-						</predefinedType>
-				</entity>
-				<attribute>
-					<name><simpleValue>DESCRIPTION</simpleValue></name>
-					<value><simpleValue>Tubulação de agua quente</simpleValue></value>
-				</attribute>
-			</applicability>
-			<requirements>
-				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
-					<propertySet><simpleValue>Pset_DistributionSystemCommon</simpleValue></propertySet>
-					<baseName><simpleValue>PredefinedType</simpleValue></baseName>
-					<value><simpleValue>Tubo_PVC</simpleValue></value>
-				</property>
-				<material  cardinality="PROHIBITED">
-					<value><xs:restriction base="xs:string">
-						<xs:pattern value=".*(TUBOS?|TUBUL?).*[^A-Z]PVC.*"/>
-					</xs:restriction></value>
-				</material>
-			</requirements>
-		</specification>
-
 		<!-- Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702. -->
 		<specification name= "Material restrito por toxicidade" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
 			<applicability>
@@ -943,26 +954,59 @@
 			</requirements>
 		</specification>
 
-		<!-- São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050. -->
-		<specification name= "Inclinação inadequada" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_03" description="São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050.">
-			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
+		<!-- Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
+		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_05" description="Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
+			<applicability>
 				<entity>
-					<name><simpleValue>IFCRAMPFLIGHT</simpleValue></name>
+					<name><simpleValue>IFCPIPESEGMENT</simpleValue></name>
 				</entity>
+				<partOf  relation="IFCDISTRIBUTIONSYSTEM" >
+					<entity>
+					<name><simpleValue>IFCRELASSIGNSTOGROUP</simpleValue></name>
+					</entity>
+				</partOf>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
-					<value><simpleValue>Rampa acessível</simpleValue></value>
+					<value><simpleValue>Tubulação de AQ</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
-				<property  dataType="IFCPLANEANGLEMEASURE">
-					<propertySet><simpleValue>Pset_RampFlightCommon</simpleValue></propertySet>
-					<baseName><simpleValue>Slope</simpleValue></baseName>
-					<value>
-						<xs:restriction base="xs:double">
-							<xs:maxInclusive value="8.33%"/>
-						</xs:restriction>
-					</value>
+				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
+					<propertySet><simpleValue>Pset_PipeSegmentTypeCommon</simpleValue></propertySet>
+					<baseName><simpleValue>Reference</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value=".*(^|[^A-Za-z])PVC([^A-Za-z]|$).*"/>
+					</xs:restriction></value>
+				</property>
+			</requirements>
+		</specification>
+
+		<!-- Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
+		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_06" description="Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
+			<applicability>
+				<entity>
+					<name><simpleValue>IFCPIPEFITTING</simpleValue></name>
+						<predefinedType>
+					<simpleValue>DOMESTICHOTWATER</simpleValue>
+						</predefinedType>
+				</entity>
+				<partOf  relation="IFCDISTRIBUTIONSYSTEM" >
+					<entity>
+					<name><simpleValue>IFCRELASSIGNSTOGROUP</simpleValue></name>
+					</entity>
+				</partOf>
+				<attribute>
+					<name><simpleValue>DESCRIPTION</simpleValue></name>
+					<value><simpleValue>Tubulação de AQ</simpleValue></value>
+				</attribute>
+			</applicability>
+			<requirements>
+				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
+					<propertySet><simpleValue>Pset_PipeFittingTypeCommon</simpleValue></propertySet>
+					<baseName><simpleValue>Reference</simpleValue></baseName>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value=".*(^|[^A-Za-z])PVC([^A-Za-z]|$).*"/>
+					</xs:restriction></value>
 				</property>
 			</requirements>
 		</specification>
