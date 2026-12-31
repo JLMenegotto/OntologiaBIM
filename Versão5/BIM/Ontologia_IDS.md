@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 11:30:42
+data: 31/12/2026 11:39:10
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 11:29:41"
+          DataHora: "31/12/2026 11:38:15"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3603,7 +3603,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "4A.19.01.01"
           ids.id: "Req_Amb_01"
-          ids.nome: "Regex Quarto.*"
+          ids.nome: "Quartos"
           req.instrução: "área mínima de quartos"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
@@ -3634,7 +3634,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "4A.19.01.07"
           ids.id: "Req_Amb_02"
-          ids.nome: "Regex Sala.*"
+          ids.nome: "Salas"
           req.instrução: "área mínima de salas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
@@ -3665,7 +3665,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "4A.19.04.07"
           ids.id: "Req_Amb_03"
-          ids.nome: "Banheiro"
+          ids.nome: "Banheiros"
           req.instrução: "área mínima de banheiros"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
@@ -3696,7 +3696,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-4A"
           req.classificação.código: "4A.19.01.25"
           ids.id: "Req_Amb_04"
-          ids.nome: "Cozinha"
+          ids.nome: "Cozinhas"
           req.instrução: "área mínima de cozinhas"
           req.pset: "Pset_SpaceCommon"
           req.propriedade.nome: "NetFloorArea"
@@ -4330,7 +4330,7 @@ Ontologia:
           req.classificação.sistema: "NBR-15965-3E"
           req.classificação.código: "3E.14.02"
           ids.id: "Req_Predial_01"
-          ids.nome: "Regex Andar 5.*"
+          ids.nome: "Alvenarias estruturais no 5° andar"
           req.instrução: "alvenaria estrutural usada no 5° andar do prédio"
           req.pset: "Pset_WallCommon"
           req.propriedade.nome: "LoadBearing"
