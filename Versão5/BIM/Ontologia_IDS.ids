@@ -835,7 +835,12 @@
 		<specification name= "[ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="Não usar asbestos pois é material proibido">
 			<applicability>
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+						<value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="IFCWALL"/>
+								<xs:enumeration value="IFCROOF"/>
+							</xs:restriction>
+						</value>
 				</entity>
 				<attribute>
 					<name><simpleValue>NAME</simpleValue></name>
@@ -848,7 +853,7 @@
 				</attribute>
 			</applicability>
 			<requirements>
-				<attribute>
+				<attribute  cardinality="PROHIBITED">
 					<name><simpleValue>NAME</simpleValue></name>
 							<xs:restriction base="xs:string">
 								<xs:enumeration value="AMIANTO"/>
@@ -857,8 +862,13 @@
 								<xs:enumeration value="ASBESTO"/>
 							</xs:restriction>
 				</attribute>
-				<material>
-					<value><simpleValue>PROIBIDO</simpleValue></value>
+				<material  cardinality="PROHIBITED">
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="AMIANTO"/>
+								<xs:enumeration value="AMIANTO"/>
+								<xs:enumeration value="ASBESTO"/>
+								<xs:enumeration value="ASBESTO"/>
+							</xs:restriction>
 				</material>
 			</requirements>
 		</specification>
@@ -875,21 +885,21 @@
 				</attribute>
 			</applicability>
 			<requirements>
-				<classification>
+				<classification  cardinality="PROHIBITED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.62</simpleValue></value>
 				</classification>
-				<attribute>
+				<attribute  cardinality="PROHIBITED">
 					<name><simpleValue>NAME</simpleValue></name>
 					<value><simpleValue>PAREDE CORTA FOGO</simpleValue></value>
 				</attribute>
-				<property  dataType="IFCIDENTIFIER">
+				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
 					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
 					<value><simpleValue>CT_PAR_TIJ_VIDRO</simpleValue></value>
 				</property>
-				<material>
-					<value><simpleValue>PROIBIDO</simpleValue></value>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>TIJOLO DE VIDRO</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -914,21 +924,21 @@
 				</attribute>
 			</applicability>
 			<requirements>
-				<classification>
+				<classification  cardinality="PROHIBITED">
 					<system><simpleValue>NBR-15965-3E</simpleValue></system>
 					<value><simpleValue>3E.52.04</simpleValue></value>
 				</classification>
-				<attribute>
+				<attribute  cardinality="PROHIBITED">
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>TUBO PVC DE AGUA QUENTE</simpleValue></value>
 				</attribute>
-				<property  dataType="IFCIDENTIFIER">
+				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
 					<propertySet><simpleValue>PSET_PIPESEGMENTTYPECOMMON</simpleValue></propertySet>
 					<baseName><simpleValue>REFERENCE</simpleValue></baseName>
 					<value><simpleValue>TUBO_PVC</simpleValue></value>
 				</property>
-				<material>
-					<value><simpleValue>PROIBIDO</simpleValue></value>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>PVC</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
@@ -945,7 +955,7 @@
 				</attribute>
 			</applicability>
 			<requirements>
-				<classification>
+				<classification  cardinality="PROHIBITED">
 					<system><simpleValue>NBR-15965-0M</simpleValue></system>
 						<value>
 							<xs:restriction base="xs:string">
@@ -955,12 +965,12 @@
 							</xs:restriction>
 						</value>
 				</classification>
-				<attribute>
+				<attribute  cardinality="PROHIBITED">
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>MATERIAL COM CHUMBO</simpleValue></value>
 				</attribute>
-				<material>
-					<value><simpleValue>PROIBIDO</simpleValue></value>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>CHUMBO</simpleValue></value>
 				</material>
 			</requirements>
 		</specification>
