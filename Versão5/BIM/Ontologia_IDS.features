@@ -450,8 +450,8 @@ Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAI
   Contexto: podem existir entidades [ IFCWALL : IFCROOF ] no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_01 pertencente à classe ontológica Evitar.Material
 
-      Cenario: verificar material [ Amianto | amianto | Asbesto | asbesto ]
-        Dado que esta entidade [ IFCWALL : IFCROOF ] tem um material [ Amianto | amianto | Asbesto | asbesto ]
+      Cenario: verificar material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
+        Dado que esta entidade [ IFCWALL : IFCROOF ] tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -461,14 +461,14 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
-        E que o atributo Description de esta entidade IFCWALL é Parede corta fogo
+        E que o atributo Description de esta entidade IFCWALL é Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*
         Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser CT_PAR_TIJ_Vidro
 
-      Cenario: verificar material Regex .*(TIJOLO?|BLOCO?).*VIDRO.*
-        Dado que esta entidade IFCWALL tem um material Regex .*(TIJOLO?|BLOCO?).*VIDRO.*
+      Cenario: verificar material Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*
+        Dado que esta entidade IFCWALL tem um material Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -484,8 +484,8 @@ Funcionalidade: Verificar objeto NÃO USAR PVC MARROM COMUM EM REDE DE ÁGUA QUE
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser Tubo_PVC
 
-      Cenario: verificar material Regex .*(TUBO?|TUBUL?).*[^A-Z]PVC.*
-        Dado que esta entidade IFCPIPESEGMENT tem um material Regex .*(TUBO?|TUBUL?).*[^A-Z]PVC.*
+      Cenario: verificar material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
+        Dado que esta entidade IFCPIPESEGMENT tem um material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -511,5 +511,5 @@ Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇ
         E deve ser menor ou igual a 8.33%
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 12:33:08                                                                      
+# Data de criação: 31/12/2026 12:43:34                                                                      
 # ---------------------------------------------------------------------------------------------
