@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 12:44:26
+data: 31/12/2026 12:57:21
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 12:43:32"
+          DataHora: "31/12/2026 12:56:28"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4358,6 +4358,8 @@ Ontologia:
           ids.descrição: "Não usar amianto ou asbesto pois são materiais proibidos"
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "[ IFCWALL : IFCROOF ]"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Vedações verticais e horizontais"
           req.cardinalidade: "prohibited"
@@ -4378,6 +4380,8 @@ Ontologia:
           ids.descrição: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCWALL"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*"
           req.cardinalidade: "prohibited"
@@ -4401,10 +4405,12 @@ Ontologia:
           método.revit: "IDS_Especificacao"
           ids.descrição: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCPIPESEGMENT"
-          ids.entidade.tipo: "DOMESTICHOTWATER"
-          ids.parte.de: "IFCRELASSIGNSTOGROUP"
-          ids.relativo.de: "IFCDISTRIBUTIONSYSTEM"
+          ids.entidade.classe: "[ IFCPIPESEGMENT : IFCPIPEFITTING ]"
+          ids.entidade.tipo: "[ DOMESTICHOTWATER : DOMESTICHOTWATER ]"
+          ids.parte.de: "IFCDISTRIBUTIONSYSTEM"
+          ids.relativo.de: "IFCRELASSIGNSTOGROUP"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Tubulação de agua quente"
           req.cardinalidade: "prohibited"
@@ -4428,7 +4434,7 @@ Ontologia:
           método.revit: "IDS_Especificacao"
           ids.descrição: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCPIPESEGMENT"
+          ids.entidade.classe: "IFCCOVERING"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Material com chumbo"
           req.cardinalidade: "prohibited"
@@ -4449,6 +4455,8 @@ Ontologia:
           ids.descrição: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
           ids.versão: "IFC4X3_ADD2"
           ids.entidade.classe: "IFCRAMPFLIGHT"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Rampa acessível"
           ids.id: "Req_Uso_Proibido_03"
