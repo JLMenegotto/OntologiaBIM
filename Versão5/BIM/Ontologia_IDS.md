@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 10:12:57
+data: 31/12/2026 10:21:41
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 10:12:03"
+          DataHora: "31/12/2026 10:20:48"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4382,8 +4382,8 @@ Ontologia:
           ids.atributo.valor: "Parede corta fogo"
           req.cardinalidade: "prohibited"
           req.material: "Tijolo de vidro"
-          req.classificação.sistema: "NBR-15965-3E"
-          req.classificação.código: "3E.62"
+          ids.classificação.sistema: "NBR-15965-3E"
+          ids.classificação.código: "3E.62"
           ids.id: "Req_Mat_Proibido_02"
           ids.nome: "null"
           req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
@@ -4411,8 +4411,8 @@ Ontologia:
           ids.atributo.valor: "Tubo PVC de agua quente"
           req.cardinalidade: "prohibited"
           req.material: "PVC"
-          req.classificação.sistema: "NBR-15965-3E"
-          req.classificação.código: "3E.52.04"
+          ids.classificação.sistema: "NBR-15965-3E"
+          ids.classificação.código: "3E.52.04"
           ids.id: "Req_Mat_Proibido_03"
           ids.nome: "null"
           req.instrução: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
@@ -4437,8 +4437,8 @@ Ontologia:
           ids.atributo.valor: "Material com chumbo"
           req.cardinalidade: "prohibited"
           req.material: "Chumbo"
-          req.classificação.sistema: "NBR-15965-0M"
-          req.classificação.código: "[ 0M.20.20.07.01 : 0M.20.20.09 : 0M.20.20.09.01 ]"
+          ids.classificação.sistema: "NBR-15965-0M"
+          ids.classificação.código: "[ 0M.20.20.07.01 : 0M.20.20.09 : 0M.20.20.09.01 ]"
           ids.id: "Req_Mat_Proibido_04"
           ids.nome: "null"
           req.instrução: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
