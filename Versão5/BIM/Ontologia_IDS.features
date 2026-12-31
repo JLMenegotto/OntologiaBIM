@@ -531,6 +531,13 @@ Funcionalidade: Verificar objeto É PROIBIDO O PROJETO DE RAMPAS COM INCLINAÇÃ
   Contexto: podem existir entidades IFCRAMP no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Uso_Proibido_03 pertencente à classe ontológica Evitar.Uso
 
+      Cenario: verifica preenchimento e o valor da propriedade SLOPE
+        Dado que esta entidade IFCRAMP tem um conjunto de propriedades PSET_RAMPFLIGHTCOMMON com a propriedade SLOPE
+        Quando o sistema VERIFICAR O ÂNGULO DE INCLINAÇÃO a propriedade usada é SLOPE de esta entidade IFCRAMP
+        Entao a propriedade SLOPE deve estar preenchida
+        E o valor preenchido deve estar expresso como IFCPLANEANGLEMEASURE
+        E deve ser MENOR OU IGUAL A 8.33%
+
 # --------------------------------------------------------
 Funcionalidade: Verificar objeto É PROIBIDO USAR PISO TÁTIL DIRECIONAL OU DE ALERTA EM COR SEMELHANTE AO PISO ADJACENTE. A ABNT NBR 9050, DEVE HAVER CONTRASTE VISUAL. representado por entidade IFC IFCFLOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCFLOOR no modelo IFC4X3_ADD2
@@ -549,5 +556,5 @@ Funcionalidade: Verificar objeto É PROIBIDO ABRIR RASGOS HORIZONTAIS EM ALVENAR
         E deve ser TRUE
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 07:39:11                                                                      
+# Data de criação: 31/12/2026 07:48:13                                                                      
 # ---------------------------------------------------------------------------------------------
