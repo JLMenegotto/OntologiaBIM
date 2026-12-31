@@ -1,7 +1,7 @@
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 6:16:45"
+          DataHora: "31/12/2026 7:39:10"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -2706,9 +2706,31 @@ Ontologia:
         Niv3: Requisitos.Proibidos
         Niv4: Requisito.Proibido
       Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        pt: "Declara especificações de materiais que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        es: "Declara especificaciones de materiales que no deben utilizarse en el proyecto. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declares material specifications that should not be used in the project. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
+
+    - Classe: Evitar.Elétrica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: Requisitos.Proibidos
+        Niv4: Requisito.Proibido
+      Definição:
+        pt: "Declara especificações de situações proibidas para instalações de elétrica. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        es: "Declara especificaciones de situaciones prohibidas para instalaciones eléctricas. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declares specifications of prohibited situations for electrical installations. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
+
+    - Classe: Evitar.Hidráulica
+      Hierarquia:
+        Niv1: Projeto
+        Niv2: De.Especificação
+        Niv3: Requisitos.Proibidos
+        Niv4: Requisito.Proibido
+      Definição:
+        pt: "Declara especificações de situações proibidas para instalações hidráulicas e esgotos. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        es: "Declara especificaciones de situaciones prohibidas para instalaciones hidráulicas y de alcantarillado. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declares specifications of prohibited situations for hydraulic and sewage installations. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"
 
     - Classe: Evitar.Uso
       Hierarquia:
@@ -2717,9 +2739,9 @@ Ontologia:
         Niv3: Requisitos.Proibidos
         Niv4: Requisito.Proibido
       Definição:
-        pt: "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        es: "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
-        en: "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        pt: "Declara especificações de situações funcionais ou de uso proibidas para o projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        es: "Declara prohibidas las especificaciones de situaciones funcionales o de uso para el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
+        en: "Declares specifications of functional or usage situations prohibited for the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"
 
     - Classe: BR.Anexo
       Hierarquia:
@@ -4326,9 +4348,11 @@ Ontologia:
           é.pertencente.a: "Req_de_Proibidos"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "materiais proibidos"
+          ids.descrição: "Não usar material proibido"
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCMATERIAL"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
           ids.atributo.nome: "Name"
           ids.atributo.valor: "[ Amianto | amianto | Asbesto | asbesto ]"
           req.atributo.nome: "Name"
@@ -4336,8 +4360,300 @@ Ontologia:
           req.cardinalidade: "prohibited"
           ids.id: "Req_Mat_Proibido_01"
           ids.nome: "[ Amianto | amianto | Asbesto | asbesto ]"
-          req.instrução: "materiais proibidos"
+          req.instrução: "Não usar material proibido"
           req.material: "Proibido"
-          objeto: "materiais proibidos"
+          objeto: "Não usar material proibido"
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Mat_Proibido_02
+        classe: Evitar.Material
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Mat_Proibido_02"
+          ids.nome: "null"
+          req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          req.material: "Proibido"
+          objeto: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Mat_Proibido_03
+        classe: Evitar.Material
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCMATERIAL"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Mat_Proibido_03"
+          ids.nome: "null"
+          req.instrução: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          req.material: "Proibido"
+          objeto: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Mat_Proibido_04
+        classe: Evitar.Material
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCMATERIAL"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Mat_Proibido_04"
+          ids.nome: "null"
+          req.instrução: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
+          req.material: "Proibido"
+          objeto: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Ele_Proibido_01
+        classe: Evitar.Elétrica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Ele_Proibido_01"
+          ids.nome: "null"
+          req.instrução: "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc."
+          objeto: "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Ele_Proibido_02
+        classe: Evitar.Elétrica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Ele_Proibido_02"
+          ids.nome: "null"
+          req.instrução: "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro."
+          objeto: "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Ele_Proibido_03
+        classe: Evitar.Elétrica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não fazer emendas soltas dentro de eletrodutos."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Ele_Proibido_03"
+          ids.nome: "null"
+          req.instrução: "Não fazer emendas soltas dentro de eletrodutos."
+          objeto: "Não fazer emendas soltas dentro de eletrodutos."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Ele_Proibido_04
+        classe: Evitar.Elétrica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Ele_Proibido_04"
+          ids.nome: "null"
+          req.instrução: "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas."
+          objeto: "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Hid_Proibido_01
+        classe: Evitar.Hidráulica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Hid_Proibido_01"
+          ids.nome: "null"
+          req.instrução: "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527."
+          objeto: "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Hid_Proibido_02
+        classe: Evitar.Hidráulica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDISTRIBUTIONELEMENT"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Hid_Proibido_02"
+          ids.nome: "null"
+          req.instrução: "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844."
+          objeto: "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Hid_Proibido_03
+        classe: Evitar.Hidráulica
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCBOILER"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Hid_Proibido_03"
+          ids.nome: "null"
+          req.instrução: "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103."
+          objeto: "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Uso_Proibido_01
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCSTAIR"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Uso_Proibido_01"
+          ids.nome: "null"
+          req.instrução: "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077."
+          objeto: "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Uso_Proibido_02
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCDOOR"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Uso_Proibido_02"
+          ids.nome: "null"
+          req.instrução: "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077."
+          objeto: "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Uso_Proibido_03
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCRAMP"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Uso_Proibido_03"
+          ids.nome: "null"
+          req.instrução: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
+          objeto: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Uso_Proibido_04
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual."
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCFLOOR"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Uso_Proibido_04"
+          ids.nome: "null"
+          req.instrução: "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual."
+          objeto: "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Uso_Proibido_05
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868"
+          ids.versão: "IFC4x3_ADD2"
+          ids.entidade.classe: "IFCWALL"
+          ids.cardinalidade.min: "0"
+          ids.cardinalidade.max: "0"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Uso_Proibido_05"
+          ids.nome: "null"
+          req.instrução: "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868"
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "LoadBearing"
+          req.propriedade.tipo: "IFCBOOLEAN"
+          req.propriedade.valor: "True"
+          objeto: "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868"
           gherkin.ação: "[ advertir : verificar ]"
 
