@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 10:35:53
+data: 31/12/2026 10:49:26
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 10:35:00"
+          DataHora: "31/12/2026 10:48:33"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4379,7 +4379,7 @@ Ontologia:
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Parede corta fogo"
           req.cardinalidade: "prohibited"
-          req.material: "[ Tijolo de vidro | Bloco de vidro ]"
+          req.material: "Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*"
           ids.id: "Req_Mat_Proibido_02"
           req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
           req.pset: "Pset_WallCommon"
@@ -4405,7 +4405,7 @@ Ontologia:
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Tubo PVC de agua quente"
           req.cardinalidade: "prohibited"
-          req.material: "[ Tubo de PVC | PVC | Tubolação PVC ]"
+          req.material: "Regex .*(TUBOS?|TUBULAÇÕES?).*[^A-Z]PVC.*"
           ids.id: "Req_Mat_Proibido_03"
           req.instrução: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
           req.pset: "Pset_PipeSegmentTypeCommon"
@@ -4428,7 +4428,7 @@ Ontologia:
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Material com chumbo"
           req.cardinalidade: "prohibited"
-          req.material: "[ Chumbo | Pb ]"
+          req.material: "Regex .*(CHUMBO|Pb).*"
           ids.id: "Req_Mat_Proibido_04"
           req.instrução: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
           objeto: "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702."
