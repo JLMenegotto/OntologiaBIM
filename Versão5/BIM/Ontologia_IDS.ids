@@ -861,14 +861,9 @@
 			</applicability>
 			<requirements>
 				<material  cardinality="PROHIBITED">
-						<value>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="Amianto"/>
-								<xs:enumeration value="amianto"/>
-								<xs:enumeration value="Asbesto"/>
-								<xs:enumeration value="asbesto"/>
-							</xs:restriction>
-						</value>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value=".*(Amianto?|Asbesto?|amianto?|asbesto?)"/>
+					</xs:restriction></value>
 				</material>
 			</requirements>
 		</specification>
@@ -881,7 +876,9 @@
 				</entity>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
-					<value><simpleValue>Parede corta fogo</simpleValue></value>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value=".*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*"/>
+					</xs:restriction></value>
 				</attribute>
 			</applicability>
 			<requirements>
@@ -892,7 +889,7 @@
 				</property>
 				<material  cardinality="PROHIBITED">
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value=".*(TIJOLO?|BLOCO?).*VIDRO.*"/>
+						<xs:pattern value=".*(TIJOLOS?|BLOCOS?).*VIDRO.*"/>
 					</xs:restriction></value>
 				</material>
 			</requirements>
@@ -925,7 +922,7 @@
 				</property>
 				<material  cardinality="PROHIBITED">
 					<value><xs:restriction base="xs:string">
-						<xs:pattern value=".*(TUBO?|TUBUL?).*[^A-Z]PVC.*"/>
+						<xs:pattern value=".*(TUBOS?|TUBUL?).*[^A-Z]PVC.*"/>
 					</xs:restriction></value>
 				</material>
 			</requirements>
