@@ -845,7 +845,7 @@
 
 		<!-- Não usar amianto ou asbesto pois são materiais proibidos -->
 		<specification name= "Material proibido por cancerígeno" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="Não usar amianto ou asbesto pois são materiais proibidos">
-			<applicability>
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
 						<name>
 							<xs:restriction base="xs:string">
@@ -870,7 +870,7 @@
 
 		<!-- Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432. -->
 		<specification name= "Material inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_02" description="Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432.">
-			<applicability>
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
@@ -897,16 +897,26 @@
 
 		<!-- Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
 		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
-			<applicability>
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-					<name><simpleValue>IFCPIPESEGMENT</simpleValue></name>
+						<name>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="IFCPIPESEGMENT"/>
+								<xs:enumeration value="IFCPIPEFITTING"/>
+							</xs:restriction>
+						</name>
 						<predefinedType>
-					<simpleValue>DOMESTICHOTWATER</simpleValue>
+						<value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="DOMESTICHOTWATER"/>
+								<xs:enumeration value="DOMESTICHOTWATER"/>
+							</xs:restriction>
+						</value>
 						</predefinedType>
 				</entity>
-				<partOf  relation="IFCDISTRIBUTIONSYSTEM" >
+				<partOf  relation="IFCRELASSIGNSTOGROUP" >
 					<entity>
-					<name><simpleValue>IFCRELASSIGNSTOGROUP</simpleValue></name>
+					<name><simpleValue>IFCDISTRIBUTIONSYSTEM</simpleValue></name>
 					</entity>
 				</partOf>
 				<attribute>
@@ -932,7 +942,7 @@
 		<specification name= "Material restrito por toxicidade" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
 			<applicability>
 				<entity>
-					<name><simpleValue>IFCPIPESEGMENT</simpleValue></name>
+					<name><simpleValue>IFCCOVERING</simpleValue></name>
 				</entity>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
@@ -950,7 +960,7 @@
 
 		<!-- São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050. -->
 		<specification name= "Inclinação inadequada" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_03" description="São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050.">
-			<applicability>
+			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
 					<name><simpleValue>IFCRAMPFLIGHT</simpleValue></name>
 				</entity>
