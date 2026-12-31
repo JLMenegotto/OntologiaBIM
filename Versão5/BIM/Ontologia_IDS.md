@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 11:05:05
+data: 31/12/2026 11:23:55
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 11:04:13"
+          DataHora: "31/12/2026 11:23:00"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4403,7 +4403,7 @@ Ontologia:
           ids.parte.de: "IFCRELASSIGNSTOGROUP"
           ids.relativo.de: "IFCDISTRIBUTIONSYSTEM"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Tubo PVC de agua quente"
+          ids.atributo.valor: "Tubulação de agua quente"
           req.cardinalidade: "prohibited"
           req.material: "Regex .*(TUBO?|TUBUL?).*[^A-Z]PVC.*"
           ids.id: "Req_Mat_Proibido_03"
@@ -4598,7 +4598,7 @@ Ontologia:
           ids.versão: "IFC4x3_ADD2"
           ids.entidade.classe: "IFCRAMP"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Rampa de acesso"
+          ids.atributo.valor: "Rampa acessível"
           ids.id: "Req_Uso_Proibido_03"
           req.instrução: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
           req.pset: "Pset_RampFlightCommon"
