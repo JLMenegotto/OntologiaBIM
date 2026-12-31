@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 7:40:04
+data: 31/12/2026 7:49:21
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 7:39:10"
+          DataHora: "31/12/2026 7:48:11"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4619,6 +4619,10 @@ Ontologia:
           ids.id: "Req_Uso_Proibido_03"
           ids.nome: "null"
           req.instrução: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
+          req.pset: "Pset_RampFlightCommon"
+          req.propriedade.nome: "Slope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor ou igual a 8.33%"
           objeto: "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade."
           gherkin.ação: "[ advertir : verificar ]"
 
