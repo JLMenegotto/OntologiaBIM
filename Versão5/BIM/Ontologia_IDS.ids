@@ -895,30 +895,15 @@
 			</requirements>
 		</specification>
 
-		<!-- Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
-		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
+		<!-- Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
+		<specification name= "Material PVC inadequado" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
 			<applicability minOccurs= "1" maxOccurs= "UNBOUNDED">
 				<entity>
-						<name>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="IFCPIPESEGMENT"/>
-								<xs:enumeration value="IFCPIPEFITTING"/>
-							</xs:restriction>
-						</name>
+					<name><simpleValue>IFCDISTRIBUTIONSYSTEM</simpleValue></name>
 						<predefinedType>
-						<value>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="DOMESTICHOTWATER"/>
-								<xs:enumeration value="DOMESTICHOTWATER"/>
-							</xs:restriction>
-						</value>
+					<simpleValue>DOMESTICHOTWATER</simpleValue>
 						</predefinedType>
 				</entity>
-				<partOf  relation="IFCRELASSIGNSTOGROUP" >
-					<entity>
-					<name><simpleValue>IFCDISTRIBUTIONSYSTEM</simpleValue></name>
-					</entity>
-				</partOf>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>Tubulação de agua quente</simpleValue></value>
@@ -926,8 +911,8 @@
 			</applicability>
 			<requirements>
 				<property  dataType="IFCIDENTIFIER"  cardinality="PROHIBITED">
-					<propertySet><simpleValue>Pset_PipeSegmentTypeCommon</simpleValue></propertySet>
-					<baseName><simpleValue>Reference</simpleValue></baseName>
+					<propertySet><simpleValue>Pset_DistributionSystemCommon</simpleValue></propertySet>
+					<baseName><simpleValue>PredefinedType</simpleValue></baseName>
 					<value><simpleValue>Tubo_PVC</simpleValue></value>
 				</property>
 				<material  cardinality="PROHIBITED">
@@ -938,8 +923,8 @@
 			</requirements>
 		</specification>
 
-		<!-- Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702. -->
-		<specification name= "Material restrito por toxicidade" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
+		<!-- Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702. -->
+		<specification name= "Material restrito por toxicidade" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
 			<applicability>
 				<entity>
 					<name><simpleValue>IFCCOVERING</simpleValue></name>
