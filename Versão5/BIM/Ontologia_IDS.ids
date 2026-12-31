@@ -843,13 +843,8 @@
 						</value>
 				</entity>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="AMIANTO"/>
-								<xs:enumeration value="ASBESTO"/>
-								<xs:enumeration value="ASBESTO"/>
-							</xs:restriction>
+					<name><simpleValue>DESCRIPTION</simpleValue></name>
+					<value><simpleValue>VEDAÇÕES VERTICAIS E HORIZONTAIS</simpleValue></value>
 				</attribute>
 			</applicability>
 			<requirements>
@@ -870,12 +865,8 @@
 				<entity>
 					<name><simpleValue>IFCWALL</simpleValue></name>
 				</entity>
-				<classification>
-					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.62</simpleValue></value>
-				</classification>
 				<attribute>
-					<name><simpleValue>NAME</simpleValue></name>
+					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>PAREDE CORTA FOGO</simpleValue></value>
 				</attribute>
 			</applicability>
@@ -886,7 +877,10 @@
 					<value><simpleValue>CT_PAR_TIJ_VIDRO</simpleValue></value>
 				</property>
 				<material  cardinality="PROHIBITED">
-					<value><simpleValue>TIJOLO DE VIDRO</simpleValue></value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="TIJOLO DE VIDRO"/>
+								<xs:enumeration value="BLOCO DE VIDRO"/>
+							</xs:restriction>
 				</material>
 			</requirements>
 		</specification>
@@ -905,10 +899,6 @@
 					<name><simpleValue>IFCRELASSIGNSTOGROUP</simpleValue></name>
 					</entity>
 				</partOf>
-				<classification>
-					<system><simpleValue>NBR-15965-3E</simpleValue></system>
-					<value><simpleValue>3E.52.04</simpleValue></value>
-				</classification>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>TUBO PVC DE AGUA QUENTE</simpleValue></value>
@@ -921,7 +911,11 @@
 					<value><simpleValue>TUBO_PVC</simpleValue></value>
 				</property>
 				<material  cardinality="PROHIBITED">
-					<value><simpleValue>PVC</simpleValue></value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="TUBO DE PVC"/>
+								<xs:enumeration value="PVC"/>
+								<xs:enumeration value="TUBOLAÇÃO PVC"/>
+							</xs:restriction>
 				</material>
 			</requirements>
 		</specification>
@@ -930,18 +924,8 @@
 		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
 			<applicability>
 				<entity>
-					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+					<name><simpleValue>IFCPIPESEGMENT</simpleValue></name>
 				</entity>
-				<classification>
-					<system><simpleValue>NBR-15965-0M</simpleValue></system>
-						<value>
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="0M.20.20.07.01"/>
-								<xs:enumeration value="0M.20.20.09"/>
-								<xs:enumeration value="0M.20.20.09.01"/>
-							</xs:restriction>
-						</value>
-				</classification>
 				<attribute>
 					<name><simpleValue>DESCRIPTION</simpleValue></name>
 					<value><simpleValue>MATERIAL COM CHUMBO</simpleValue></value>
@@ -949,7 +933,10 @@
 			</applicability>
 			<requirements>
 				<material  cardinality="PROHIBITED">
-					<value><simpleValue>CHUMBO</simpleValue></value>
+							<xs:restriction base="xs:string">
+								<xs:enumeration value="CHUMBO"/>
+								<xs:enumeration value="PB"/>
+							</xs:restriction>
 				</material>
 			</requirements>
 		</specification>
