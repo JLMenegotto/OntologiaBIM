@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 31/12/2026 10:20:48"@pt ;
+	  bim:Info "DataHora: 31/12/2026 10:30:59"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: IDS_Interno"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 10:20:48"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 10:30:59"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Ontologia orientativa para a definição de um arquivo de especificação IDS sincronizado com ontologia. Proposta Interna."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ontología de directrices para definir un archivo de especificación IDS sincronizado con la ontología. Propuesta interna."@es ;
 	  bim:Ontologia "Ontologia-Alert: Guideline ontology for defining an IDS specification file synchronized with ontology. Internal proposal."@en ;
@@ -10253,8 +10253,8 @@ bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:ids.descrição   "Não usar asbestos pois é material proibido" ;
      bim:ids.versão   "IFC4x3_ADD2" ;
      bim:ids.entidade.classe   "[ IFCWALL : IFCROOF ]" ;
-     bim:ids.atributo.nome   "Name" ;
-     bim:ids.atributo.valor   "[ Amianto | amianto | Asbesto | asbesto ]" ;
+     bim:ids.atributo.nome   "Description" ;
+     bim:ids.atributo.valor   "Vedações verticais e horizontais" ;
      bim:req.cardinalidade   "prohibited" ;
      bim:req.material   "[ Amianto | amianto | Asbesto | asbesto ]" ;
      bim:ids.id   "Req_Mat_Proibido_01" ;
@@ -10270,12 +10270,10 @@ bim:Req_Mat_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:ids.descrição   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
      bim:ids.versão   "IFC4x3_ADD2" ;
      bim:ids.entidade.classe   "IFCWALL" ;
-     bim:ids.atributo.nome   "Name" ;
+     bim:ids.atributo.nome   "Description" ;
      bim:ids.atributo.valor   "Parede corta fogo" ;
      bim:req.cardinalidade   "prohibited" ;
-     bim:req.material   "Tijolo de vidro" ;
-     bim:ids.classificação.sistema   "NBR-15965-3E" ;
-     bim:ids.classificação.código   "3E.62" ;
+     bim:req.material   "[ Tijolo de vidro | Bloco de vidro ]" ;
      bim:ids.id   "Req_Mat_Proibido_02" ;
      bim:ids.nome   "null" ;
      bim:req.instrução   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
@@ -10299,9 +10297,7 @@ bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:ids.atributo.nome   "Description" ;
      bim:ids.atributo.valor   "Tubo PVC de agua quente" ;
      bim:req.cardinalidade   "prohibited" ;
-     bim:req.material   "PVC" ;
-     bim:ids.classificação.sistema   "NBR-15965-3E" ;
-     bim:ids.classificação.código   "3E.52.04" ;
+     bim:req.material   "[ Tubo de PVC | PVC | Tubolação PVC ]" ;
      bim:ids.id   "Req_Mat_Proibido_03" ;
      bim:ids.nome   "null" ;
      bim:req.instrução   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
@@ -10318,13 +10314,11 @@ bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:método.revit   "IDS_Especificacao" ;
      bim:ids.descrição   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
      bim:ids.versão   "IFC4x3_ADD2" ;
-     bim:ids.entidade.classe   "IFCMATERIAL" ;
+     bim:ids.entidade.classe   "IFCPIPESEGMENT" ;
      bim:ids.atributo.nome   "Description" ;
      bim:ids.atributo.valor   "Material com chumbo" ;
      bim:req.cardinalidade   "prohibited" ;
-     bim:req.material   "Chumbo" ;
-     bim:ids.classificação.sistema   "NBR-15965-0M" ;
-     bim:ids.classificação.código   "[ 0M.20.20.07.01 : 0M.20.20.09 : 0M.20.20.09.01 ]" ;
+     bim:req.material   "[ Chumbo | Pb ]" ;
      bim:ids.id   "Req_Mat_Proibido_04" ;
      bim:ids.nome   "null" ;
      bim:req.instrução   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
@@ -27710,62 +27704,6 @@ bim:ids.cardinalidade.min   rdf:type  owl:DatatypeProperty ;
                     bim:Ação                "Ação de especificar" ; 
                     bim:Definição           "Declara um valor de cardinalidade mínima. "@pt ; 
                     bim:Definición          "Declara un valor mínimo de cardinalidad."@es ; bim:Definition          "Declare a minimum cardinality value."@en ; . 
-
-
-bim:p.especificar   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:BIMProp ; . 
-
-
-bim:é.ids.classificação.código   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:p.especificar ; 
-                    rdfs:domain             bim:BIM ; 
-                    rdfs:label              "Propriedade destinada a especificar: é.ids.classificação.código" ; 
-                    bim:Chave               "d.especificar.109" ; 
-                    bim:Ação                "Ação de especificar" ; 
-                    bim:Definição           "Declara um código do sistema de classificação. "@pt ; 
-                    bim:Definición          "Declara un código del sistema de clasificación."@es ; bim:Definition          "Declare a classification system code."@en ; . 
-
-
-bim:d.especificar   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:BIMData ; . 
-
-
-bim:ids.classificação.código   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:d.especificar ; 
-                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para especificar: ids.classificação.código -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.especificar.109" ; 
-                    bim:Ação                "Ação de especificar" ; 
-                    bim:Definição           "Declara um código do sistema de classificação. "@pt ; 
-                    bim:Definición          "Declara un código del sistema de clasificación."@es ; bim:Definition          "Declare a classification system code."@en ; . 
-
-
-bim:p.especificar   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:BIMProp ; . 
-
-
-bim:é.ids.classificação.sistema   rdf:type  owl:ObjectProperty ; 
-                    rdfs:subPropertyOf      bim:p.especificar ; 
-                    rdfs:domain             bim:BIM ; 
-                    rdfs:label              "Propriedade destinada a especificar: é.ids.classificação.sistema" ; 
-                    bim:Chave               "d.especificar.110" ; 
-                    bim:Ação                "Ação de especificar" ; 
-                    bim:Definição           "Declara o valor do código que deve estar especificado (ex. 3E.14.02.02)."@pt ; 
-                    bim:Definición          "Declara el valor del código que debe especificarse (por ejemplo, 3E.14.02.02)."@es ; bim:Definition          "Declare the value of the code that should be specified (e.g. 3E.14.02.02)."@en ; . 
-
-
-bim:d.especificar   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:BIMData ; . 
-
-
-bim:ids.classificação.sistema   rdf:type  owl:DatatypeProperty ; 
-                    rdfs:subPropertyOf      bim:d.especificar ; 
-                    rdfs:range               [rdf:type rdfs:Datatype ; owl:unionOf ( rdfs:Literalxsd:string) ]  ; 
-                    rdfs:label              " [rdf:type rdfs:Datatype ; owl:unionOf ( Dado para especificar: ids.classificação.sistema -- Formatado como (rdfs:Literalxsd:string)) ] " ; 
-                    bim:Chave               "d.especificar.110" ; 
-                    bim:Ação                "Ação de especificar" ; 
-                    bim:Definição           "Declara o valor do código que deve estar especificado (ex. 3E.14.02.02)."@pt ; 
-                    bim:Definición          "Declara el valor del código que debe especificarse (por ejemplo, 3E.14.02.02)."@es ; bim:Definition          "Declare the value of the code that should be specified (e.g. 3E.14.02.02)."@en ; . 
 
 
 bim:p.especificar   rdf:type  owl:ObjectProperty ; 
@@ -63044,5 +62982,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 31/12/2026 10:20:52
+##  Criada em 31/12/2026 10:31:04
 #################################################################
