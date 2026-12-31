@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 13:08:10
+data: 31/12/2026 13:28:23
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 13:07:11"
+          DataHora: "31/12/2026 13:27:27"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4349,6 +4349,30 @@ Ontologia:
           ids.id: "Req_de_Proibidos"
 
     - Indivíduo:
+        nome: Req_Uso_Proibido_01
+        classe: Evitar.Uso
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCRAMPFLIGHT"
+          ids.cardinalidade.min: "1"
+          ids.cardinalidade.max: "unbounded"
+          ids.atributo.nome: "Description"
+          ids.atributo.valor: "Rampa acessível"
+          ids.id: "Req_Uso_Proibido_01"
+          ids.nome: "Inclinação inadequada"
+          req.instrução: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
+          req.pset: "Pset_RampFlightCommon"
+          req.propriedade.nome: "Slope"
+          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
+          req.propriedade.valor: "menor ou igual a 8.33%"
+          objeto: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
         nome: Req_Mat_Proibido_01
         classe: Evitar.Material
         Fatos:
@@ -4357,11 +4381,11 @@ Ontologia:
           método.revit: "IDS_Especificacao"
           ids.descrição: "Não usar amianto ou asbesto pois são materiais proibidos"
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "[ IFCWALL : IFCROOF ]"
+          ids.entidade.classe: "IFCWALL"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Vedações verticais e horizontais"
+          ids.atributo.valor: "Vedações verticais"
           req.cardinalidade: "prohibited"
           req.material: "Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)"
           ids.id: "Req_Mat_Proibido_01"
@@ -4377,23 +4401,19 @@ Ontologia:
           é.pertencente.a: "Req_de_Proibidos"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          ids.descrição: "Não usar amianto ou asbesto pois são materiais proibidos"
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCWALL"
+          ids.entidade.classe: "IFCROOF"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*"
+          ids.atributo.valor: "Telhados"
           req.cardinalidade: "prohibited"
-          req.material: "Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*"
+          req.material: "Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)"
           ids.id: "Req_Mat_Proibido_02"
-          ids.nome: "Material inadequado"
-          req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
-          req.pset: "Pset_WallCommon"
-          req.propriedade.nome: "Reference"
-          req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "CT_PAR_TIJ_Vidro"
-          objeto: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          ids.nome: "Material proibido por cancerígeno"
+          req.instrução: "Não usar amianto ou asbesto pois são materiais proibidos"
+          objeto: "Não usar amianto ou asbesto pois são materiais proibidos"
           gherkin.ação: "[ advertir : verificar ]"
 
     - Indivíduo:
@@ -4403,24 +4423,23 @@ Ontologia:
           é.pertencente.a: "Req_de_Proibidos"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          ids.descrição: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCDISTRIBUTIONSYSTEM"
-          ids.entidade.tipo: "DOMESTICHOTWATER"
+          ids.entidade.classe: "IFCWALL"
           ids.cardinalidade.min: "1"
           ids.cardinalidade.max: "unbounded"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Tubulação de agua quente"
+          ids.atributo.valor: "Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*"
           req.cardinalidade: "prohibited"
-          req.material: "Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*"
+          req.material: "Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*"
           ids.id: "Req_Mat_Proibido_03"
-          ids.nome: "Material PVC inadequado"
-          req.instrução: "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
-          req.pset: "Pset_DistributionSystemCommon"
-          req.propriedade.nome: "PredefinedType"
+          ids.nome: "Material inadequado"
+          req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
+          req.pset: "Pset_WallCommon"
+          req.propriedade.nome: "Reference"
           req.propriedade.tipo: "IFCIDENTIFIER"
-          req.propriedade.valor: "Tubo_PVC"
-          objeto: "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          req.propriedade.valor: "CT_PAR_TIJ_Vidro"
+          objeto: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
           gherkin.ação: "[ advertir : verificar ]"
 
     - Indivíduo:
@@ -4444,27 +4463,54 @@ Ontologia:
           gherkin.ação: "[ advertir : verificar ]"
 
     - Indivíduo:
-        nome: Req_Uso_Proibido_03
-        classe: Evitar.Uso
+        nome: Req_Mat_Proibido_05
+        classe: Evitar.Material
         Fatos:
           é.pertencente.a: "Req_de_Proibidos"
           ids.seção.especificação: "especificação"
           método.revit: "IDS_Especificacao"
-          ids.descrição: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
+          ids.descrição: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCRAMPFLIGHT"
-          ids.cardinalidade.min: "1"
-          ids.cardinalidade.max: "unbounded"
+          ids.entidade.classe: "IFCPIPESEGMENT"
+          ids.parte.de: "IFCRELASSIGNSTOGROUP"
+          ids.relativo.de: "IFCDISTRIBUTIONSYSTEM"
           ids.atributo.nome: "Description"
-          ids.atributo.valor: "Rampa acessível"
-          ids.id: "Req_Uso_Proibido_03"
-          ids.nome: "Inclinação inadequada"
-          req.instrução: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
-          req.pset: "Pset_RampFlightCommon"
-          req.propriedade.nome: "Slope"
-          req.propriedade.tipo: "IFCPLANEANGLEMEASURE"
-          req.propriedade.valor: "menor ou igual a 8.33%"
-          objeto: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
+          ids.atributo.valor: "Tubulação de AQ"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Mat_Proibido_05"
+          ids.nome: "Material PVC inadequado"
+          req.instrução: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          req.pset: "Pset_PipeSegmentTypeCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*"
+          objeto: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          gherkin.ação: "[ advertir : verificar ]"
+
+    - Indivíduo:
+        nome: Req_Mat_Proibido_06
+        classe: Evitar.Material
+        Fatos:
+          é.pertencente.a: "Req_de_Proibidos"
+          ids.seção.especificação: "especificação"
+          método.revit: "IDS_Especificacao"
+          ids.descrição: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          ids.versão: "IFC4X3_ADD2"
+          ids.entidade.classe: "IFCPIPEFITTING"
+          ids.entidade.tipo: "DOMESTICHOTWATER"
+          ids.parte.de: "IFCRELASSIGNSTOGROUP"
+          ids.relativo.de: "IFCDISTRIBUTIONSYSTEM"
+          ids.atributo.nome: "Description"
+          ids.atributo.valor: "Tubulação de AQ"
+          req.cardinalidade: "prohibited"
+          ids.id: "Req_Mat_Proibido_06"
+          ids.nome: "Material PVC inadequado"
+          req.instrução: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
+          req.pset: "Pset_PipeFittingTypeCommon"
+          req.propriedade.nome: "Reference"
+          req.propriedade.tipo: "IFCIDENTIFIER"
+          req.propriedade.valor: "Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*"
+          objeto: "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
           gherkin.ação: "[ advertir : verificar ]"
 
 ---
