@@ -877,10 +877,9 @@
 					<value><simpleValue>CT_PAR_TIJ_VIDRO</simpleValue></value>
 				</property>
 				<material  cardinality="PROHIBITED">
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="TIJOLO DE VIDRO"/>
-								<xs:enumeration value="BLOCO DE VIDRO"/>
-							</xs:restriction>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="REGEX .*(TIJOLOS?|BLOCOS?).*VIDRO.*"/>
+					</xs:restriction></value>
 				</material>
 			</requirements>
 		</specification>
@@ -911,11 +910,9 @@
 					<value><simpleValue>TUBO_PVC</simpleValue></value>
 				</property>
 				<material  cardinality="PROHIBITED">
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="TUBO DE PVC"/>
-								<xs:enumeration value="PVC"/>
-								<xs:enumeration value="TUBOLAÇÃO PVC"/>
-							</xs:restriction>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="REGEX .*(TUBOS?|TUBULAÇÕES?).*[^A-Z]PVC.*"/>
+					</xs:restriction></value>
 				</material>
 			</requirements>
 		</specification>
@@ -933,10 +930,9 @@
 			</applicability>
 			<requirements>
 				<material  cardinality="PROHIBITED">
-							<xs:restriction base="xs:string">
-								<xs:enumeration value="CHUMBO"/>
-								<xs:enumeration value="PB"/>
-							</xs:restriction>
+					<value><xs:restriction base="xs:string">
+						<xs:pattern value="REGEX .*(CHUMBO|PB).*"/>
+					</xs:restriction></value>
 				</material>
 			</requirements>
 		</specification>
