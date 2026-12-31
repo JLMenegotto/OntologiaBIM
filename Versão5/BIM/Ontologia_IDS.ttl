@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 31/12/2026 12:56:28"@pt ;
+	  bim:Info "DataHora: 31/12/2026 13:07:11"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: IDS_Interno"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 12:56:28"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 13:07:11"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Ontologia orientativa para a definição de um arquivo de especificação IDS sincronizado com ontologia. Proposta Interna."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ontología de directrices para definir un archivo de especificación IDS sincronizado con la ontología. Propuesta interna."@es ;
 	  bim:Ontologia "Ontologia-Alert: Guideline ontology for defining an IDS specification file synchronized with ontology. Internal proposal."@en ;
@@ -10292,12 +10292,10 @@ bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
-     bim:ids.descrição   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:ids.descrição   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
      bim:ids.versão   "IFC4X3_ADD2" ;
-     bim:ids.entidade.classe   "[ IFCPIPESEGMENT : IFCPIPEFITTING ]" ;
-     bim:ids.entidade.tipo   "[ DOMESTICHOTWATER : DOMESTICHOTWATER ]" ;
-     bim:ids.parte.de   "IFCDISTRIBUTIONSYSTEM" ;
-     bim:ids.relativo.de   "IFCRELASSIGNSTOGROUP" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONSYSTEM" ;
+     bim:ids.entidade.tipo   "DOMESTICHOTWATER" ;
      bim:ids.cardinalidade.min   1 ;
      bim:ids.cardinalidade.max   "unbounded" ;
      bim:ids.atributo.nome   "Description" ;
@@ -10306,19 +10304,19 @@ bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:req.material   "Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*" ;
      bim:ids.id   "Req_Mat_Proibido_03" ;
      bim:ids.nome   "Material PVC inadequado" ;
-     bim:req.instrução   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
-     bim:req.pset   "Pset_PipeSegmentTypeCommon" ;
-     bim:req.propriedade.nome   "Reference" ;
+     bim:req.instrução   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:req.pset   "Pset_DistributionSystemCommon" ;
+     bim:req.propriedade.nome   "PredefinedType" ;
      bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
      bim:req.propriedade.valor   "Tubo_PVC" ;
-     bim:objeto   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:objeto   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
 bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
-     bim:ids.descrição   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:ids.descrição   "Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
      bim:ids.versão   "IFC4X3_ADD2" ;
      bim:ids.entidade.classe   "IFCCOVERING" ;
      bim:ids.atributo.nome   "Description" ;
@@ -10327,8 +10325,8 @@ bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:req.material   "Regex .*(CHUMBO|Pb).*" ;
      bim:ids.id   "Req_Mat_Proibido_04" ;
      bim:ids.nome   "Material restrito por toxicidade" ;
-     bim:req.instrução   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
-     bim:objeto   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:req.instrução   "Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:objeto   "Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
 bim:Req_Uso_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
@@ -62821,5 +62819,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 31/12/2026 12:56:32
+##  Criada em 31/12/2026 13:07:16
 #################################################################
