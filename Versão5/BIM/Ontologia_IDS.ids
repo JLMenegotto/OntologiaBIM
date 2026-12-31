@@ -831,9 +831,9 @@
 			</requirements>
 		</specification>
 
-		<!-- materiais proibidos -->
-		<specification name= "[ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="materiais proibidos">
-			<applicability>
+		<!-- Não usar material proibido -->
+		<specification name= "[ AMIANTO | AMIANTO | ASBESTO | ASBESTO ]" ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_01" description="Não usar material proibido">
+			<applicability minOccurs= "0" maxOccurs= "0">
 				<entity>
 					<name><simpleValue>IFCMATERIAL</simpleValue></name>
 				</entity>
@@ -860,6 +860,185 @@
 				<material  cardinality="PROHIBITED">
 					<value><simpleValue>PROIBIDO</simpleValue></value>
 				</material>
+			</requirements>
+		</specification>
+
+		<!-- Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_02" description="Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCWALL</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>PROIBIDO</simpleValue></value>
+				</material>
+			</requirements>
+		</specification>
+
+		<!-- Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_03" description="Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>PROIBIDO</simpleValue></value>
+				</material>
+			</requirements>
+		</specification>
+
+		<!-- Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Mat_Proibido_04" description="Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCMATERIAL</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<material  cardinality="PROHIBITED">
+					<value><simpleValue>PROIBIDO</simpleValue></value>
+				</material>
+			</requirements>
+		</specification>
+
+		<!-- Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Ele_Proibido_01" description="Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Ele_Proibido_02" description="Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- Não fazer emendas soltas dentro de eletrodutos. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Ele_Proibido_03" description="Não fazer emendas soltas dentro de eletrodutos.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Ele_Proibido_04" description="É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Hid_Proibido_01" description="É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Hid_Proibido_02" description="É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDISTRIBUTIONELEMENT</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Hid_Proibido_03" description="É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCBOILER</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_01" description="É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCSTAIR</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_02" description="É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCDOOR</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_03" description="É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCRAMP</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual. -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_04" description="É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual.">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCFLOOR</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+			</requirements>
+		</specification>
+
+		<!-- É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868 -->
+		<specification ifcVersion= "IFC4X3_ADD2" identifier= "Req_Uso_Proibido_05" description="É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868">
+			<applicability minOccurs= "0" maxOccurs= "0">
+				<entity>
+					<name><simpleValue>IFCWALL</simpleValue></name>
+				</entity>
+			</applicability>
+			<requirements>
+				<property  dataType="IFCBOOLEAN"  cardinality="PROHIBITED">
+					<propertySet><simpleValue>PSET_WALLCOMMON</simpleValue></propertySet>
+					<baseName><simpleValue>LOADBEARING</simpleValue></baseName>
+					<value><simpleValue>TRUE</simpleValue></value>
+				</property>
 			</requirements>
 		</specification>
 	</specifications>
