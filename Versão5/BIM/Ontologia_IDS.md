@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 12:22:19
+data: 31/12/2026 12:27:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 12:21:13"
+          DataHora: "31/12/2026 12:26:18"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4448,7 +4448,7 @@ Ontologia:
           método.revit: "IDS_Especificacao"
           ids.descrição: "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050."
           ids.versão: "IFC4X3_ADD2"
-          ids.entidade.classe: "IFCRAMP"
+          ids.entidade.classe: "IFCRAMPFLIGHT"
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Rampa acessível"
           ids.id: "Req_Uso_Proibido_03"
