@@ -446,18 +446,40 @@ Funcionalidade: Verificar objeto ALVENARIAS ESTRUTURAIS representado por entidad
         E deve ser True
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAIS PROIBIDOS representado por entidade IFC [ IFCWALL : IFCROOF ] no esquema IFC4X3_ADD2
-  Contexto: podem existir entidades [ IFCWALL : IFCROOF ] no modelo IFC4X3_ADD2
+Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇÃO SUPERIOR A 8,33% - ABNT NBR 9050. representado por entidade IFC IFCRAMPFLIGHT no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCRAMPFLIGHT no modelo IFC4X3_ADD2
+    Cenarios: Verificar requisitos do indivíduo Req_Uso_Proibido_01 pertencente à classe ontológica Evitar.Uso
+
+      Cenario: verifica preenchimento e o valor da propriedade Slope
+        Dado que esta entidade IFCRAMPFLIGHT tem um conjunto de propriedades PSET_RAMPFLIGHTCOMMON com a propriedade Slope
+        E que o atributo Description de esta entidade IFCRAMPFLIGHT é Rampa acessível
+        Quando o sistema Verificao ÂNGULO DE INCLINAÇÃO a propriedade usada é Slope de esta entidade IFCRAMPFLIGHT
+        Entao a propriedade Slope deve estar preenchida
+        E o valor preenchido éstá expresso como IFCPLANEANGLEMEASURE
+        E deve ser menor ou igual a 8.33%
+
+# --------------------------------------------------------
+Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAIS PROIBIDOS representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_01 pertencente à classe ontológica Evitar.Material
 
       Cenario: verificar material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
-        Dado que esta entidade [ IFCWALL : IFCROOF ] tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
+        Dado que esta entidade IFCWALL tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
+        Entao é material PROIBIDO
+
+# --------------------------------------------------------
+Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAIS PROIBIDOS representado por entidade IFC IFCROOF no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCROOF no modelo IFC4X3_ADD2
+    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_02 pertencente à classe ontológica Evitar.Material
+
+      Cenario: verificar material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
+        Dado que esta entidade IFCROOF tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE CORTA-FOGO - ABNT NBR 14432. representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
-    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_02 pertencente à classe ontológica Evitar.Material
+    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_03 pertencente à classe ontológica Evitar.Material
 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
@@ -472,23 +494,6 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto NÃO USAR PVC COMUM EM REDE DE ÁGUA QUENTE, ONDE SE EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCDISTRIBUTIONSYSTEM no esquema IFC4X3_ADD2
-  Contexto: podem existir entidades IFCDISTRIBUTIONSYSTEM no modelo IFC4X3_ADD2
-    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_03 pertencente à classe ontológica Evitar.Material
-
-      Cenario: verifica preenchimento e o valor da propriedade PredefinedType
-        Dado que esta entidade IFCDISTRIBUTIONSYSTEM tem um conjunto de propriedades PSET_DISTRIBUTIONSYSTEMCOMMON com a propriedade PredefinedType
-        E que o atributo Description de esta entidade IFCDISTRIBUTIONSYSTEM é Tubulação de agua quente
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é PredefinedType de esta entidade IFCDISTRIBUTIONSYSTEM
-        Entao a propriedade PredefinedType deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
-        E não deve ser Tubo_PVC
-
-      Cenario: verificar material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
-        Dado que esta entidade IFCDISTRIBUTIONSYSTEM tem um material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
-        Entao é material PROIBIDO
-
-# --------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR TINTAS A BASE DE CHUMBO DEVIDO À ALTA TOXICIDADE - ABNT NBR 11702. representado por entidade IFC IFCCOVERING no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCCOVERING no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_04 pertencente à classe ontológica Evitar.Material
@@ -498,18 +503,31 @@ Funcionalidade: Verificar objeto NÃO USAR TINTAS A BASE DE CHUMBO DEVIDO À ALT
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇÃO SUPERIOR A 8,33% - ABNT NBR 9050. representado por entidade IFC IFCRAMPFLIGHT no esquema IFC4X3_ADD2
-  Contexto: podem existir entidades IFCRAMPFLIGHT no modelo IFC4X3_ADD2
-    Cenarios: Verificar requisitos do indivíduo Req_Uso_Proibido_03 pertencente à classe ontológica Evitar.Uso
+Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCPIPESEGMENT no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCPIPESEGMENT no modelo IFC4X3_ADD2
+    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_05 pertencente à classe ontológica Evitar.Material
 
-      Cenario: verifica preenchimento e o valor da propriedade Slope
-        Dado que esta entidade IFCRAMPFLIGHT tem um conjunto de propriedades PSET_RAMPFLIGHTCOMMON com a propriedade Slope
-        E que o atributo Description de esta entidade IFCRAMPFLIGHT é Rampa acessível
-        Quando o sistema Verificao ÂNGULO DE INCLINAÇÃO a propriedade usada é Slope de esta entidade IFCRAMPFLIGHT
-        Entao a propriedade Slope deve estar preenchida
-        E o valor preenchido éstá expresso como IFCPLANEANGLEMEASURE
-        E deve ser menor ou igual a 8.33%
+      Cenario: verifica preenchimento e o valor da propriedade Reference
+        Dado que esta entidade IFCPIPESEGMENT tem um conjunto de propriedades PSET_PIPESEGMENTTYPECOMMON com a propriedade Reference
+        E que o atributo Description de esta entidade IFCPIPESEGMENT é Tubulação de AQ
+        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPESEGMENT
+        Entao a propriedade Reference deve estar preenchida
+        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
+
+# --------------------------------------------------------
+Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCPIPEFITTING no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCPIPEFITTING no modelo IFC4X3_ADD2
+    Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_06 pertencente à classe ontológica Evitar.Material
+
+      Cenario: verifica preenchimento e o valor da propriedade Reference
+        Dado que esta entidade IFCPIPEFITTING tem um conjunto de propriedades PSET_PIPEFITTINGTYPECOMMON com a propriedade Reference
+        E que o atributo Description de esta entidade IFCPIPEFITTING é Tubulação de AQ
+        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPEFITTING
+        Entao a propriedade Reference deve estar preenchida
+        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 13:07:13                                                                      
+# Data de criação: 31/12/2026 13:27:29                                                                      
 # ---------------------------------------------------------------------------------------------
