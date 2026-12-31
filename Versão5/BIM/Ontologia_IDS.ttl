@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 31/12/2026 13:07:11"@pt ;
+	  bim:Info "DataHora: 31/12/2026 13:27:27"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: IDS_Interno"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 13:07:11"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 13:27:27"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Ontologia orientativa para a definição de um arquivo de especificação IDS sincronizado com ontologia. Proposta Interna."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ontología de directrices para definir un archivo de especificación IDS sincronizado con la ontología. Propuesta interna."@es ;
 	  bim:Ontologia "Ontologia-Alert: Guideline ontology for defining an IDS specification file synchronized with ontology. Internal proposal."@en ;
@@ -10246,17 +10246,38 @@ bim:Req_de_Proibidos  rdf:type  owl:NamedIndividual , bim:Requisito.Proibido ;
      bim:ids.descrição   "Conteiner de especificações Proibidas" ;
      bim:ids.id   "Req_de_Proibidos"  . 
 
+bim:Req_Uso_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
+     bim:ids.versão   "IFC4X3_ADD2" ;
+     bim:ids.entidade.classe   "IFCRAMPFLIGHT" ;
+     bim:ids.cardinalidade.min   1 ;
+     bim:ids.cardinalidade.max   "unbounded" ;
+     bim:ids.atributo.nome   "Description" ;
+     bim:ids.atributo.valor   "Rampa acessível" ;
+     bim:ids.id   "Req_Uso_Proibido_01" ;
+     bim:ids.nome   "Inclinação inadequada" ;
+     bim:req.instrução   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
+     bim:req.pset   "Pset_RampFlightCommon" ;
+     bim:req.propriedade.nome   "Slope" ;
+     bim:req.propriedade.tipo   "IFCPLANEANGLEMEASURE" ;
+     bim:req.propriedade.valor   "menor ou igual a 8.33%" ;
+     bim:objeto   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
 bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
      bim:ids.descrição   "Não usar amianto ou asbesto pois são materiais proibidos" ;
      bim:ids.versão   "IFC4X3_ADD2" ;
-     bim:ids.entidade.classe   "[ IFCWALL : IFCROOF ]" ;
+     bim:ids.entidade.classe   "IFCWALL" ;
      bim:ids.cardinalidade.min   1 ;
      bim:ids.cardinalidade.max   "unbounded" ;
      bim:ids.atributo.nome   "Description" ;
-     bim:ids.atributo.valor   "Vedações verticais e horizontais" ;
+     bim:ids.atributo.valor   "Vedações verticais" ;
      bim:req.cardinalidade   "prohibited" ;
      bim:req.material   "Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)" ;
      bim:ids.id   "Req_Mat_Proibido_01" ;
@@ -10269,6 +10290,25 @@ bim:Req_Mat_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não usar amianto ou asbesto pois são materiais proibidos" ;
+     bim:ids.versão   "IFC4X3_ADD2" ;
+     bim:ids.entidade.classe   "IFCROOF" ;
+     bim:ids.cardinalidade.min   1 ;
+     bim:ids.cardinalidade.max   "unbounded" ;
+     bim:ids.atributo.nome   "Description" ;
+     bim:ids.atributo.valor   "Telhados" ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:req.material   "Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)" ;
+     bim:ids.id   "Req_Mat_Proibido_02" ;
+     bim:ids.nome   "Material proibido por cancerígeno" ;
+     bim:req.instrução   "Não usar amianto ou asbesto pois são materiais proibidos" ;
+     bim:objeto   "Não usar amianto ou asbesto pois são materiais proibidos" ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
      bim:ids.descrição   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
      bim:ids.versão   "IFC4X3_ADD2" ;
      bim:ids.entidade.classe   "IFCWALL" ;
@@ -10278,7 +10318,7 @@ bim:Req_Mat_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:ids.atributo.valor   "Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*" ;
      bim:req.cardinalidade   "prohibited" ;
      bim:req.material   "Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*" ;
-     bim:ids.id   "Req_Mat_Proibido_02" ;
+     bim:ids.id   "Req_Mat_Proibido_03" ;
      bim:ids.nome   "Material inadequado" ;
      bim:req.instrução   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
      bim:req.pset   "Pset_WallCommon" ;
@@ -10286,30 +10326,6 @@ bim:Req_Mat_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
      bim:req.propriedade.valor   "CT_PAR_TIJ_Vidro" ;
      bim:objeto   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
-     bim:gherkin.ação   "[ advertir : verificar ]"  . 
-
-bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
-     bim:é.pertencente.a   bim:Req_de_Proibidos ;
-     bim:ids.seção.especificação   "especificação" ;
-     bim:método.revit   "IDS_Especificacao" ;
-     bim:ids.descrição   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
-     bim:ids.versão   "IFC4X3_ADD2" ;
-     bim:ids.entidade.classe   "IFCDISTRIBUTIONSYSTEM" ;
-     bim:ids.entidade.tipo   "DOMESTICHOTWATER" ;
-     bim:ids.cardinalidade.min   1 ;
-     bim:ids.cardinalidade.max   "unbounded" ;
-     bim:ids.atributo.nome   "Description" ;
-     bim:ids.atributo.valor   "Tubulação de agua quente" ;
-     bim:req.cardinalidade   "prohibited" ;
-     bim:req.material   "Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*" ;
-     bim:ids.id   "Req_Mat_Proibido_03" ;
-     bim:ids.nome   "Material PVC inadequado" ;
-     bim:req.instrução   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
-     bim:req.pset   "Pset_DistributionSystemCommon" ;
-     bim:req.propriedade.nome   "PredefinedType" ;
-     bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
-     bim:req.propriedade.valor   "Tubo_PVC" ;
-     bim:objeto   "Não usar PVC comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
 bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
@@ -10329,25 +10345,49 @@ bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:objeto   "Não usar tintas a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
-bim:Req_Uso_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+bim:Req_Mat_Proibido_05  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
-     bim:ids.descrição   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
+     bim:ids.descrição   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
      bim:ids.versão   "IFC4X3_ADD2" ;
-     bim:ids.entidade.classe   "IFCRAMPFLIGHT" ;
-     bim:ids.cardinalidade.min   1 ;
-     bim:ids.cardinalidade.max   "unbounded" ;
+     bim:ids.entidade.classe   "IFCPIPESEGMENT" ;
+     bim:ids.parte.de   "IFCRELASSIGNSTOGROUP" ;
+     bim:ids.relativo.de   "IFCDISTRIBUTIONSYSTEM" ;
      bim:ids.atributo.nome   "Description" ;
-     bim:ids.atributo.valor   "Rampa acessível" ;
-     bim:ids.id   "Req_Uso_Proibido_03" ;
-     bim:ids.nome   "Inclinação inadequada" ;
-     bim:req.instrução   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
-     bim:req.pset   "Pset_RampFlightCommon" ;
-     bim:req.propriedade.nome   "Slope" ;
-     bim:req.propriedade.tipo   "IFCPLANEANGLEMEASURE" ;
-     bim:req.propriedade.valor   "menor ou igual a 8.33%" ;
-     bim:objeto   "São proibidas rampas acessíveis com inclinação superior a 8,33% - ABNT NBR 9050." ;
+     bim:ids.atributo.valor   "Tubulação de AQ" ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Mat_Proibido_05" ;
+     bim:ids.nome   "Material PVC inadequado" ;
+     bim:req.instrução   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:req.pset   "Pset_PipeSegmentTypeCommon" ;
+     bim:req.propriedade.nome   "Reference" ;
+     bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
+     bim:req.propriedade.valor   "Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*" ;
+     bim:objeto   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Mat_Proibido_06  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:ids.versão   "IFC4X3_ADD2" ;
+     bim:ids.entidade.classe   "IFCPIPEFITTING" ;
+     bim:ids.entidade.tipo   "DOMESTICHOTWATER" ;
+     bim:ids.parte.de   "IFCRELASSIGNSTOGROUP" ;
+     bim:ids.relativo.de   "IFCDISTRIBUTIONSYSTEM" ;
+     bim:ids.atributo.nome   "Description" ;
+     bim:ids.atributo.valor   "Tubulação de AQ" ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Mat_Proibido_06" ;
+     bim:ids.nome   "Material PVC inadequado" ;
+     bim:req.instrução   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:req.pset   "Pset_PipeFittingTypeCommon" ;
+     bim:req.propriedade.nome   "Reference" ;
+     bim:req.propriedade.tipo   "IFCIDENTIFIER" ;
+     bim:req.propriedade.valor   "Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*" ;
+     bim:objeto   "Não usar PVC comum para água quente. Exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
 #################################################################
@@ -62819,5 +62859,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 31/12/2026 13:07:16
+##  Criada em 31/12/2026 13:27:32
 #################################################################
