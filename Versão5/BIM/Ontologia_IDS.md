@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 11:23:55
+data: 31/12/2026 11:30:42
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 11:23:00"
+          DataHora: "31/12/2026 11:29:41"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -3571,7 +3571,7 @@ Ontologia:
           ids.descrição: "Especificação IDS do projeto CT da UFRJ"
           ids.título: "Arquivo IDS sincronizado com ontologia"
           ids.autor: "jlmenegotto@poli.ufrj.br"
-          ids.versão: "Esp. 1.0"
+          ids.versão: "Esp.1.0"
 
     - Indivíduo:
         nome: Req_de_Ambientes
