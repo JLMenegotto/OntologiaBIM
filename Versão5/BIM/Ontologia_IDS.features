@@ -467,8 +467,8 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser CT_PAR_TIJ_Vidro
 
-      Cenario: verificar material [ TIJOLO DE VIDRO | BLOCO DE VIDRO ]
-        Dado que esta entidade IFCWALL tem um material [ TIJOLO DE VIDRO | BLOCO DE VIDRO ]
+      Cenario: verificar material REGEX .*(TIJOLOS?|BLOCOS?).*VIDRO.*
+        Dado que esta entidade IFCWALL tem um material REGEX .*(TIJOLOS?|BLOCOS?).*VIDRO.*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -484,8 +484,8 @@ Funcionalidade: Verificar objeto NÃO USAR PVC MARROM COMUM EM REDE DE ÁGUA QUE
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser Tubo_PVC
 
-      Cenario: verificar material [ TUBO DE PVC | PVC | TUBOLAÇÃO PVC ]
-        Dado que esta entidade IFCPIPESEGMENT tem um material [ TUBO DE PVC | PVC | TUBOLAÇÃO PVC ]
+      Cenario: verificar material REGEX .*(TUBOS?|TUBULAÇÕES?).*[^A-Z]PVC.*
+        Dado que esta entidade IFCPIPESEGMENT tem um material REGEX .*(TUBOS?|TUBULAÇÕES?).*[^A-Z]PVC.*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -493,8 +493,8 @@ Funcionalidade: Verificar objeto NÃO USAR TINTA A BASE DE CHUMBO DEVIDO À ALTA
   Contexto: podem existir entidades IFCPIPESEGMENT no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_04 pertencente à classe ontológica Evitar.Material
 
-      Cenario: verificar material [ CHUMBO | PB ]
-        Dado que esta entidade IFCPIPESEGMENT tem um material [ CHUMBO | PB ]
+      Cenario: verificar material REGEX .*(CHUMBO|PB).*
+        Dado que esta entidade IFCPIPESEGMENT tem um material REGEX .*(CHUMBO|PB).*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
@@ -574,5 +574,5 @@ Funcionalidade: Verificar objeto É PROIBIDO ABRIR RASGOS HORIZONTAIS EM ALVENAR
         E deve ser True
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 10:35:01                                                                      
+# Data de criação: 31/12/2026 10:48:34                                                                      
 # ---------------------------------------------------------------------------------------------
