@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 31/12/2026 6:16:45"@pt ;
+	  bim:Info "DataHora: 31/12/2026 7:39:10"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -51,7 +51,7 @@
 	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: IDS_Interno"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 6:16:45"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 31/12/2026 7:39:10"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Ontologia orientativa para a definição de um arquivo de especificação IDS sincronizado com ontologia. Proposta Interna."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Ontología de directrices para definir un archivo de especificación IDS sincronizado con la ontología. Propuesta interna."@es ;
 	  bim:Ontologia "Ontologia-Alert: Guideline ontology for defining an IDS specification file synchronized with ontology. Internal proposal."@en ;
@@ -7107,9 +7107,9 @@ bim:Requisito.Proibido rdf:type  owl:Class  ;
 bim:Evitar.Material rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Requisito.Proibido ;
       rdfs:label  "Evitar.Material"@pt ;
-      bim:Definição   "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
-      bim:Definición  "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
-      bim:Definition  "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
+      bim:Definição   "Declara especificações de materiais que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
+      bim:Definición  "Declara especificaciones de materiales que no deben utilizarse en el proyecto. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@es ;
+      bim:Definition  "Declares material specifications that should not be used in the project. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@en ;
       bim:Natureza    "De Especificação"@pt ;
       bim:Espécie     "Requisitos.Proibidos"@pt ;
       bim:Tema        "Evitar Material"@pt ;
@@ -7136,17 +7136,81 @@ bim:Requisito.Proibido rdf:type  owl:Class  ;
       rdfs:label  "Requisito.Proibido"@pt  . 
 
 
+bim:Evitar.Elétrica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Requisito.Proibido ;
+      rdfs:label  "Evitar.Elétrica"@pt ;
+      bim:Definição   "Declara especificações de situações proibidas para instalações de elétrica. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
+      bim:Definición  "Declara especificaciones de situaciones prohibidas para instalaciones eléctricas. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@es ;
+      bim:Definition  "Declares specifications of prohibited situations for electrical installations. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@en ;
+      bim:Natureza    "De Especificação"@pt ;
+      bim:Espécie     "Requisitos.Proibidos"@pt ;
+      bim:Tema        "Evitar Elétrica"@pt ;
+      bim:Disciplina  "Especificação"@pt ;
+      bim:Chave       "Key-IDS-BR-212"@pt  . 
+
+
+bim:Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:De.Especificação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Projeto ;
+      rdfs:label  "De.Especificação"@pt  . 
+
+
+bim:Requisitos.Proibidos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:De.Especificação ;
+      rdfs:label  "Requisitos.Proibidos"@pt  . 
+
+
+bim:Requisito.Proibido rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Requisitos.Proibidos ;
+      rdfs:label  "Requisito.Proibido"@pt  . 
+
+
+bim:Evitar.Hidráulica rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Requisito.Proibido ;
+      rdfs:label  "Evitar.Hidráulica"@pt ;
+      bim:Definição   "Declara especificações de situações proibidas para instalações hidráulicas e esgotos. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
+      bim:Definición  "Declara especificaciones de situaciones prohibidas para instalaciones hidráulicas y de alcantarillado. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@es ;
+      bim:Definition  "Declares specifications of prohibited situations for hydraulic and sewage installations. (cardinal.id.min = '0' ids.cardinalidade.max = '0')"@en ;
+      bim:Natureza    "De Especificação"@pt ;
+      bim:Espécie     "Requisitos.Proibidos"@pt ;
+      bim:Tema        "Evitar Hidráulica"@pt ;
+      bim:Disciplina  "Especificação"@pt ;
+      bim:Chave       "Key-IDS-BR-213"@pt  . 
+
+
+bim:Projeto rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:BIM  . 
+
+
+bim:De.Especificação rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Projeto ;
+      rdfs:label  "De.Especificação"@pt  . 
+
+
+bim:Requisitos.Proibidos rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:De.Especificação ;
+      rdfs:label  "Requisitos.Proibidos"@pt  . 
+
+
+bim:Requisito.Proibido rdf:type  owl:Class  ;
+      rdfs:subClassOf  bim:Requisitos.Proibidos ;
+      rdfs:label  "Requisito.Proibido"@pt  . 
+
+
 bim:Evitar.Uso rdf:type  owl:Class  ;
       rdfs:subClassOf  bim:Requisito.Proibido ;
       rdfs:label  "Evitar.Uso"@pt ;
-      bim:Definição   "Declara especificações de elementos que não devem ser utilizados no projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
-      bim:Definición  "Declara especificaciones de elementos que no deben ser utilizados em el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
-      bim:Definition  "Declare specifications for elements that should not be used in the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
+      bim:Definição   "Declara especificações de situações funcionais ou de uso proibidas para o projeto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@pt ;
+      bim:Definición  "Declara prohibidas las especificaciones de situaciones funcionales o de uso para el proyecto. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@es ;
+      bim:Definition  "Declares specifications of functional or usage situations prohibited for the project. (ids.cardinalidade.min = '0' ids.cardinalidade.max = '0')"@en ;
       bim:Natureza    "De Especificação"@pt ;
       bim:Espécie     "Requisitos.Proibidos"@pt ;
       bim:Tema        "Evitar Uso"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-212"@pt  . 
+      bim:Chave       "Key-IDS-BR-214"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7178,7 +7242,7 @@ bim:BR.Anexo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Anexo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-213"@pt  . 
+      bim:Chave       "Key-IDS-BR-215"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7210,7 +7274,7 @@ bim:BR.Aplicar rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Aplicar"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-214"@pt  . 
+      bim:Chave       "Key-IDS-BR-216"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7242,7 +7306,7 @@ bim:BR.Ativo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Ativo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-215"@pt  . 
+      bim:Chave       "Key-IDS-BR-217"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7274,7 +7338,7 @@ bim:BR.Código rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Código"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-216"@pt  . 
+      bim:Chave       "Key-IDS-BR-218"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7306,7 +7370,7 @@ bim:BR.Edital rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Edital"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-217"@pt  . 
+      bim:Chave       "Key-IDS-BR-219"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7338,7 +7402,7 @@ bim:BR.Fase rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Fase"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-218"@pt ;
+      bim:Chave       "Key-IDS-BR-220"@pt ;
       bim:ABNT        "[ 1F ]"    . 
 
 
@@ -7371,7 +7435,7 @@ bim:BR.Glossário rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Glossário"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-219"@pt  . 
+      bim:Chave       "Key-IDS-BR-221"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7403,7 +7467,7 @@ bim:BR.Grupo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Grupo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-220"@pt  . 
+      bim:Chave       "Key-IDS-BR-222"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7435,7 +7499,7 @@ bim:BR.ID rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR ID"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-221"@pt  . 
+      bim:Chave       "Key-IDS-BR-223"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7467,7 +7531,7 @@ bim:BR.Modificador rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Modificador"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-222"@pt  . 
+      bim:Chave       "Key-IDS-BR-224"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7499,7 +7563,7 @@ bim:BR.Nacional rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Nacional"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-223"@pt  . 
+      bim:Chave       "Key-IDS-BR-225"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7531,7 +7595,7 @@ bim:BR.Objeto rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Objeto"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-224"@pt  . 
+      bim:Chave       "Key-IDS-BR-226"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7563,7 +7627,7 @@ bim:BR.Parâmetro.Atribuído rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Parâmetro Atribuído"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-225"@pt  . 
+      bim:Chave       "Key-IDS-BR-227"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7595,7 +7659,7 @@ bim:BR.Propriedade rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Propriedade"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-226"@pt  . 
+      bim:Chave       "Key-IDS-BR-228"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7627,7 +7691,7 @@ bim:BR.Regime rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Regime"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-227"@pt  . 
+      bim:Chave       "Key-IDS-BR-229"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7659,7 +7723,7 @@ bim:BR.Requer rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Requer"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-228"@pt  . 
+      bim:Chave       "Key-IDS-BR-230"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7691,7 +7755,7 @@ bim:BR.Transição rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Transição"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-229"@pt  . 
+      bim:Chave       "Key-IDS-BR-231"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7723,7 +7787,7 @@ bim:BR.Tratamento rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Tratamento"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-230"@pt  . 
+      bim:Chave       "Key-IDS-BR-232"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7755,7 +7819,7 @@ bim:BR.Uso rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Uso"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-231"@pt  . 
+      bim:Chave       "Key-IDS-BR-233"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7787,7 +7851,7 @@ bim:BR.Predial rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Predial"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-232"@pt  . 
+      bim:Chave       "Key-IDS-BR-234"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7819,7 +7883,7 @@ bim:BR.Espacial rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Espacial"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-233"@pt  . 
+      bim:Chave       "Key-IDS-BR-235"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7851,7 +7915,7 @@ bim:BR.Terreno rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Terreno"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-234"@pt  . 
+      bim:Chave       "Key-IDS-BR-236"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7883,7 +7947,7 @@ bim:BR.Geo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Geo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-235"@pt  . 
+      bim:Chave       "Key-IDS-BR-237"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7915,7 +7979,7 @@ bim:BR.Projetual rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Projetual"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-236"@pt  . 
+      bim:Chave       "Key-IDS-BR-238"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7947,7 +8011,7 @@ bim:BR.Luminotécnica rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Luminotécnica"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-237"@pt  . 
+      bim:Chave       "Key-IDS-BR-239"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -7979,7 +8043,7 @@ bim:BR.Incêndio rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Incêndio"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-238"@pt  . 
+      bim:Chave       "Key-IDS-BR-240"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8011,7 +8075,7 @@ bim:BR.Prot.Atmosférica rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Prot Atmosférica"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-239"@pt  . 
+      bim:Chave       "Key-IDS-BR-241"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8043,7 +8107,7 @@ bim:BR.Arquitetura rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Arquitetura"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-240"@pt  . 
+      bim:Chave       "Key-IDS-BR-242"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8075,7 +8139,7 @@ bim:BR.Estrutura rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Estrutura"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-241"@pt  . 
+      bim:Chave       "Key-IDS-BR-243"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8107,7 +8171,7 @@ bim:BR.Instalação rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR Instalação"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-242"@pt  . 
+      bim:Chave       "Key-IDS-BR-244"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8139,7 +8203,7 @@ bim:BR.A.Acabamento rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Acabamento"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-243"@pt  . 
+      bim:Chave       "Key-IDS-BR-245"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8171,7 +8235,7 @@ bim:BR.A.Acabamento.de.Piso rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Acabamento de Piso"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-244"@pt  . 
+      bim:Chave       "Key-IDS-BR-246"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8203,7 +8267,7 @@ bim:BR.A.Ambiente rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Ambiente"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-245"@pt  . 
+      bim:Chave       "Key-IDS-BR-247"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8235,7 +8299,7 @@ bim:BR.A.Cobertura rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Cobertura"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-246"@pt  . 
+      bim:Chave       "Key-IDS-BR-248"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8267,7 +8331,7 @@ bim:BR.A.Prédio rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Prédio"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-247"@pt  . 
+      bim:Chave       "Key-IDS-BR-249"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8299,7 +8363,7 @@ bim:BR.A.Prédio.Pavimento rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Prédio Pavimento"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-248"@pt  . 
+      bim:Chave       "Key-IDS-BR-250"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8331,7 +8395,7 @@ bim:BR.A.Escada rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Escada"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-249"@pt  . 
+      bim:Chave       "Key-IDS-BR-251"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8363,7 +8427,7 @@ bim:BR.A.Forro rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Forro"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-250"@pt  . 
+      bim:Chave       "Key-IDS-BR-252"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8395,7 +8459,7 @@ bim:BR.A.Guarda.Corpo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Guarda Corpo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-251"@pt  . 
+      bim:Chave       "Key-IDS-BR-253"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8427,7 +8491,7 @@ bim:BR.A.Janela rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Janela"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-252"@pt  . 
+      bim:Chave       "Key-IDS-BR-254"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8459,7 +8523,7 @@ bim:BR.A.Parede rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Parede"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-253"@pt  . 
+      bim:Chave       "Key-IDS-BR-255"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8491,7 +8555,7 @@ bim:BR.A.Porta rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Porta"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-254"@pt  . 
+      bim:Chave       "Key-IDS-BR-256"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8523,7 +8587,7 @@ bim:BR.A.Projeto rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Projeto"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-255"@pt  . 
+      bim:Chave       "Key-IDS-BR-257"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8555,7 +8619,7 @@ bim:BR.A.Rampa rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Rampa"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-256"@pt  . 
+      bim:Chave       "Key-IDS-BR-258"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8587,7 +8651,7 @@ bim:BR.A.Terreno rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A Terreno"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-257"@pt  . 
+      bim:Chave       "Key-IDS-BR-259"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8619,7 +8683,7 @@ bim:BR.A.GIS rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR A GIS"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-258"@pt  . 
+      bim:Chave       "Key-IDS-BR-260"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8651,7 +8715,7 @@ bim:BR.E.Armadura rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Armadura"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-259"@pt  . 
+      bim:Chave       "Key-IDS-BR-261"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8683,7 +8747,7 @@ bim:BR.E.Estaca rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Estaca"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-260"@pt  . 
+      bim:Chave       "Key-IDS-BR-262"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8715,7 +8779,7 @@ bim:BR.E.Fundação rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Fundação"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-261"@pt  . 
+      bim:Chave       "Key-IDS-BR-263"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8747,7 +8811,7 @@ bim:BR.E.Laje rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Laje"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-262"@pt  . 
+      bim:Chave       "Key-IDS-BR-264"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8779,7 +8843,7 @@ bim:BR.E.Parede rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Parede"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-263"@pt  . 
+      bim:Chave       "Key-IDS-BR-265"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8811,7 +8875,7 @@ bim:BR.E.Pilar rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Pilar"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-264"@pt  . 
+      bim:Chave       "Key-IDS-BR-266"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8843,7 +8907,7 @@ bim:BR.E.Viga rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR E Viga"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-265"@pt  . 
+      bim:Chave       "Key-IDS-BR-267"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8875,7 +8939,7 @@ bim:BR.I.Avac.Duto rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Avac Duto"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-266"@pt  . 
+      bim:Chave       "Key-IDS-BR-268"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8907,7 +8971,7 @@ bim:BR.I.Avac.Equipamento rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Avac Equipamento"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-267"@pt  . 
+      bim:Chave       "Key-IDS-BR-269"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8939,7 +9003,7 @@ bim:BR.I.Avac.Terminal rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Avac Terminal"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-268"@pt  . 
+      bim:Chave       "Key-IDS-BR-270"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -8971,7 +9035,7 @@ bim:BR.I.Elétrica.Circuito rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Circuito"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-269"@pt  . 
+      bim:Chave       "Key-IDS-BR-271"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9003,7 +9067,7 @@ bim:BR.I.Elétrica.Disjuntor rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Disjuntor"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-270"@pt  . 
+      bim:Chave       "Key-IDS-BR-272"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9035,7 +9099,7 @@ bim:BR.I.Elétrica.Eletroduto rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Eletroduto"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-271"@pt  . 
+      bim:Chave       "Key-IDS-BR-273"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9067,7 +9131,7 @@ bim:BR.I.Elétrica.Interruptor rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Interruptor"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-272"@pt  . 
+      bim:Chave       "Key-IDS-BR-274"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9099,7 +9163,7 @@ bim:BR.I.Elétrica.Quadro rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Quadro"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-273"@pt  . 
+      bim:Chave       "Key-IDS-BR-275"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9131,7 +9195,7 @@ bim:BR.I.Elétrica.SPDA rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica SPDA"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-274"@pt  . 
+      bim:Chave       "Key-IDS-BR-276"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9163,7 +9227,7 @@ bim:BR.I.Elétrica.Tomada rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Elétrica Tomada"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-275"@pt  . 
+      bim:Chave       "Key-IDS-BR-277"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9195,7 +9259,7 @@ bim:BR.I.Esgoto.Caixa rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Esgoto Caixa"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-276"@pt  . 
+      bim:Chave       "Key-IDS-BR-278"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9227,7 +9291,7 @@ bim:BR.I.Equipamento.Sanitário rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Equipamento Sanitário"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-277"@pt  . 
+      bim:Chave       "Key-IDS-BR-279"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9259,7 +9323,7 @@ bim:BR.I.Luminotécnica rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Luminotécnica"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-278"@pt  . 
+      bim:Chave       "Key-IDS-BR-280"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9291,7 +9355,7 @@ bim:BR.I.Tubulação.Conexão rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Tubulação Conexão"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-279"@pt  . 
+      bim:Chave       "Key-IDS-BR-281"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9323,7 +9387,7 @@ bim:BR.I.Tubulação.Válvula rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Tubulação Válvula"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-280"@pt  . 
+      bim:Chave       "Key-IDS-BR-282"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9355,7 +9419,7 @@ bim:BR.I.Tubulação.Reservatório rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Tubulação Reservatório"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-281"@pt  . 
+      bim:Chave       "Key-IDS-BR-283"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9387,7 +9451,7 @@ bim:BR.I.Tubulação.Tubo rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Tubulação Tubo"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-282"@pt  . 
+      bim:Chave       "Key-IDS-BR-284"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9419,7 +9483,7 @@ bim:BR.I.Incêndio.Combate rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Incêndio Combate"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-283"@pt  . 
+      bim:Chave       "Key-IDS-BR-285"@pt  . 
 
 
 bim:Projeto rdf:type  owl:Class  ;
@@ -9451,7 +9515,7 @@ bim:BR.I.Incêndio.Detector rdf:type  owl:Class  ;
       bim:Espécie     "Requisitos.BR"@pt ;
       bim:Tema        "BR I Incêndio Detector"@pt ;
       bim:Disciplina  "Especificação"@pt ;
-      bim:Chave       "Key-IDS-BR-284"@pt  . 
+      bim:Chave       "Key-IDS-BR-286"@pt  . 
 
 
 bim:Conceitos rdf:type  owl:Class  ;
@@ -10186,9 +10250,11 @@ bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:é.pertencente.a   bim:Req_de_Proibidos ;
      bim:ids.seção.especificação   "especificação" ;
      bim:método.revit   "IDS_Especificacao" ;
-     bim:ids.descrição   "materiais proibidos" ;
+     bim:ids.descrição   "Não usar material proibido" ;
      bim:ids.versão   "IFC4x3_ADD2" ;
      bim:ids.entidade.classe   "IFCMATERIAL" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
      bim:ids.atributo.nome   "Name" ;
      bim:ids.atributo.valor   "[ Amianto | amianto | Asbesto | asbesto ]" ;
      bim:req.atributo.nome   "Name" ;
@@ -10196,9 +10262,256 @@ bim:Req_Mat_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
      bim:req.cardinalidade   "prohibited" ;
      bim:ids.id   "Req_Mat_Proibido_01" ;
      bim:ids.nome   "[ Amianto | amianto | Asbesto | asbesto ]" ;
-     bim:req.instrução   "materiais proibidos" ;
+     bim:req.instrução   "Não usar material proibido" ;
      bim:req.material   "Proibido" ;
-     bim:objeto   "materiais proibidos" ;
+     bim:objeto   "Não usar material proibido" ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Mat_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCWALL" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Mat_Proibido_02" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
+     bim:req.material   "Proibido" ;
+     bim:objeto   "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Mat_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCMATERIAL" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Mat_Proibido_03" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:req.material   "Proibido" ;
+     bim:objeto   "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Mat_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Material ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCMATERIAL" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Mat_Proibido_04" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:req.material   "Proibido" ;
+     bim:objeto   "Não usar tinta a base de chumbo devido à alta toxicidade - ABNT NBR 11702." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Ele_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Elétrica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Ele_Proibido_01" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc." ;
+     bim:objeto   "Não conectar fio terra ao neutro ou às carcaças de quadros elétricos e tubulações, etc." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Ele_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Elétrica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Ele_Proibido_02" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro." ;
+     bim:objeto   "Não instalar tomadas ou interruptores dentro dos volumes de segurança de banheiras e boxes de chuveiro." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Ele_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Elétrica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "Não fazer emendas soltas dentro de eletrodutos." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Ele_Proibido_03" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "Não fazer emendas soltas dentro de eletrodutos." ;
+     bim:objeto   "Não fazer emendas soltas dentro de eletrodutos." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Ele_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Elétrica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Ele_Proibido_04" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas." ;
+     bim:objeto   "É proibida a ausência de disjuntor de diferencial desidual (DR) de alta sensibilidade em circuitos que alimentam áreas molhadas." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Hid_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Hidráulica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Hid_Proibido_01" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527." ;
+     bim:objeto   "É proibida a interligação de água potável com água de chuva ou servida (Conexão Cruzada)  - ABNT NBR 5626 e ABNT NBR 15527." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Hid_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Hidráulica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDISTRIBUTIONELEMENT" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Hid_Proibido_02" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844." ;
+     bim:objeto   "É proibido despejar água de chuva na rede de esgoto - ABNT NBR 8160 e ABNT NBR 10844." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Hid_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Hidráulica ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCBOILER" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Hid_Proibido_03" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103." ;
+     bim:objeto   "É proibido instalar aquecedor a gás em banheiros ou ambientes fechados - ABNT NBR 13103." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Uso_Proibido_01  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCSTAIR" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Uso_Proibido_01" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077." ;
+     bim:objeto   "É proibido o projeto de escadas em leque ou helicoidais em saídas de emergência - ABNT NBR 9077." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Uso_Proibido_02  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCDOOR" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Uso_Proibido_02" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077." ;
+     bim:objeto   "É proibido usar portas giratórias ou de correr como saídas de emergência. A ABNT NBR 9077." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Uso_Proibido_03  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCRAMP" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Uso_Proibido_03" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade." ;
+     bim:objeto   "É proibido o projeto de rampas com inclinação superior a 8,33%. - ABNT NBR 9050 rampas de acessibilidade." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Uso_Proibido_04  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual." ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCFLOOR" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Uso_Proibido_04" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual." ;
+     bim:objeto   "É proibido usar piso tátil direcional ou de alerta em cor semelhante ao piso adjacente. A ABNT NBR 9050, deve haver contraste visual." ;
+     bim:gherkin.ação   "[ advertir : verificar ]"  . 
+
+bim:Req_Uso_Proibido_05  rdf:type  owl:NamedIndividual , bim:Evitar.Uso ;
+     bim:é.pertencente.a   bim:Req_de_Proibidos ;
+     bim:ids.seção.especificação   "especificação" ;
+     bim:método.revit   "IDS_Especificacao" ;
+     bim:ids.descrição   "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868" ;
+     bim:ids.versão   "IFC4x3_ADD2" ;
+     bim:ids.entidade.classe   "IFCWALL" ;
+     bim:ids.cardinalidade.min   0 ;
+     bim:ids.cardinalidade.max   0 ;
+     bim:req.cardinalidade   "prohibited" ;
+     bim:ids.id   "Req_Uso_Proibido_05" ;
+     bim:ids.nome   "null" ;
+     bim:req.instrução   "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868" ;
+     bim:req.pset   "Pset_WallCommon" ;
+     bim:req.propriedade.nome   "LoadBearing" ;
+     bim:req.propriedade.tipo   "IFCBOOLEAN" ;
+     bim:req.propriedade.valor   "True" ;
+     bim:objeto   "É proibido abrir rasgos horizontais em alvenaria estrutural - ABNT NBR 16868" ;
      bim:gherkin.ação   "[ advertir : verificar ]"  . 
 
 #################################################################
@@ -34972,11 +35285,77 @@ bim:p.instalar   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:BIMProp ; . 
 
 
+bim:é.com.extravasor   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.instalar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a instalar: é.com.extravasor" ; 
+                    bim:Chave               "d.instalar.105" ; 
+                    bim:Ação                "Ação de instalar" ; 
+                    bim:Definição           "Declara que deve ser instalado com ponto extravasor (ladrão) para permitir o escoamento do excesso de água quando o nível ultrapassa o limite máximo previsto, evitando o transbordamento descontrolado."@pt ; 
+                    bim:Definición          "Declara que debe instalarse con un punto de desbordamiento (ladrón) para permitir que el exceso de agua drene cuando el nivel supere el límite máximo establecido, evitando así desbordamientos descontrolados."@es ; bim:Definition          "Declare that it must be installed with an overflow point (thief) to allow excess water to drain when the level exceeds the maximum limit set, preventing uncontrolled overflow."@en ; 
+                    bim:CatRevit            "[ OST_PipeSegments : OST_PipeFitting : OST_FlexPipeCurves : OST_PlaceHolderPipes ]" ; 
+                    bim:ClasseIfc           "[ IfcPipeSegment : IfcPipeFitting ]" ; 
+                    owl:equivalentProperty  bim:é.com.ladrão ; . 
+
+
+bim:d.instalar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:com.extravasor   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.instalar ; 
+                    rdfs:range              xsd:boolean ; 
+                    rdfs:label              "Dado para instalar: com.extravasor -- Formatado como (xsd:boolean)" ; 
+                    bim:Chave               "d.instalar.105" ; 
+                    bim:Ação                "Ação de instalar" ; 
+                    bim:Definição           "Declara que deve ser instalado com ponto extravasor (ladrão) para permitir o escoamento do excesso de água quando o nível ultrapassa o limite máximo previsto, evitando o transbordamento descontrolado."@pt ; 
+                    bim:Definición          "Declara que debe instalarse con un punto de desbordamiento (ladrón) para permitir que el exceso de agua drene cuando el nivel supere el límite máximo establecido, evitando así desbordamientos descontrolados."@es ; bim:Definition          "Declare that it must be installed with an overflow point (thief) to allow excess water to drain when the level exceeds the maximum limit set, preventing uncontrolled overflow."@en ; 
+                    bim:CatRevit            "[ OST_PipeSegments : OST_PipeFitting : OST_FlexPipeCurves : OST_PlaceHolderPipes ]" ; 
+                    bim:ClasseIfc           "[ IfcPipeSegment : IfcPipeFitting ]" ; . 
+
+
+bim:p.instalar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
+bim:é.com.ladrão   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:p.instalar ; 
+                    rdfs:domain             bim:BIM ; 
+                    rdfs:label              "Propriedade destinada a instalar: é.com.ladrão" ; 
+                    bim:Chave               "d.instalar.110" ; 
+                    bim:Ação                "Ação de instalar" ; 
+                    bim:Definição           "Declara que deve ser instalado com ponto extravasor (ladrão) para permitir o escoamento do excesso de água quando o nível ultrapassa o limite máximo previsto, evitando o transbordamento descontrolado."@pt ; 
+                    bim:Definición          "Declara que debe instalarse con un punto de desbordamiento (ladrón) para permitir que el exceso de agua drene cuando el nivel supere el límite máximo establecido, evitando así desbordamientos descontrolados."@es ; bim:Definition          "Declare that it must be installed with an overflow point (thief) to allow excess water to drain when the level exceeds the maximum limit set, preventing uncontrolled overflow."@en ; 
+                    bim:CatRevit            "[ OST_PipeSegments : OST_PipeFitting : OST_FlexPipeCurves : OST_PlaceHolderPipes ]" ; 
+                    bim:ClasseIfc           "[ IfcPipeSegment : IfcPipeFitting ]" ; 
+                    owl:equivalentProperty  bim:é.com.extravasor ; . 
+
+
+bim:d.instalar   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:BIMData ; . 
+
+
+bim:com.ladrão   rdf:type  owl:DatatypeProperty ; 
+                    rdfs:subPropertyOf      bim:d.instalar ; 
+                    rdfs:range              xsd:boolean ; 
+                    rdfs:label              "Dado para instalar: com.ladrão -- Formatado como (xsd:boolean)" ; 
+                    bim:Chave               "d.instalar.110" ; 
+                    bim:Ação                "Ação de instalar" ; 
+                    bim:Definição           "Declara que deve ser instalado com ponto extravasor (ladrão) para permitir o escoamento do excesso de água quando o nível ultrapassa o limite máximo previsto, evitando o transbordamento descontrolado."@pt ; 
+                    bim:Definición          "Declara que debe instalarse con un punto de desbordamiento (ladrón) para permitir que el exceso de agua drene cuando el nivel supere el límite máximo establecido, evitando así desbordamientos descontrolados."@es ; bim:Definition          "Declare that it must be installed with an overflow point (thief) to allow excess water to drain when the level exceeds the maximum limit set, preventing uncontrolled overflow."@en ; 
+                    bim:CatRevit            "[ OST_PipeSegments : OST_PipeFitting : OST_FlexPipeCurves : OST_PlaceHolderPipes ]" ; 
+                    bim:ClasseIfc           "[ IfcPipeSegment : IfcPipeFitting ]" ; . 
+
+
+bim:p.instalar   rdf:type  owl:ObjectProperty ; 
+                    rdfs:subPropertyOf      bim:BIMProp ; . 
+
+
 bim:é.instalação.essencial   rdf:type  owl:ObjectProperty ; 
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.essencial" ; 
-                    bim:Chave               "d.instalar.111" ; 
+                    bim:Chave               "d.instalar.113" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é essencial para realizar as funções projetadas. "@pt ; 
                     bim:Definición          "Declara que el elemento es esencial para realizar las funciones diseñadas."@es ; bim:Definition          "Declare that the element is essential to perform the designed functions."@en ; 
@@ -34991,7 +35370,7 @@ bim:instalação.essencial   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.essencial -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.111" ; 
+                    bim:Chave               "d.instalar.113" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é essencial para realizar as funções projetadas. "@pt ; 
                     bim:Definición          "Declara que el elemento es esencial para realizar las funciones diseñadas."@es ; bim:Definition          "Declare that the element is essential to perform the designed functions."@en ; . 
@@ -35005,7 +35384,7 @@ bim:é.instalação.lenta   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.lenta" ; 
-                    bim:Chave               "d.instalar.113" ; 
+                    bim:Chave               "d.instalar.115" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação demorada ou precisa tempo de cura ou secagem. "@pt ; 
                     bim:Definición          "Declara que el elemento requiere mucho tiempo para instalarse o necesita tiempo de curado o secado."@es ; bim:Definition          "Declare that the element is time-consuming to install or needs curing or drying time."@en ; 
@@ -35020,7 +35399,7 @@ bim:instalação.lenta   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.lenta -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.113" ; 
+                    bim:Chave               "d.instalar.115" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação demorada ou precisa tempo de cura ou secagem. "@pt ; 
                     bim:Definición          "Declara que el elemento requiere mucho tiempo para instalarse o necesita tiempo de curado o secado."@es ; bim:Definition          "Declare that the element is time-consuming to install or needs curing or drying time."@en ; . 
@@ -35034,7 +35413,7 @@ bim:é.instalação.leve   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.leve" ; 
-                    bim:Chave               "d.instalar.114" ; 
+                    bim:Chave               "d.instalar.116" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é leve e manipulável por uma pessoa. "@pt ; 
                     bim:Definición          "Declara que el elemento es ligero y manipulable por una persona."@es ; bim:Definition          "Declare that the element is light and manipulable by a person."@en ; 
@@ -35049,7 +35428,7 @@ bim:instalação.leve   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.leve -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.114" ; 
+                    bim:Chave               "d.instalar.116" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é leve e manipulável por uma pessoa. "@pt ; 
                     bim:Definición          "Declara que el elemento es ligero y manipulable por una persona."@es ; bim:Definition          "Declare that the element is light and manipulable by a person."@en ; . 
@@ -35063,7 +35442,7 @@ bim:é.instalação.obrigatória   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.obrigatória" ; 
-                    bim:Chave               "d.instalar.116" ; 
+                    bim:Chave               "d.instalar.118" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação obrigatória para realizar as funções projetadas. "@pt ; 
                     bim:Definición          "Declara que el elemento es esencial para realizar las funciones diseñadas."@es ; bim:Definition          "Declare that the element is essential to perform the designed functions."@en ; 
@@ -35078,7 +35457,7 @@ bim:instalação.obrigatória   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.obrigatória -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.116" ; 
+                    bim:Chave               "d.instalar.118" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação obrigatória para realizar as funções projetadas. "@pt ; 
                     bim:Definición          "Declara que el elemento es esencial para realizar las funciones diseñadas."@es ; bim:Definition          "Declare that the element is essential to perform the designed functions."@en ; . 
@@ -35092,7 +35471,7 @@ bim:é.instalação.oculta   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.oculta" ; 
-                    bim:Chave               "d.instalar.117" ; 
+                    bim:Chave               "d.instalar.119" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que deve ser instalado para ficar oculta. "@pt ; 
                     bim:Definición          "Declara que debe instalarse oculta."@es ; bim:Definition          "Declare that it must be installed hidden."@en ; 
@@ -35107,7 +35486,7 @@ bim:instalação.oculta   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.oculta -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.117" ; 
+                    bim:Chave               "d.instalar.119" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que deve ser instalado para ficar oculta. "@pt ; 
                     bim:Definición          "Declara que debe instalarse oculta."@es ; bim:Definition          "Declare that it must be installed hidden."@en ; . 
@@ -35121,7 +35500,7 @@ bim:é.instalação.oculto   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.oculto" ; 
-                    bim:Chave               "d.instalar.118" ; 
+                    bim:Chave               "d.instalar.120" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que deve ser instalado para ficar oculto. "@pt ; 
                     bim:Definición          "Declara que debe instalarse oculto."@es ; bim:Definition          "Declare that it must be installed hidden."@en ; 
@@ -35136,7 +35515,7 @@ bim:instalação.oculto   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.oculto -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.118" ; 
+                    bim:Chave               "d.instalar.120" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que deve ser instalado para ficar oculto. "@pt ; 
                     bim:Definición          "Declara que debe instalarse oculto."@es ; bim:Definition          "Declare that it must be installed hidden."@en ; . 
@@ -35150,7 +35529,7 @@ bim:é.instalação.pendurada   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.pendurada" ; 
-                    bim:Chave               "d.instalar.120" ; 
+                    bim:Chave               "d.instalar.122" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que a instalação deve ser pendurada, precisando de escadas ou andaimes. "@pt ; 
                     bim:Definición          "Declara que la instalación debe ser colgada, lo que requiere escaleras o andamios."@es ; bim:Definition          "Declare that the facility must be hung, necessitating ladders or scaffolding."@en ; 
@@ -35165,7 +35544,7 @@ bim:instalação.pendurada   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.pendurada -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.120" ; 
+                    bim:Chave               "d.instalar.122" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que a instalação deve ser pendurada, precisando de escadas ou andaimes. "@pt ; 
                     bim:Definición          "Declara que la instalación debe ser colgada, lo que requiere escaleras o andamios."@es ; bim:Definition          "Declare that the facility must be hung, necessitating ladders or scaffolding."@en ; . 
@@ -35179,7 +35558,7 @@ bim:é.instalação.pendurado   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.pendurado" ; 
-                    bim:Chave               "d.instalar.121" ; 
+                    bim:Chave               "d.instalar.123" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que a instalação deve ser pendurado, precisando de escadas ou andaimes. "@pt ; 
                     bim:Definición          "Declara que la instalación debe estar colgando, necesitando escaleras o andamios."@es ; bim:Definition          "Declare that the facility must be hanging, needing ladders or scaffolding."@en ; 
@@ -35194,7 +35573,7 @@ bim:instalação.pendurado   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.pendurado -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.121" ; 
+                    bim:Chave               "d.instalar.123" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que a instalação deve ser pendurado, precisando de escadas ou andaimes. "@pt ; 
                     bim:Definición          "Declara que la instalación debe estar colgando, necesitando escaleras o andamios."@es ; bim:Definition          "Declare that the facility must be hanging, needing ladders or scaffolding."@en ; . 
@@ -35208,7 +35587,7 @@ bim:é.instalação.pesada   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.pesada" ; 
-                    bim:Chave               "d.instalar.122" ; 
+                    bim:Chave               "d.instalar.124" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é pesado e manipulável por uma equipe de pessoas e equipamento de elevação."@pt ; 
                     bim:Definición          "Declara que el elemento es pesado y manipulable por un equipo de personas y equipos de levantamiento."@es ; bim:Definition          "Declare that the element is heavy and manipulable by a team of people and lifting equipment."@en ; 
@@ -35223,7 +35602,7 @@ bim:instalação.pesada   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.pesada -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.122" ; 
+                    bim:Chave               "d.instalar.124" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é pesado e manipulável por uma equipe de pessoas e equipamento de elevação."@pt ; 
                     bim:Definición          "Declara que el elemento es pesado y manipulable por un equipo de personas y equipos de levantamiento."@es ; bim:Definition          "Declare that the element is heavy and manipulable by a team of people and lifting equipment."@en ; . 
@@ -35237,7 +35616,7 @@ bim:é.instalação.rápida   rdf:type  owl:ObjectProperty ;
                     rdfs:subPropertyOf      bim:p.instalar ; 
                     rdfs:domain             bim:BIM ; 
                     rdfs:label              "Propriedade destinada a instalar: é.instalação.rápida" ; 
-                    bim:Chave               "d.instalar.126" ; 
+                    bim:Chave               "d.instalar.128" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação rápida e simples. "@pt ; 
                     bim:Definición          "Declara que el elemento es rápido y fácil de instalar."@es ; bim:Definition          "Declare that the element is quick and easy to install."@en ; 
@@ -35252,7 +35631,7 @@ bim:instalação.rápida   rdf:type  owl:DatatypeProperty ;
                     rdfs:subPropertyOf      bim:d.instalar ; 
                     rdfs:range              xsd:boolean ; 
                     rdfs:label              "Dado para instalar: instalação.rápida -- Formatado como (xsd:boolean)" ; 
-                    bim:Chave               "d.instalar.126" ; 
+                    bim:Chave               "d.instalar.128" ; 
                     bim:Ação                "Ação de instalar" ; 
                     bim:Definição           "Declara que o elemento é de instalação rápida e simples. "@pt ; 
                     bim:Definición          "Declara que el elemento es rápido y fácil de instalar."@es ; bim:Definition          "Declare that the element is quick and easy to install."@en ; . 
@@ -62604,5 +62983,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia IDS
-##  Criada em 31/12/2026 6:16:50
+##  Criada em 31/12/2026 7:39:14
 #################################################################
