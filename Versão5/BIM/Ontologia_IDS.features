@@ -446,7 +446,7 @@ Funcionalidade: Verificar objeto ALVENARIAS ESTRUTURAIS representado por entidad
         E deve ser True
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto NÃO USAR MATERIAL PROIBIDO representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
+Funcionalidade: Verificar objeto NÃO USAR ASBESTOS POIS É MATERIAL PROIBIDO representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_01 pertencente à classe ontológica Evitar.Material
 
@@ -461,12 +461,12 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
 
       Cenario: verificar a classificação do objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE CORTA-FOGO - ABNT NBR 14432.
         Quando o sistema revisa uma entidade IFCWALL
-        Dado que o atributo Name de esta entidade IFCWALL é [ Tijolo de vidro | Bloco de vidro ]
+        Dado que o atributo Name de esta entidade IFCWALL é Parede corta fogo
         Entao esta entidade IFCWALL deve ser classificada pelo sistema NBR-15965-3E com o código 3E.62
 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
-        E que o atributo Name de esta entidade IFCWALL é [ Tijolo de vidro | Bloco de vidro ]
+        E que o atributo Name de esta entidade IFCWALL é Parede corta fogo
         Quando o sistema VERIFICAR A ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
         E o valor preenchido deve estar expresso como IFCIDENTIFIER
@@ -483,12 +483,12 @@ Funcionalidade: Verificar objeto NÃO USAR PVC MARROM COMUM EM REDE DE ÁGUA QUE
 
       Cenario: verificar a classificação do objeto NÃO USAR PVC MARROM COMUM EM REDE DE ÁGUA QUENTE, ONDE SE EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626.
         Quando o sistema revisa uma entidade IFCPIPESEGMENT
-        Dado que o atributo Name de esta entidade IFCPIPESEGMENT é [ Tubo de PVC | PVC ]
+        Dado que o atributo Name de esta entidade IFCPIPESEGMENT é Tubo PVC de agua quente
         Entao esta entidade IFCPIPESEGMENT deve ser classificada pelo sistema NBR-15965-3E com o código 3E.52.04
 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCPIPESEGMENT tem um conjunto de propriedades PSET_PIPESEGMENTTYPECOMMON com a propriedade Reference
-        E que o atributo Name de esta entidade IFCPIPESEGMENT é [ Tubo de PVC | PVC ]
+        E que o atributo Name de esta entidade IFCPIPESEGMENT é Tubo PVC de agua quente
         Quando o sistema VERIFICAR A ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPESEGMENT
         Entao a propriedade Reference deve estar preenchida
         E o valor preenchido deve estar expresso como IFCIDENTIFIER
@@ -505,7 +505,7 @@ Funcionalidade: Verificar objeto NÃO USAR TINTA A BASE DE CHUMBO DEVIDO À ALTA
 
       Cenario: verificar a classificação do objeto NÃO USAR TINTA A BASE DE CHUMBO DEVIDO À ALTA TOXICIDADE - ABNT NBR 11702.
         Quando o sistema revisa uma entidade IFCMATERIAL
-        Dado que o atributo Name de esta entidade IFCMATERIAL é Regex chumbo.*
+        Dado que o atributo Name de esta entidade IFCMATERIAL é Material com chumbo
         Entao esta entidade IFCMATERIAL deve ser classificada pelo sistema NBR-15965-0M com o código [ 0M.20.20.07.01 : 0M.20.20.09 : 0M.20.20.09.01 ]
 
       Cenario: verificar material PROIBIDO
@@ -587,5 +587,5 @@ Funcionalidade: Verificar objeto É PROIBIDO ABRIR RASGOS HORIZONTAIS EM ALVENAR
         E deve ser True
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 08:29:23                                                                      
+# Data de criação: 31/12/2026 08:40:27                                                                      
 # ---------------------------------------------------------------------------------------------
