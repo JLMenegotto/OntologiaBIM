@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 31/12/2026 10:49:26
+data: 31/12/2026 11:05:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "31/12/2026 10:48:33"
+          DataHora: "31/12/2026 11:04:13"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
@@ -4379,7 +4379,7 @@ Ontologia:
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Parede corta fogo"
           req.cardinalidade: "prohibited"
-          req.material: "Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*"
+          req.material: "Regex .*(TIJOLO?|BLOCO?).*VIDRO.*"
           ids.id: "Req_Mat_Proibido_02"
           req.instrução: "Não usar tijolos ou blocos de vidro em parede corta-fogo - ABNT NBR 14432."
           req.pset: "Pset_WallCommon"
@@ -4405,7 +4405,7 @@ Ontologia:
           ids.atributo.nome: "Description"
           ids.atributo.valor: "Tubo PVC de agua quente"
           req.cardinalidade: "prohibited"
-          req.material: "Regex .*(TUBOS?|TUBULAÇÕES?).*[^A-Z]PVC.*"
+          req.material: "Regex .*(TUBO?|TUBUL?).*[^A-Z]PVC.*"
           ids.id: "Req_Mat_Proibido_03"
           req.instrução: "Não usar PVC marrom comum em rede de água quente, onde se exige CPVC, PPR, PEX ou cobre - ABNT NBR 5626."
           req.pset: "Pset_PipeSegmentTypeCommon"
