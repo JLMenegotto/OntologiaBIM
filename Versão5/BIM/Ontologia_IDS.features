@@ -472,24 +472,24 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto NÃO USAR PVC MARROM COMUM EM REDE DE ÁGUA QUENTE, ONDE SE EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC [ IFCPIPESEGMENT : IFCPIPEFITTING ] no esquema IFC4X3_ADD2
-  Contexto: podem existir entidades [ IFCPIPESEGMENT : IFCPIPEFITTING ] no modelo IFC4X3_ADD2
+Funcionalidade: Verificar objeto NÃO USAR PVC COMUM EM REDE DE ÁGUA QUENTE, ONDE SE EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCDISTRIBUTIONSYSTEM no esquema IFC4X3_ADD2
+  Contexto: podem existir entidades IFCDISTRIBUTIONSYSTEM no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_03 pertencente à classe ontológica Evitar.Material
 
-      Cenario: verifica preenchimento e o valor da propriedade Reference
-        Dado que esta entidade [ IFCPIPESEGMENT : IFCPIPEFITTING ] tem um conjunto de propriedades PSET_PIPESEGMENTTYPECOMMON com a propriedade Reference
-        E que o atributo Description de esta entidade [ IFCPIPESEGMENT : IFCPIPEFITTING ] é Tubulação de agua quente
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade [ IFCPIPESEGMENT : IFCPIPEFITTING ]
-        Entao a propriedade Reference deve estar preenchida
+      Cenario: verifica preenchimento e o valor da propriedade PredefinedType
+        Dado que esta entidade IFCDISTRIBUTIONSYSTEM tem um conjunto de propriedades PSET_DISTRIBUTIONSYSTEMCOMMON com a propriedade PredefinedType
+        E que o atributo Description de esta entidade IFCDISTRIBUTIONSYSTEM é Tubulação de agua quente
+        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é PredefinedType de esta entidade IFCDISTRIBUTIONSYSTEM
+        Entao a propriedade PredefinedType deve estar preenchida
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser Tubo_PVC
 
       Cenario: verificar material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
-        Dado que esta entidade [ IFCPIPESEGMENT : IFCPIPEFITTING ] tem um material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
+        Dado que esta entidade IFCDISTRIBUTIONSYSTEM tem um material Regex .*(TUBOS?|TUBUL?).*[^A-Z]PVC.*
         Entao é material PROIBIDO
 
 # --------------------------------------------------------
-Funcionalidade: Verificar objeto NÃO USAR TINTA A BASE DE CHUMBO DEVIDO À ALTA TOXICIDADE - ABNT NBR 11702. representado por entidade IFC IFCCOVERING no esquema IFC4X3_ADD2
+Funcionalidade: Verificar objeto NÃO USAR TINTAS A BASE DE CHUMBO DEVIDO À ALTA TOXICIDADE - ABNT NBR 11702. representado por entidade IFC IFCCOVERING no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCCOVERING no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_04 pertencente à classe ontológica Evitar.Material
 
@@ -511,5 +511,5 @@ Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇ
         E deve ser menor ou igual a 8.33%
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 31/12/2026 12:56:29                                                                      
+# Data de criação: 31/12/2026 13:07:13                                                                      
 # ---------------------------------------------------------------------------------------------
